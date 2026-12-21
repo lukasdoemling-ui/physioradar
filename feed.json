@@ -1,1 +1,629 @@
-{"version":1,"items":[]}
+{
+ "version": 1,
+ "generated": "2026-12-21T14:55:08.892Z",
+ "lastAwmfCheck": null,
+ "awmfStand": null,
+ "awmfBackfill5": true,
+ "diagnose": {
+  "lauf": "2026-12-21T14:51:05.340Z",
+  "ki": "Claude",
+  "versucht": 30,
+  "kurzOk": 25,
+  "irrelevant": 0,
+  "nachgeholt": 0,
+  "gruende": {
+   "zu lang": 12,
+   "Zahl nicht in der Quelle": 20,
+   "Gegenprüfung: nicht belegt": 106,
+   "Gegenprüfung nicht möglich": 2,
+   "nichts eindeutig belegt – nur Titel": 3
+  },
+  "beispiele": [
+   {
+    "pmid": "43210582",
+    "nichtBelegt": [
+     "Es handelt sich um eine randomisierte kontrollierte Studie mit 68 Patienten, die in 2 gleich große Gruppen (je 34) aufgeteilt wurden. (Zahl nicht in der Quelle: 68)",
+     "Die Interventionsgruppe zeigte über 4 Wochen signifikant größere Verbesserungen bei der effektiven Mundöffnungszeit, der effektiven Schluckzeit und der Häufigkeit spontanen Schluckens pro 2 Minuten als die Kontrollgruppe.",
+     "Auch der Grad der Mundöffnung verbesserte sich in der Interventionsgruppe stärker; er korrelierte positiv mit dem Ballonvolumen."
+    ]
+   },
+   {
+    "pmid": "43016107",
+    "nichtBelegt": [
+     "Es handelte sich um eine randomisiert kontrollierte Machbarkeitsstudie mit zwei Gruppen, an der 41 Teilnehmer mit schmerzhafter Kniearthrose teilnahmen. (Zahl nicht in der Quelle: 41)",
+     "Die Teilnehmer besuchten 91 % der Trainingseinheiten, und 90 % absolvierten die Nachuntersuchungen.",
+     "In beiden Gruppen verbesserten sich die klinischen Ergebnisse, und die VR-Technik verursachte selten Probleme (3 % der Einheiten)."
+    ]
+   },
+   {
+    "pmid": "43102449",
+    "nichtBelegt": [
+     "Eingeschlossen wurden randomisierte kontrollierte Studien; 14 unabhängige Studien (18 Berichte) flossen ein, neun davon (n = 927) in die Metaanalyse der Schmerzintensität nach der Behandlung. (Zahl nicht in der Quelle: 18)",
+     "Die Autoren untersuchten in einer systematischen Übersichtsarbeit und Metaanalyse, ob internetbasierte kognitive Verhaltenstherapie (iCBT) Schmerzen und damit verbundene Ergebnisse bei Jugendlichen mit chronischen Schmerzen verbessert.",
+     "Eingeschlossen wurden randomisierte kontrollierte Studien; 14 unabhängige Studien (18 Berichte) flossen ein, neun davon (n = 927) in die Metaanalyse der Schmerzintensität nach der Behandlung."
+    ]
+   }
+  ],
+  "zweiterVersuch": 26,
+  "nurFazit": 16
+ },
+ "hinweis": "KI-erstellte Zusammenfassungen (ki: true) sind nicht ärztlich geprüft. Maßgeblich ist die verlinkte Originalquelle. Publikationsdaten: PubMed®/NLM.",
+ "items": [
+  {
+   "id": "pm43209274",
+   "typ": "studie",
+   "status": "Meta-Analyse · Cochrane Database Syst Rev",
+   "datum": "2026-12",
+   "bereich": [
+    "ws",
+    "schmerz"
+   ],
+   "titel": "Manipulation und Mobilisation bei Menschen mit Nackenschmerzen im Vergleich zu Scheinbehandlung und keiner Intervention",
+   "quelle": "Gross et al., Cochrane Database Syst Rev 2026 · PMID 43209274",
+   "kurz": "Fazit der Autoren: Manipulation und Mobilisation können bei Menschen mit überwiegend chronischen Nackenschmerzen im Vergleich zu Placebo kurzfristig moderate Schmerzlinderung und eine verbesserte körperliche Funktion bewirken. Im Vergleich zu keiner Behandlung ist die Evidenz für die meisten Ergebnisse unsicher, auch wenn niedrig sichere Evidenz auf eine große Schmerzreduktion hindeutet. Schwerwiegende unerwünschte Ereignisse konnten nicht geschätzt werden und sind sowohl mit Nutzen als auch mit Schaden vereinbar. Kohortenstudien deuten darauf hin, dass seltene, aber potenziell schwere Schäden wie Vertebralarteriendissektion und Schlaganfall auftreten können. Künftige Forschung sollte ausreichend große, methodisch hochwertige Studien mit Langzeitnachbeobachtung und konsistenter Erfassung unerwünschter Ereignisse umfassen.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43209274/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Manipulation and mobilisation for people with neck pain compared with sham and no intervention.",
+   "pruefung": 2,
+   "kurzTyp": "fazit"
+  },
+  {
+   "id": "pm43212235",
+   "typ": "studie",
+   "status": "RCT · Eur J Neurosci",
+   "datum": "2026-12",
+   "bereich": [
+    "neuro"
+   ],
+   "titel": "Auswirkungen eines auf das Wenden ausgerichteten Rehabilitationsprogramms auf die Aktivität des präfrontalen Kortex während einer Geh- und Wendeaufgabe bei Menschen mit Parkinson-Krankheit: Eine explorative Analyse",
+   "quelle": "Tsuji et al., Eur J Neurosci 2026 · PMID 43212235",
+   "kurz": "Fazit der Autoren: Die Autoren schreiben, dass diese Pilotergebnisse darauf hindeuten könnten, dass TURN-IT die präfrontale Kontrolle beim Gehen und Wenden erhöht, begleitet von einer Zunahme des Armschwungs, der Gehgeschwindigkeit und der Schrittlänge. Personen mit Freezing könnten andere Vorteile zeigen als Personen ohne Freezing. Größere Studien sind nötig, um diese Effekte zu bestätigen und die klinische Bedeutung der verbesserten Oberkörperkoordination beim Gehen zu klären.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43212235/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Effects of a Turning-Focused Rehabilitation Program on Prefrontal Cortex Activity During a Walking and Turning Task in People With Parkinson's Disease: An Exploratory Analysis.",
+   "pruefung": 2,
+   "kurzTyp": "fazit"
+  },
+  {
+   "id": "pm43203828",
+   "typ": "studie",
+   "status": "RCT · Pain Res Manag",
+   "datum": "2026-12",
+   "bereich": [
+    "schmerz",
+    "kardio"
+   ],
+   "titel": "Wirksamkeit der Buteyko-Atemtechnik als Ergänzung zur konventionellen Physiotherapie bei Erwachsenen mit Spannungskopfschmerz: Eine randomisierte klinische Studie zur Bewertung der Kopfschmerzbelastung (HIT-6) und kardiopulmonaler Parameter",
+   "quelle": "Sarker et al., Pain Res Manag 2026 · PMID 43203828",
+   "kurz": "Fazit der Autoren: Die Ergebnisse sprechen dafür, die Buteyko-Atemtechnik als Ergänzung zur Physiotherapie bei Patienten mit Spannungskopfschmerz einzusetzen, mit Hinweisen auf größere Verbesserungen bei Kopfschmerzbelastung und kardiopulmonaler Gesundheit. Angesichts ihrer Einfachheit, Sicherheit und niedrigen Kosten könnte die Buteyko-Technik eine machbare und wertvolle Ergänzung im heutigen Management des Spannungskopfschmerzes darstellen.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43203828/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Effectiveness of the Buteyko Breathing Technique as an Adjunct to Conventional Physiotherapy in Adults With Tension-Type Headache: A Randomized Clinical Trial Assessing Headache Impact (HIT-6) and Cardiopulmonary Parameters.",
+   "pruefung": 2,
+   "kurzTyp": "fazit"
+  },
+  {
+   "id": "pm43180983",
+   "typ": "studie",
+   "status": "RCT · Qual Life Res",
+   "datum": "2026-12",
+   "bereich": [
+    "knie",
+    "schmerz"
+   ],
+   "titel": "Die Rolle von Behandlungsergebnissen bei der Bestimmung des Responder-Status und bei den Ausgangsprädiktoren für Responder in der Rehabilitation der Kniearthrose",
+   "quelle": "Matko et al., Qual Life Res 2026 · PMID 43180983",
+   "kurz": "Untersucht wurde, wie die Methode zur Bestimmung des Behandlungserfolgs die Einteilung in Responder und Non-Responder sowie die Ausgangsmerkmale von Respondern beeinflusst. Die Analyse umfasste 118 Teilnehmer mit Kniearthrose, die ein 12-wöchiges häusliches Übungsprogramm absolvierten. Die Responderraten unterschieden sich je nach Methode: 56,8 % (klinische Veränderung), 24,6 % (erreichter Gesundheitszustand) und 54,2 % (vom Patienten wahrgenommener Erfolg). Die Übereinstimmung zwischen den Klassifikationen war schwach (κ = 0,21–0,30), und 16,1 % der Teilnehmer erfüllten alle drei Kriterien.",
+   "praxis": "Verschiedene Methoden zur Bestimmung des Behandlungserfolgs identifizieren unterschiedliche Gruppen von Respondern. Die Wahl der Methode beeinflusst, welche Patienten als Responder gelten und welche Ausgangsmerkmale mit dem Responder-Status assoziiert werden. Die Methode sollte daher vorab festgelegt werden, je nachdem, ob klinische Veränderung, erreichter Gesundheitszustand oder vom Patienten wahrgenommener Erfolg erfasst werden soll.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43180983/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "The role of treatment outcomes in determining responder classification and baseline predictors of responder status in knee osteoarthritis rehabilitation.",
+   "pruefung": 2,
+   "praxisLabel": "Fazit der Autoren (laut Abstract)"
+  },
+  {
+   "id": "pm43210582",
+   "typ": "studie",
+   "status": "RCT · Medicine (Baltimore)",
+   "datum": "2026-12",
+   "bereich": [
+    "neuro"
+   ],
+   "titel": "Die Wirksamkeit von intraoraler Ballondilatation in Kombination mit K-Punkt-Stimulation bei Patienten mit schlaganfallbedingtem Trismus und Dysphagie: Eine randomisierte kontrollierte Studie.",
+   "quelle": "Hu et al., Medicine (Baltimore) 2026 · PMID 43210582",
+   "kurz": "",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43210582/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "The effectiveness of intraoral balloon dilation combined with K-point stimulation in patients with stroke-associated trismus and dysphagia: A randomized controlled trial.",
+   "pruefung": 2
+  },
+  {
+   "id": "pm43172299",
+   "typ": "studie",
+   "status": "Meta-Analyse · Medicine (Baltimore)",
+   "datum": "2026-12",
+   "bereich": [
+    "schmerz",
+    "ws"
+   ],
+   "titel": "Optimale Bewegungstherapie zur Verbesserung gesundheitlicher Beschwerden bei Patienten mit chronischen muskuloskelettalen Schmerzen: Systematische Übersichtsarbeit und Netzwerk-Metaanalyse",
+   "quelle": "Wang et al., Medicine (Baltimore) 2026 · PMID 43172299",
+   "kurz": "Untersucht wurde, welche Bewegungsform bei Patienten mit chronischen muskuloskelettalen Schmerzen (CMP) verschiedene Beschwerden am besten verbessert, darunter Schlafstörungen, Angst und Depression. Es handelt sich um eine Metaanalyse von 26 randomisierten kontrollierten Studien mit 1547 Patienten. Die meisten Bewegungsformen verbesserten Schlafqualität und Schmerzen im Vergleich zur Standardversorgung. Aerobes Training zeigte die stärkste Wirkung auf die Schlafqualität (SMD = -0,44; 95%-KI -0,72 bis -0,16; P = ,002). Mind-Body-Übungen zeigten die stärkste Schmerzlinderung (mittlere Differenz = -1,24; 95%-KI -1,94 bis -0,55; P < ,001) und waren die einzige Intervention, die Angst und Depression signifikant verbesserte.",
+   "praxis": "Die Autoren empfehlen aerobes Training als wirksamste Bewegungstherapie zur Verbesserung der Schlafqualität bei CMP-Patienten. Mind-Body-Übungen sehen sie als optimale Wahl zur Schmerzlinderung und zur Verbesserung der psychischen Gesundheit, einschließlich Angst und Depression.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43172299/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Optimal exercise for improving the health problems of patients with chronic musculoskeletal pain: A systematic review and network meta-analysis.",
+   "pruefung": 2,
+   "praxisLabel": "Fazit der Autoren (laut Abstract)"
+  },
+  {
+   "id": "pm43207314",
+   "typ": "studie",
+   "status": "RCT · Med Sci Monit",
+   "datum": "2026-12",
+   "bereich": [
+    "neuro"
+   ],
+   "titel": "Kinesiologisches Taping in Kombination mit konventioneller Schlucktherapie bei stiller Aspiration bei Patienten mit Dysphagie nach Schlaganfall: Eine randomisierte, assessorverblindete kontrollierte Studie.",
+   "quelle": "Shi et al., Med Sci Monit 2026 · PMID 43207314",
+   "kurz": "Fazit der Autoren: Bei ausgewählten Patienten mit stiller Aspiration nach Schlaganfall war Taping plus konventionelle Therapie mit einer größeren kurzfristigen Verbesserung verbunden als konventionelle Therapie plus strukturierte Rehabilitationsaufklärung. Das Studiendesign belegt keine taping-spezifische Wirksamkeit; Scheinkontrollierte Studien sind nötig.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43207314/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Kinesiology Taping Combined With Conventional Swallowing Therapy for Silent Aspiration in Patients With Post-Stroke Dysphagia: A Randomized, Assessor-Blinded Controlled Study.",
+   "pruefung": 2,
+   "kurzTyp": "fazit"
+  },
+  {
+   "id": "pm43200391",
+   "typ": "studie",
+   "status": "RCT · J Bodyw Mov Ther",
+   "datum": "2026-11",
+   "bereich": [
+    "becken",
+    "geri"
+   ],
+   "titel": "Beckenbodentraining versus Mattenpilates mit Anleitung zur Beckenbodenkontraktion bei postmenopausalen Frauen mit Belastungsinkontinenz: Eine randomisierte kontrollierte Studie",
+   "quelle": "de Oliveira et al., J Bodyw Mov Ther 2026 · PMID 43200391",
+   "kurz": "Die Studie verglich Beckenbodentraining mit Mattenpilates mit Anleitung zur Beckenbodenkontraktion bei postmenopausalen Frauen mit Belastungsinkontinenz. Es handelte sich um eine randomisierte kontrollierte Studie mit 24 Frauen, deren Untersucher verblindet waren. Der primäre Endpunkt, der Schweregrad der Harninkontinenz (ICIQ-SF), unterschied sich zwischen den Gruppen nicht (adjustierte mittlere Differenz 0,20 Punkte; 95%-KI -4,12 bis 4,53; p = 0,921). Beckenbodentraining verbesserte die Kraft (MD 0,98 Grad; 95%-KI 0,34 bis 1,62) und die Ausdauer (MD 2,35 s; 95%-KI 0,32 bis 4,38) sowie die nächtliche Miktionsfrequenz (MD -0,99 pro Nacht; 95%-KI -1,73 bis -0,25) stärker; nach Holm-Adjustierung blieb nur der Unterschied bei der Kraft signifikant. Tagsüber-Miktion, Leckageepisoden und Sexualfunktion unterschieden sich nicht.",
+   "praxis": "Beckenbodentraining verbesserte die Beckenbodenkraft und, weniger robust, Ausdauer und nächtliche Miktion stärker als Mattenpilates mit Beckenbodenkontraktions-Anleitung, war aber nicht überlegen bezüglich Inkontinenzschwere, Leckagen, Tagsüber-Miktion oder Sexualfunktion. Angesichts der kleinen Stichprobe, fehlender Daten und mehrerer Endpunkte sind diese Befunde vorläufig.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43200391/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Pelvic floor muscle training versus mat pilates with pelvic floor muscle contraction cueing in postmenopausal women with stress urinary incontinence: A randomized controlled trial.",
+   "pruefung": 2,
+   "praxisLabel": "Fazit der Autoren (laut Abstract)"
+  },
+  {
+   "id": "pm43016107",
+   "typ": "studie",
+   "status": "RCT · Phys Ther",
+   "datum": "2026-11",
+   "bereich": [
+    "knie"
+   ],
+   "titel": "VRCycle: Eine randomisiert kontrollierte Machbarkeitsstudie zu einer Virtual-Reality-Fahrradintervention bei Menschen mit Kniearthrose",
+   "quelle": "MacIntyre et al., Phys Ther 2026 · PMID 43016107",
+   "kurz": "",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43016107/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "VRCycle: a feasibility randomized controlled trial evaluating a virtual reality cycling intervention in people with knee osteoarthritis.",
+   "pruefung": 2
+  },
+  {
+   "id": "pm43102449",
+   "typ": "studie",
+   "status": "Meta-Analyse · J Adolesc Health",
+   "datum": "2026-11",
+   "bereich": [
+    "schmerz",
+    "kinder"
+   ],
+   "titel": "Internetbasierte kognitive Verhaltenstherapie bei chronischen Schmerzen im Kindes- und Jugendalter: Systematische Übersichtsarbeit und Metaanalyse",
+   "quelle": "Gong et al., J Adolesc Health 2027 · PMID 43102449",
+   "kurz": "",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43102449/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Internet-Delivered Cognitive Behavioral Therapy for Pediatric Chronic Pain: A Systematic Review and Meta-Analysis.",
+   "pruefung": 2
+  },
+  {
+   "id": "pm43200364",
+   "typ": "studie",
+   "status": "RCT · J Bodyw Mov Ther",
+   "datum": "2026-10",
+   "bereich": [
+    "sport"
+   ],
+   "titel": "Vibrationsfoam-Rolling verbessert die Dorsalflexion des Sprunggelenks und die dynamische Gleichgewichtsrückkehr nach verzögert einsetzendem Muskelkater: Ein randomisiertes kontrolliertes Split-Body-Design.",
+   "quelle": "Gonen et al., J Bodyw Mov Ther 2026 · PMID 43200364",
+   "kurz": "Fazit der Autoren: Beide Foam-Rolling-Methoden sind für die kurzfristige Erholung von DOMS wirksam. Vibrations-Foam-Rolling bietet jedoch zusätzlichen Nutzen bei der Verbesserung des Bewegungsumfangs der Sprunggelenk-Dorsalflexion und des vorderen dynamischen Gleichgewichts.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43200364/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Vibration foam rolling enhances ankle dorsiflexion and dynamic balance recovery following delayed onset muscle soreness: A randomized controlled split-body design.",
+   "pruefung": 2,
+   "kurzTyp": "fazit"
+  },
+  {
+   "id": "pm43180232",
+   "typ": "studie",
+   "status": "RCT · Int J Yoga Therap",
+   "datum": "2026-10",
+   "bereich": [
+    "kinder"
+   ],
+   "titel": "Yoga als achtsame Bewegung: Eine randomisierte kontrollierte Studie bei Grundschulkindern im frühen Grundschulalter mit Entwicklungsstörungen",
+   "quelle": "Cook-Cottone et al., Int J Yoga Therap 2026 · PMID 43180232",
+   "kurz": "Die Studie untersucht, ob ein 8-wöchiges Yoga-Programm (Yoga als achtsame Bewegung), das in Präsenz und online stattfindet, bei Kindern mit Entwicklungsstörungen wirkt. Es handelt sich um eine randomisierte kontrollierte Studie mit 47 Kindern aus Kindergarten bis zweiter Klasse, die in eine Interventionsgruppe (n = 24) und eine Kontrollgruppe (n = 23) eingeteilt wurden. Die grundlegenden motorischen Fähigkeiten verbesserten sich in der Interventionsgruppe teilweise, besonders im Bereich Gleichgewicht. Die Datenerhebung fand während des Höhepunkts der COVID-19-Pandemie statt.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43180232/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Yoga as Mindful Movement: A Randomized Controlled Trial for Early Elementary School-Aged Children with Developmental Disabilities.",
+   "pruefung": 2
+  },
+  {
+   "id": "pm43200382",
+   "typ": "studie",
+   "status": "RCT · J Bodyw Mov Ther",
+   "datum": "2026-10",
+   "bereich": [
+    "schulter"
+   ],
+   "titel": "Vergleichende Wirksamkeit von therapeutischer Übung, perkutaner Elektrolyse und magnetischer Neuromodulation bei beruflich bedingter lateraler Epicondylalgie: Eine randomisierte kontrollierte Studie.",
+   "quelle": "Sánchez-Sierra et al., J Bodyw Mov Ther 2026 · PMID 43200382",
+   "kurz": "Fazit der Autoren: Übungsbasierte Rehabilitation war mit signifikanten Verbesserungen bei Beschäftigten mit lateraler Epicondylalgie verbunden. Die Ergänzung durch perkutane Elektrolyse, mit oder ohne magnetische Neuromodulation, war mit größeren Verbesserungen bei ausgewählten objektiven klinischen und beruflichen Parametern verbunden. Gruppenunterschiede zeigten sich jedoch nicht bei allen Parametern, und das additive Studiendesign verhindert, die Effekte einzelnen Interventionskomponenten zuzuordnen.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43200382/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Comparative efficacy of therapeutic exercise, percutaneous electrolysis, and magnetic neuromodulation in occupational lateral epicondylalgia: A randomized controlled trial.",
+   "pruefung": 2,
+   "kurzTyp": "fazit"
+  },
+  {
+   "id": "pm43200316",
+   "typ": "studie",
+   "status": "RCT · J Bodyw Mov Ther",
+   "datum": "2026-09",
+   "bereich": [
+    "neuro",
+    "kinder"
+   ],
+   "titel": "Wirkung von Beckenkontrollübungen auf die Gangkinematik der unteren Extremität bei Kindern mit spastischer Zerebralparese: Eine einfach verblindete randomisierte kontrollierte Studie",
+   "quelle": "Gupta et al., J Bodyw Mov Ther 2026 · PMID 43200316",
+   "kurz": "Fazit der Autoren: Die Autoren schließen, dass das Hinzufügen von Beckenkontrollübungen zur konventionellen Physiotherapie einen signifikanten Effekt auf ausgewählte Gangkinematiken der unteren Extremität bei Kindern mit spastischer diplegischer Zerebralparese hat. Beckenkontrollübungen können daher als wirksamer ergänzender Rehabilitationsansatz zur Verbesserung der Gangfunktion in dieser Gruppe angesehen werden.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43200316/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Effect of pelvic control exercises on lower limb gait kinematics in children with spastic cerebral palsy: A single-blind randomised controlled trial.",
+   "pruefung": 2,
+   "kurzTyp": "fazit"
+  },
+  {
+   "id": "pm43193906",
+   "typ": "studie",
+   "status": "RCT · BMC Geriatr",
+   "datum": "2026-09",
+   "bereich": [
+    "geri"
+   ],
+   "titel": "Effekte eines multikomponentigen Trainingsprogramms mit hochintensivem Intervalltraining bei institutionalisierten älteren Erwachsenen mit wahrscheinlicher Sarkopenie: eine multizentrische randomisierte kontrollierte Studie",
+   "quelle": "Zapata-Linares et al., BMC Geriatr 2026 · PMID 43193906",
+   "kurz": "Fazit der Autoren: Die Autoren schlussfolgern, dass ein 12-wöchiges multikomponentiges Programm mit HIIT eine Methode ist, die zur Verbesserung des klinischen Nutzens bei Handkraft und körperlicher Leistungsfähigkeit bei institutionalisierten älteren Erwachsenen mit wahrscheinlicher Sarkopenie in Betracht gezogen werden sollte.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43193906/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Effects of a multicomponent exercise programme including high-intensity interval training in institutionalised older adults with probable sarcopenia: a multicentre randomised controlled trial.",
+   "pruefung": 2,
+   "kurzTyp": "fazit"
+  },
+  {
+   "id": "pm43200335",
+   "typ": "studie",
+   "status": "RCT · J Bodyw Mov Ther",
+   "datum": "2026-09",
+   "bereich": [
+    "kardio"
+   ],
+   "titel": "A combined virtual reality-guided breathing and range-of-motion exercise program for sleep quality in patients with heart failure: A randomized controlled trial.",
+   "quelle": "Abbasi et al., J Bodyw Mov Ther 2026 · PMID 43200335",
+   "kurz": "",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43200335/",
+   "ki": false,
+   "quelleTyp": "pubmed"
+  },
+  {
+   "id": "pm43188193",
+   "typ": "studie",
+   "status": "Meta-Analyse · J Neuroeng Rehabil",
+   "datum": "2026-09",
+   "bereich": [
+    "geri",
+    "neuro"
+   ],
+   "titel": "Nicht-invasive Stimulationstechniken zur Sturzprävention und Gleichgewichtskontrolle: Übersicht über Reviews und Meta-Analysen",
+   "quelle": "Ren et al., J Neuroeng Rehabil 2026 · PMID 43188193",
+   "kurz": "Fazit der Autoren: Nicht-invasive Stimulationstechniken können als moderat wirksame therapeutische Strategie zur Verbesserung der Gleichgewichtskontrolle dienen, mit möglichen funktionellen Vorteilen. Die Evidenzqualität war für NIBS moderat, für NMES und GVS niedrig. Die klinische Relevanz sollte mit Vorsicht interpretiert werden. Die Wirksamkeit bei der Sturzprävention muss aufgrund der begrenzten Evidenz noch belegt werden.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43188193/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Non-invasive stimulation techniques for fall prevention and balance control: an overview of reviews and meta-analyses.",
+   "pruefung": 2,
+   "kurzTyp": "fazit"
+  },
+  {
+   "id": "pm43200511",
+   "typ": "studie",
+   "status": "RCT · J Bodyw Mov Ther",
+   "datum": "2026-08",
+   "bereich": [
+    "schulter"
+   ],
+   "titel": "Wirksamkeit von Dry Needling in Kombination mit Mulligan-Mobilisation mit Bewegung bei lateraler Epicondylitis: eine doppelt verblindete randomisierte kontrollierte Studie",
+   "quelle": "Samiei et al., J Bodyw Mov Ther 2026 · PMID 43200511",
+   "kurz": "Fazit der Autoren: Die Autoren schlussfolgern, dass die Kombination von Mulligan-Mobilisation mit Bewegung und Dry Needling bei Patienten mit lateraler Epicondylitis im Vergleich zu Dry Needling allein bessere Ergebnisse bei Schmerzlinderung, funktioneller Erholung und Sehnenanpassung liefert.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43200511/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Effectiveness of dry needling combined with Mulligan's mobilization with movement in lateral epicondylitis: A double-blind randomized controlled trial.",
+   "pruefung": 2,
+   "kurzTyp": "fazit"
+  },
+  {
+   "id": "pm43200296",
+   "typ": "studie",
+   "status": "RCT · J Bodyw Mov Ther",
+   "datum": "2026-08",
+   "bereich": [
+    "becken",
+    "schmerz"
+   ],
+   "titel": "Wirkung von Beckenbodenmuskeltraining auf Schmerz, psychischen Status und Lebensqualität bei Patientinnen mit polyzystischem Ovarialsyndrom: Eine randomisierte kontrollierte Studie",
+   "quelle": "Hamraz et al., J Bodyw Mov Ther 2026 · PMID 43200296",
+   "kurz": "Fazit der Autoren: Die Autoren schlussfolgern, dass PFMT in Kombination mit einer standardmäßigen Bewegungstherapie Schmerzen, psychisches Wohlbefinden und Lebensqualität wirksam verbessert. Sie sehen es daher als wertvollen Bestandteil eines multimodalen Behandlungskonzepts bei Menschen mit PCOS.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43200296/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Effect of Pelvic floor muscle training on pain, psychological status and Quality of life on polycystic ovary syndrome patients: A randomized control trial.",
+   "pruefung": 2,
+   "kurzTyp": "fazit"
+  },
+  {
+   "id": "pm43200310",
+   "typ": "studie",
+   "status": "RCT · J Bodyw Mov Ther",
+   "datum": "2026-08",
+   "bereich": [
+    "sport",
+    "neuro"
+   ],
+   "titel": "Eine ergänzende Technik, die die Flexibilität verbessert, ohne die Kraft zu beeinträchtigen: Die Rolle der ultraschallgestützten Nervenstimulation",
+   "quelle": "Sola-Martinez et al., J Bodyw Mov Ther 2026 · PMID 43200310",
+   "kurz": "Untersucht wird, welche Wirkung eine ultraschallgestützte elektrische Stimulation des Nervus ischiadicus auf die Flexibilität der ischiocruralen Muskulatur und auf die Muskelkraft hat. Es handelt sich um eine randomisierte, doppelblinde, placebokontrollierte Studie mit 40 Teilnehmenden. In der Interventionsgruppe verbesserten sich alle Flexibilitätsmessungen signifikant (p < 0,05), in der Kontrollgruppe nicht signifikant (p > 0,05). Zwischen den Gruppen zeigte sich eine signifikant größere Verbesserung der Flexibilität in der Interventionsgruppe (p < 0,05). Bei der Muskelkraft gab es zwischen den Gruppen keine statistisch signifikanten Unterschiede (p > 0,05).",
+   "praxis": "Die ultraschallgestützte periphere Nervenstimulation verbesserte die unmittelbare Flexibilität der Hamstrings, ohne Hinweis auf eine akute Verringerung der gemessenen Kraftwerte in dieser explorativen Stichprobe. Die Autoren betonen, dass weitere Studien nötig sind, um die Dauerhaftigkeit der Effekte zu bestätigen.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43200310/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "A complementary technique that improves flexibility without compromising strength: The role of ultrasound-guided nerve stimulation.",
+   "pruefung": 2,
+   "praxisLabel": "Fazit der Autoren (laut Abstract)"
+  },
+  {
+   "id": "pm43200452",
+   "typ": "studie",
+   "status": "RCT · J Bodyw Mov Ther",
+   "datum": "2026-07",
+   "bereich": [
+    "sport"
+   ],
+   "titel": "Machbarkeit eines Pilates-basierten Rehabilitationsprogramms im Vergleich zum Alfredson-Protokoll bei Personen mit Achillessehnentendinopathie: Eine randomisierte kontrollierte Pilotstudie",
+   "quelle": "Sivrika et al., J Bodyw Mov Ther 2026 · PMID 43200452",
+   "kurz": "Die Studie prüfte die Machbarkeit, Sicherheit und explorative klinische Veränderungen eines Pilates-basierten Rehabilitationsprogramms am Reformer im Vergleich zum exzentrischen Alfredson-Protokoll bei Achillessehnentendinopathie. Die Teilnehmer wurden randomisiert einer der beiden Interventionen für 12 Wochen zugeteilt; die Fallzahl wird im Abstract nicht genannt. Beide Interventionen erwiesen sich laut den Autoren als machbar, sicher und gut verträglich. In beiden Gruppen zeigten sich über die Zeit Verbesserungen klinischer Ergebnisse, zwischen den Gruppen wurden jedoch keine eindeutigen Unterschiede festgestellt.",
+   "praxis": "Die Ergebnisse sind explorativ und können lediglich das Design einer künftigen randomisierten kontrollierten Studie mit ausreichender Power informieren.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43200452/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Feasibility of a Pilates-based rehabilitation program compared with the Alfredson protocol in individuals with Achilles tendinopathy: A pilot randomised controlled study.",
+   "pruefung": 2,
+   "praxisLabel": "Fazit der Autoren (laut Abstract)"
+  },
+  {
+   "id": "pm43200487",
+   "typ": "studie",
+   "status": "RCT · J Bodyw Mov Ther",
+   "datum": "2026-07",
+   "bereich": [
+    "ws",
+    "kinder"
+   ],
+   "titel": "Wirkung von Core-Stabilisierung auf den lumbosakralen Winkel bei zentral adipösen Jugendlichen: Eine randomisiert-kontrollierte Studie",
+   "quelle": "Shafeek et al., J Bodyw Mov Ther 2026 · PMID 43200487",
+   "kurz": "Untersucht wurde, ob Core-Stabilisierungsübungen im Vergleich zur konventionellen Physiotherapie bei zentral adipösen Jugendlichen mit chronischen Kreuzschmerzen den lumbosakralen Winkel, die Schmerzintensität und die funktionelle Beeinträchtigung verbessern. Es handelt sich um eine randomisiert-kontrollierte Studie mit 40 Jugendlichen. In beiden Gruppen zeigten sich nach der Behandlung signifikante Verbesserungen (p < 0,001). Die Core-Stabilisierungsgruppe verbesserte den lumbosakralen Winkel und die funktionelle Beeinträchtigung stärker als die Kontrollgruppe, mit profunden bzw. sehr großen Effektstärken. Bei der Schmerzintensität (VAS) gab es keinen signifikanten Gruppenunterschied, die Effektstärke war vernachlässigbar.",
+   "praxis": "Die Autoren schließen, dass Core-Stabilisierung und konventionelle Therapie chronische Kreuzschmerzen bei zentral adipösen Jugendlichen wirksam behandeln. Stabilisierungsprogramme sind laut den Autoren deutlich besser darin, den lumbosakralen Winkel zu korrigieren und die Beeinträchtigung zu verringern.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43200487/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Effect of core stabilization on lumbosacral angle in centrally obese adolescents: A randomized controlled trial.",
+   "pruefung": 2,
+   "praxisLabel": "Fazit der Autoren (laut Abstract)"
+  },
+  {
+   "id": "pm43200438",
+   "typ": "studie",
+   "status": "RCT · J Bodyw Mov Ther",
+   "datum": "2026-07",
+   "bereich": [
+    "sport"
+   ],
+   "titel": "Effekte der ultraschallgesteuerten perkutanen Nervenstimulation (PENS) des N. peroneus communis und eines neuromuskulären Übungsprogramms bei der Behandlung der chronischen Sprunggelenksinstabilität: Eine randomisiert kontrollierte Studie.",
+   "quelle": "Nava-Varas et al., J Bodyw Mov Ther 2026 · PMID 43200438",
+   "kurz": "Fazit der Autoren: Die ultraschallgesteuerte PENS zusammen mit einem Übungsprogramm zeigte im Vergleich zum alleinigen Übungsprogramm keinen zusätzlichen Nutzen.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43200438/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Effects of ultrasound-guided percutaneous nerve stimulation (PENS) of the common peroneal nerve and neuromuscular exercise program in the management of chronic ankle instability: A randomized clinical trial.",
+   "pruefung": 2,
+   "kurzTyp": "fazit"
+  },
+  {
+   "id": "pm43200482",
+   "typ": "studie",
+   "status": "Meta-Analyse · J Bodyw Mov Ther",
+   "datum": "2026-07",
+   "bereich": [
+    "ws",
+    "schmerz"
+   ],
+   "titel": "Wirksamkeit von Dry Needling bei myofaszialen Triggerpunkten des oberen Trapezius: Eine systematische Übersichtsarbeit und Metaanalyse klinischer und sonografischer Ergebnisse",
+   "quelle": "de Liyis et al., J Bodyw Mov Ther 2026 · PMID 43200482",
+   "kurz": "Fazit der Autoren: Dry Needling war mit einer kurzfristigen klinischen Verbesserung und mit sonografischen Veränderungen in gleicher Richtung verbunden. Die Aussagekraft ist am größten für VAS und NDI. Die Ergebnisse zur Druckschmerzschwelle und zu den sonografischen Endpunkten sind nur vorsichtig zu interpretieren.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43200482/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Efficacy of dry needling for upper trapezius myofascial trigger points: A systematic review and meta-analysis of clinical and ultrasound outcomes.",
+   "pruefung": 2,
+   "kurzTyp": "fazit"
+  },
+  {
+   "id": "pm43200429",
+   "typ": "studie",
+   "status": "RCT · J Bodyw Mov Ther",
+   "datum": "2026-06",
+   "bereich": [
+    "knie",
+    "schmerz"
+   ],
+   "titel": "Kinesio-Taping bei Kniearthrose: Eine einfach verblindete, randomisierte kontrollierte Studie",
+   "quelle": "Baldocchi Pontin et al., J Bodyw Mov Ther 2026 · PMID 43200429",
+   "kurz": "Fazit der Autoren: Die Autoren schließen, dass Kinesio-Taping Schmerzen und Funktion bei Patienten mit Kniearthrose verbessern kann.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43200429/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Kinesio taping for knee osteoarthritis: A single-blind, randomised controlled trial.",
+   "pruefung": 2,
+   "kurzTyp": "fazit"
+  },
+  {
+   "id": "pm43200422",
+   "typ": "studie",
+   "status": "RCT · J Bodyw Mov Ther",
+   "datum": "2026-06",
+   "bereich": [
+    "geri"
+   ],
+   "titel": "MUSIC-GUIDED therapy versus conventional balance TRAINING: A novel approach to fall prevention in older adults.",
+   "quelle": "Naik et al., J Bodyw Mov Ther 2026 · PMID 43200422",
+   "kurz": "",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43200422/",
+   "ki": false,
+   "quelleTyp": "pubmed"
+  },
+  {
+   "id": "pm43200426",
+   "typ": "studie",
+   "status": "RCT · J Bodyw Mov Ther",
+   "datum": "2026-06",
+   "bereich": [
+    "sport",
+    "schulter"
+   ],
+   "titel": "Auswirkungen eines mobilbasierten multimodalen Übungsprogramms auf das Management der lateralen Epikondylalgie bei olympischen Sportschützen mit Pistole: eine randomisierte kontrollierte Studie.",
+   "quelle": "Bartual-Ballester et al., J Bodyw Mov Ther 2026 · PMID 43200426",
+   "kurz": "Fazit der Autoren: Ein 4-wöchiges mobilbasiertes multimodales Übungsprogramm kann laut den Autoren eine Verschlechterung der mechanischen Schmerzempfindlichkeit und der Schmerzen beim Schießen verhindern. Es zeigte jedoch keine überlegene Wirksamkeit bei Ruheschmerz, Griffkraft oder subjektiver technischer Empfindung. Die Autoren betonen, dass sich der Nutzen der Intervention strikt auf eine vorübergehende Stabilisierung der Symptome beschränkt und keine umfassende therapeutische Heilung bietet.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43200426/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Effects of a mobile-based multimodal exercise program on managing lateral epicondylalgia in Olympic pistol shooters: a randomized controlled trial.",
+   "pruefung": 2,
+   "kurzTyp": "fazit"
+  },
+  {
+   "id": "pm43200428",
+   "typ": "studie",
+   "status": "RCT · J Bodyw Mov Ther",
+   "datum": "2026-06",
+   "bereich": [
+    "kardio"
+   ],
+   "titel": "Stuhlbasiertes Aerobic-Training versus langsame Atemintervention während der Phase-I-Herzrehabilitation nach koronarer Bypass-Operation: eine randomisierte kontrollierte Studie.",
+   "quelle": "Ashok et al., J Bodyw Mov Ther 2026 · PMID 43200428",
+   "kurz": "Verglichen wurden Stuhl-Aerobic und Nadishodhana-Pranayama bei Patienten nach einer Bypass-Operation (CABG), jeweils zusätzlich zur Standard-Herzrehabilitation im Krankenhaus. Die Wirkung auf Angst und Belastbarkeit wurde untersucht; Design: randomisierte kontrollierte Studie mit verblindetem Outcome-Assessor. In beiden Gruppen sanken die Angstwerte und die 6-Minuten-Gehstrecke verbesserte sich signifikant (p < 0,001) innerhalb der Gruppen. Zwischen den Gruppen gab es für keinen Endpunkt einen statistisch signifikanten Unterschied (p > 0,05).",
+   "praxis": "Stuhl-Aerobic und Nadishodhana-Pranayama waren sicher, machbar und gingen mit signifikanten Verbesserungen von Angst und Belastbarkeit bei CABG-Patienten während der Phase-I-Herzrehabilitation einher. Zwischen den Interventionen wurden keine statistisch signifikanten Unterschiede beobachtet. Die Befunde sprechen für eine Aufnahme als Ergänzung zu standardmäßigen stationären Herzrehabilitationsprogrammen.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43200428/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Chair-based aerobic exercise versus slow breathing intervention during phase I cardiac rehabilitation after coronary artery bypass graft surgery: a randomized controlled trial.",
+   "pruefung": 2,
+   "praxisLabel": "Fazit der Autoren (laut Abstract)"
+  },
+  {
+   "id": "pm43200274",
+   "typ": "studie",
+   "status": "RCT · J Bodyw Mov Ther",
+   "datum": "2026-06",
+   "bereich": [
+    "becken",
+    "schmerz"
+   ],
+   "titel": "Wirkung von Dehn- und Kräftigungsübungen allein oder kombiniert mit myofaszialer Reorganisation bei Frauen mit genito-pelvinen Schmerz-/Penetrationsstörungen: Eine randomisierte Pilotstudie",
+   "quelle": "Junges et al., J Bodyw Mov Ther 2026 · PMID 43200274",
+   "kurz": "Fazit der Autoren: Die Autoren schließen vorläufig, dass die myofasziale Reorganisation in Kombination mit Dehn- und Kräftigungsübungen mögliche klinische Vorteile für Frauen mit genito-pelvinen Schmerz-/Penetrationsstörungen bieten kann. Wegen der kleinen Stichprobe und des kurzen Nachbeobachtungszeitraums sind die Ergebnisse jedoch vorsichtig zu interpretieren. Größere kontrollierte randomisierte Studien sind nötig, um diese Befunde zu bestätigen.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43200274/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Effect of stretching and strengthening exercises alone or combined with myofascial reorganization for women with genito-pelvic/penetration pain disorder: A pilot randomized trial.",
+   "pruefung": 2,
+   "kurzTyp": "fazit"
+  },
+  {
+   "id": "pm41784138",
+   "typ": "studie",
+   "status": "RCT · Pediatrics",
+   "datum": "2026-03",
+   "bereich": [
+    "neuro",
+    "kinder"
+   ],
+   "titel": "Krafttraining der unteren Extremität kombiniert mit Intervall-Laufbandtraining bei Zerebralparese: eine RCT",
+   "quelle": "Moreau et al., Pediatrics 2026 · PMID 41784138",
+   "kurz": "Es wurde untersucht, ob Power-Training der unteren Extremität kombiniert mit Intervall-Laufbandtraining (PT3) die Gehfähigkeit und Leistung bei Kindern mit Zerebralparese verbessert. In dieser multizentrischen, einfach verblindeten randomisierten kontrollierten Studie erhielten 38 Teilnehmer, die in die Endauswertung eingingen, 24 Sitzungen PT3 oder traditionelles Krafttraining kombiniert mit Lauftraining mit gleichmäßiger Geschwindigkeit (STT). Bei der selbstgewählten Gehgeschwindigkeit gab es keine Unterschiede zwischen den Gruppen. Die schnelle Gehgeschwindigkeit verbesserte sich unter PT3 vom Ausgangswert bis 2 Monate nach der Intervention signifikant stärker als unter STT (MD 0,030; 95 %-KI 0,002 bis 0,059; P = ,04). Die Muskelkraft (Muskelpower) stieg unmittelbar nach der Intervention in der PT3-Gruppe signifikant stärker an (MD 52,01; 95 %-KI 5,63 bis 98,39; P = ,03).",
+   "praxis": "Power-Training kombiniert mit hochintensivem Intervall-Laufbandtraining war einer gleich dosierten Kombination aus traditionellem Krafttraining und Lauftraining mit gleichmäßiger Geschwindigkeit überlegen, um die Muskelkraft unmittelbar nach dem Training und die schnelle Gehgeschwindigkeit 2 Monate nach dem Training zu verbessern. Die nach PT3 erhöhte Schrittfrequenz-Intensität blieb zu den Nachuntersuchungszeitpunkten nicht erhalten.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/41784138/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Power Training Combined With Interval Treadmill Training in Cerebral Palsy: An RCT.",
+   "pruefung": 2,
+   "praxisLabel": "Fazit der Autoren (laut Abstract)"
+  }
+ ]
+}
