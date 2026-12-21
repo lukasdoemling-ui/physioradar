@@ -1,11 +1,9 @@
 name: Feed aktualisieren
 
 on:
-  # Täglicher Lauf PAUSIERT (Vorführ-Modus, keine laufenden Kosten).
-  # Zum Einschalten die drei Zeilen unten wieder aktivieren (# entfernen):
-  # schedule:
-  #   - cron: "17 3 * * *"   # täglich ca. 04:17 / 05:17 Uhr deutscher Zeit
-  workflow_dispatch: {}     # nur manuell startbar ("Run workflow")
+  schedule:
+    - cron: "17 3 * * *"   # täglich ca. 04:17 / 05:17 Uhr deutscher Zeit
+  workflow_dispatch: {}     # zusätzlich manuell startbar ("Run workflow")
 
 permissions:
   contents: write
@@ -67,7 +65,7 @@ jobs:
         env:
           LOCAL_LLM_URL: ${{ steps.llm.outputs.url }}
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
-          OURADAR_MAX_NEW: "30"   # Vorführ-Modus: höchstens 30 neue Studien pro Lauf (je Bereich drei)
+          OURADAR_MAX_NEW: "40"   # höchstens 40 neue Studien pro Lauf
           # Nur zum eigenen Testen als Rückfall (Google erlaubt den kostenlosen Zugang nicht für Apps mit Nutzern in der EU):
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
         run: |
