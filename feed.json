@@ -1,94 +1,148 @@
 {
  "version": 1,
- "generated": "2026-12-23T10:03:13.800Z",
+ "generated": "2026-12-24T10:19:49.342Z",
  "lastAwmfCheck": null,
  "awmfStand": null,
  "awmfBackfill5": true,
  "diagnose": {
-  "lauf": "2026-12-23T09:56:42.586Z",
+  "lauf": "2026-12-24T10:18:10.360Z",
   "ki": "Claude",
-  "versucht": 39,
-  "kurzOk": 26,
-  "irrelevant": 1,
+  "versucht": 10,
+  "kurzOk": 4,
+  "irrelevant": 0,
   "nachgeholt": 0,
   "gruende": {
-   "zu lang": 23,
-   "Gegenprüfung: nicht belegt": 159,
-   "Einordnung verworfen": 9,
-   "nichts eindeutig belegt – nur Titel": 11,
-   "Zahl nicht in der Quelle": 14,
-   "Gegenprüfung nicht möglich": 1
+   "Gegenprüfung: nicht belegt": 62,
+   "nichts eindeutig belegt – nur Titel": 5,
+   "zu lang": 2,
+   "Zahl nicht in der Quelle": 5,
+   "Gegenprüfung nicht möglich": 2
   },
   "beispiele": [
    {
-    "pmid": "43200285",
+    "pmid": "43233384",
     "nichtBelegt": [
-     "Die Studie untersuchte, ob Dry Needling an myofaszialen Triggerpunkten des M. iliopsoas die klinischen Ergebnisse bei Patienten mit chronischen Kreuzschmerzen verbessert.",
-     "Es handelte sich um eine einfach verblindete randomisierte kontrollierte Studie mit 40 Teilnehmenden, die 1:1 einer Kontroll- oder Interventionsgruppe zugeteilt wurden.",
-     "Die Interventionsgruppe zeigte gegenüber der Kontrollgruppe signifikant größere Verbesserungen bei der Kreuzschmerzintensität (NPRS: 3,95 ± 0,40 vs."
+     "Die Studie untersuchte, ob eine textnachrichtenbasierte Selbstmanagement-Intervention (TEXT4myBACK) bei Menschen mit akuten oder subakuten Kreuzschmerzen klinische, verhaltensbezogene und versorgungsbezogene Ergebnisse besser verbessert als eine Kontrollintervention mit Aufklärung.",
+     "In der randomisierten kontrollierten Studie wurden 304 Teilnehmende über 12 Monate nachverfolgt.",
+     "Im primären hierarchischen Kompositendpunkt war die Kontrollgruppe überlegen (WR 0,77; 95%-KI 0,67-0,88), vor allem durch den EQ-5D-VAS und die Mobilität."
     ]
    },
    {
-    "pmid": "42185688",
+    "pmid": "43230506",
     "nichtBelegt": [
-     "Die Autoren schließen, dass das kombinierte Training der Einatem- und Ausatemmuskulatur, integriert in die Thoraxphysiotherapie, Lungenfunktion, Atemmuskelkraft und Belastbarkeit bei pädiatrischen Nierentransplantierten signifikant verbessert und daher als wertvolle Ergänzung in der Rehabilitation nach der Transplantation angesehen werden kann."
+     "Untersucht wird, ob die Kombination aus Quanduzhong-Kapseln und lumbaler Schräg-Zug-Manipulation bei Patienten mit lumbalem Bandscheibenvorfall mit Radikulopathie und leichten Schmerzen wirksamer und sicherer ist als jede Behandlung allein.",
+     "In allen Gruppen verbesserte sich der Oswestry Disability Index (ODI) gegenüber dem Ausgangswert zu allen Messzeitpunkten signifikant.",
+     "Nach 2 Wochen war die Kombinationstherapie der Quanduzhong-Monotherapie beim ODI überlegen (mittlere Differenz 3,0; p = 0,03), ebenso bei der Bein-Schmerz-VAS (mittlere Differenz 0,4; p = 0,005)."
     ]
    },
    {
-    "pmid": "43200243",
+    "pmid": "42307582",
     "nichtBelegt": [
-     "Es handelt sich um eine randomisierte Zwei-Perioden-Crossover-Studie mit 28 Patienten (je 14 in der Massage-zuerst- und der Kontroll-zuerst-Sequenz). (Zahl nicht in der Quelle: 28)",
-     "Die Autoren schlussfolgern, dass traditionelle thailändische Massage die zerebrovaskuläre Reaktivität und die autonome Entspannung bei Menschen mit subakutem bis chronischem ischämischem Schlaganfall akut verbessern kann, was ihre mögliche Rolle als unterstützende Rehabilitationstherapie stützt."
+     "Es handelt sich um eine systematische Übersichtsarbeit mit Metaanalyse; eingeschlossen wurden 19 Studien. (Zahl nicht in der Quelle: 19)",
+     "Untersucht wurde, welche Wirkungen Erholungstherapie auf psychische und soziale Ergebnisse bei Schlaganfall-Überlebenden hat, und welche zentralen Merkmale der Intervention dabei eine Rolle spielen.",
+     "Eine kunstbasierte Erholungstherapie könnte depressive Symptome lindern; über 3 Monate hinaus zeigte sich kein bedeutsamer, anhaltender Effekt."
     ]
    },
    {
-    "pmid": "43188975",
+    "pmid": "42190170",
     "nichtBelegt": [
-     "Sowohl die Kontroll- als auch die Interventionsgruppe zeigten signifikante Verbesserungen bei der Schmerzintensität (NPRS) und beim zervikalen Bewegungsumfang.",
-     "Die Interventionsgruppe erzielte bessere Ergebnisse mit großem Effekt bei NPRS, Flexion, Extension und Seitneigung rechts.",
-     "Bei Seitneigung links sowie bei Rotation links und rechts wurde ein mittlerer Effekt gefunden."
+     "Die Meta-Analyse verglich die Wirksamkeit eines fortgeschrittenen pflegerischen Programms mit der üblichen Pflege bei Schlaganfallpatienten hinsichtlich Prognose und Lebensqualität.",
+     "Eingeschlossen wurden randomisiert kontrollierte Studien, insgesamt 18 Studien mit 2845 Teilnehmenden.",
+     "Im Vergleich zur üblichen Pflege verbesserte das fortgeschrittene pflegerische Programm den Barthel-Index (SMD 0,70), was auf eine Verbesserung der Alltagsaktivitäten hindeutet."
     ]
    },
    {
-    "pmid": "43181767",
+    "pmid": "43173383",
     "nichtBelegt": [
-     "Es handelt sich um eine randomisierte kontrollierte Studie mit Teilnehmenden im Alter von 35 bis 50 Jahren; die Fallzahl wird im Abstract nicht angegeben.",
-     "Innerhalb der Gruppen verbesserten sich in der Interventionsgruppe alle genannten Größen signifikant.",
-     "Die Autoren schlussfolgern, dass DNS der Standardbehandlung überlegen ist und in allen Messgrößen klinisch bedeutsame Verbesserungen erzielt."
-    ]
-   },
-   {
-    "pmid": "42715899",
-    "nichtBelegt": [
-     "Die Studie untersucht, wie wirksam und sicher Tofacitinib, ein oral einzunehmender JAK-Inhibitor, bei Patienten mit Morbus Bechterew (Ankylosierende Spondylitis) ist.",
-     "Tofacitinib erhöhte die Ansprechraten signifikant (ASAS20, ASAS40, ASAS-PR sowie BASDAI50) und verbesserte Krankheitsaktivität, körperliche Funktion und Lebensqualität.",
-     "Die Autoren schlussfolgern, dass Tofacitinib eine wirksame und insgesamt gut verträgliche aktive Therapie bei Morbus Bechterew ist, die Krankheitsaktivität, körperliche Funktion und Lebensqualität deutlich verbessert, wobei das Risiko für Infekte der oberen Atemwege erhöht sein kann."
-    ]
-   },
-   {
-    "pmid": "43178851",
-    "nichtBelegt": [
-     "Verglichen wurde systematisch die Wirksamkeit hochfrequenter und niederfrequenter rTMS bei motorischen Störungen der oberen Extremität nach Schlaganfall, zudem wurde der Einfluss des Krankheitsstadiums per Subgruppenanalyse untersucht.",
-     "Eingeschlossen wurden 23 randomisierte kontrollierte Studien (Fallzahl der Gesamtstichprobe laut Abstract nicht angegeben).",
-     "In der akuten Subgruppe fand sich für hochfrequente rTMS ein statistisch signifikanter, klinisch aber bescheidener Unterschied (MD = 2,76; 95%-KI 0,74 bis 4,77; p = 0,007)."
-    ]
-   },
-   {
-    "pmid": "43067211",
-    "nichtBelegt": [
-     "Die Fallzahl ist im Abstract nicht angegeben; es handelt sich um eine systematische Übersichtsarbeit mit Metaanalyse, in die 29 Studien eingeschlossen wurden, von denen 26 quantitativ ausgewertet wurden. (Zahl nicht in der Quelle: 29)",
-     "Die Studie untersucht, welche Wirkungen Bewegungstraining auf die Lebensqualität sowie auf körperliche und psychische Gesundheitsergebnisse bei Menschen mit Multipler Sklerose hat.",
-     "Die Fallzahl ist im Abstract nicht angegeben; es handelt sich um eine systematische Übersichtsarbeit mit Metaanalyse, in die 29 Studien eingeschlossen wurden, von denen 26 quantitativ ausgewertet wurden."
+     "Eingeschlossen wurden 10 epidemiologische Studien, überwiegend Fall-Kontroll-Studien, mit insgesamt 93.474 Personen im 1-Tages-Zeitfenster und 1.366.036 im 7-Tages-Zeitfenster.",
+     "Für das 7-Tages-Zeitfenster ergab sich eine signifikante Assoziation (OR = 1,76; 1,04-3,00; P = 0,0363).",
+     "Die Prädiktionsintervalle waren über alle Zeitfenster sehr breit, und die Sicherheit der Evidenz war gering bis sehr gering."
     ]
    }
   ],
-  "zweiterVersuch": 33,
-  "nurFazit": 13,
-  "aenderungOk": 16,
-  "protokolle": 1
+  "zweiterVersuch": 9,
+  "protokolle": 1,
+  "nurFazit": 3,
+  "aenderungOk": 2
  },
  "hinweis": "KI-erstellte Zusammenfassungen (ki: true) sind nicht ärztlich geprüft. Maßgeblich ist die verlinkte Originalquelle. Publikationsdaten: PubMed®/NLM.",
  "items": [
+  {
+   "id": "pm43233384",
+   "typ": "studie",
+   "status": "RCT · JMIR Mhealth Uhealth",
+   "datum": "2026-12",
+   "bereich": [
+    "ws",
+    "geri"
+   ],
+   "titel": "Eine Text-Message-Intervention (TEXT4myBACK) zur Unterstützung von Menschen mit Kreuzschmerzen: randomisierte kontrollierte Studie",
+   "quelle": "Ferreira et al., JMIR Mhealth Uhealth 2026 · PMID 43233384",
+   "kurz": "",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43233384/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "A Text Message Intervention (TEXT4myBACK) to Support People With Low Back Pain: Randomized Controlled Trial.",
+   "pruefung": 2
+  },
+  {
+   "id": "pm43229463",
+   "typ": "studie",
+   "status": "RCT · Eur J Clin Invest",
+   "datum": "2026-12",
+   "bereich": [
+    "kardio"
+   ],
+   "titel": "Telerehabilitationsbasiertes kombiniertes Einatmungs- und Ausatmungstraining bei niedrigem Risiko für ischämische Herzkrankheit (CIER-IHD-Studie): Eine doppelblinde randomisierte kontrollierte Studie",
+   "quelle": "Fabero-Garrido et al., Eur J Clin Invest 2026 · PMID 43229463",
+   "kurz": "Es wurde untersucht, ob das Hinzufügen von Ausatemmuskeltraining (EMT) zum Einatemmuskeltraining (IMT) bei Menschen mit niedrigem Risiko für ischämische Herzkrankheit zusätzlichen Nutzen bringt. Die Studie war eine doppelblinde randomisierte kontrollierte Studie mit 104 Teilnehmenden, die auf vier Gruppen verteilt wurden. Zwischen den Gruppen gab es keine Unterschiede bei der gesundheitsbezogenen Lebensqualität, der Handkraft, der Leistungsabgabe oder den selbst eingeschätzten Gesundheitsmaßen. Nach 8 Wochen zeigten die aktiven Gruppen bessere Werte bei Atemmuskelkraft und Beinkraft als die Sham-Gruppen.",
+   "praxis": "Acht Wochen IMT oder IMT + EMT verbesserten die Atemmuskelfunktion und die Leistungsfähigkeit der Beine, aber es wurde kein Nutzen für die Lebensqualität, die Belastbarkeit oder die selbst eingeschätzte Gesundheit bei Menschen mit niedrigem Risiko für ischämische Herzkrankheit festgestellt. Abgesehen von einem Vorteil bei der Ausatemkraft brachte das vorherige Atemtraining keinen Zusatznutzen für die anschließende kardiale Rehabilitation.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43229463/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Telerehabilitation-Based Combined Inspiratory and Expiratory Training in Low-Risk Ischemic Heart Disease (CIER-IHD Trial): A Double-Blind Randomized Controlled Trial.",
+   "pruefung": 2,
+   "praxisLabel": "Fazit der Autoren (laut Abstract)"
+  },
+  {
+   "id": "pm43230506",
+   "typ": "studie",
+   "status": "RCT · Pain Res Manag",
+   "datum": "2026-12",
+   "bereich": [
+    "ws",
+    "schmerz"
+   ],
+   "titel": "Kombination von Quanduzhong-Kapseln und lumbaler Schräg-Zug-Manipulation bei leichten Schmerzen bei lumbalem Bandscheibenvorfall mit Radikulopathie: Eine multizentrische, randomisierte kontrollierte Studie mit drei Armen und Parallelgruppen",
+   "quelle": "Lu et al., Pain Res Manag 2026 · PMID 43230506",
+   "kurz": "",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43230506/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Combination of Quanduzhong Capsules and Lumbar Oblique Pull Manipulation for Mild Pain in Lumbar Disc Herniation With Radiculopathy: A Multicenter, Randomized, Three-Arm, Parallel-Group Controlled Trial.",
+   "pruefung": 2
+  },
+  {
+   "id": "pm43229948",
+   "typ": "studie",
+   "status": "RCT · Top Spinal Cord Inj Rehabil",
+   "datum": "2026-12",
+   "bereich": [
+    "neuro"
+   ],
+   "titel": "Individuelle Unterschiede in der Reorganisation sensomotorischer Netzwerke spiegeln die motorische Erholung nach FES-unterstütztem Radfahren bei chronischer Querschnittlähmung wider: Eine randomisierte Pilotstudie",
+   "quelle": "Ismaila et al., Top Spinal Cord Inj Rehabil 2026 · PMID 43229948",
+   "kurz": "Fazit der Autoren: Der erwartete Gruppenvorteil von FES-unterstütztem gegenüber passivem Radfahren wurde nicht bestätigt. Die Ergebnisse legen nahe, dass die zeitliche Stabilität der Zugehörigkeit zu sensomotorischen Netzwerk-Gemeinschaften bedeutsame individuelle Unterschiede in der Neuroplastizität nach radfahrbasierter Rehabilitation bei chronischer Querschnittlähmung erfassen kann. Der RC sollte als möglicher Zusammenhang mit dem Rehabilitationsansprechen weiter untersucht werden.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43229948/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Individual Differences in Sensorimotor Network Reorganization Track Motor Recovery Following FES-Assisted Cycling in Chronic SCI: A Randomized Pilot Study.",
+   "pruefung": 2,
+   "kurzTyp": "fazit"
+  },
   {
    "id": "pm43226384",
    "typ": "studie",
@@ -917,6 +971,26 @@
    "pruefung": 2
   },
   {
+   "id": "pm42928993",
+   "typ": "studie",
+   "status": "Meta-Analyse · Br J Clin Pharmacol",
+   "datum": "2026-10",
+   "bereich": [
+    "kardio"
+   ],
+   "titel": "Kardiovaskuläre Ergebnisse von SGLT2-Inhibitoren über das Spektrum des Myokardinfarkts: Eine systematische Übersicht und Metaanalyse",
+   "quelle": "Elazab et al., Br J Clin Pharmacol 2027 · PMID 42928993",
+   "kurz": "Fazit der Autoren: Die Autoren schließen, dass SGLT2-Inhibitoren Krankenhausaufnahmen wegen Herzinsuffizienz nach Myokardinfarkt reduzieren, dieser Nutzen aber vorsichtig zu interpretieren ist wegen Effekten kleiner Studien und möglichem Publikationsbias. Der Vorteil bei der Gesamtsterblichkeit wird von den Beobachtungsstudien getragen; die randomisierten Studien zeigen einen günstigen, aber nicht signifikanten Trend.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42928993/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Cardiovascular outcomes of SGLT2 inhibitors across the spectrum of myocardial infarction: A systematic review and meta-analysis.",
+   "pruefung": 2,
+   "aenderung": "Die Arbeit stützt einen möglichen Nutzen von SGLT2-Inhibitoren bei Herzinsuffizienzaufnahmen nach Myokardinfarkt, bleibt aber wegen der Einschränkungen durch Studiendesign und Publikationsbias vorsichtig zu bewerten.",
+   "kurzTyp": "fazit"
+  },
+  {
    "id": "pm42851127",
    "typ": "studie",
    "status": "RCT · Mov Disord Clin Pract",
@@ -1075,15 +1149,17 @@
    "status": "Meta-Analyse · BMC Neurol",
    "datum": "2026-09",
    "bereich": [
-    "neuro"
+    "ws"
    ],
-   "titel": "Association between chiropractic spinal manipulation and adverse vascular events of the head and neck: systematic review and meta-analysis.",
+   "titel": "Zusammenhang zwischen chiropraktischer Wirbelsäulenmanipulation und unerwünschten vaskulären Ereignissen des Kopfes und Halses: systematische Übersicht und Metaanalyse",
    "quelle": "Trager et al., BMC Neurol 2026 · PMID 43173383",
    "kurz": "",
    "praxis": "",
    "link": "https://pubmed.ncbi.nlm.nih.gov/43173383/",
-   "ki": false,
-   "quelleTyp": "pubmed"
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Association between chiropractic spinal manipulation and adverse vascular events of the head and neck: systematic review and meta-analysis.",
+   "pruefung": 2
   },
   {
    "id": "pm42773001",
@@ -1813,6 +1889,40 @@
    "kurzTyp": "fazit"
   },
   {
+   "id": "pm42324636",
+   "typ": "studie",
+   "status": "Meta-Analyse · PM R",
+   "datum": "2026-06",
+   "bereich": [
+    "neuro"
+   ],
+   "titel": "Innovative technologies for gait rehabilitation in incomplete spinal cord injury: A systematic review and meta-analysis.",
+   "quelle": "de Carvalho et al., PM R 2026 · PMID 42324636",
+   "kurz": "",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42324636/",
+   "ki": false,
+   "quelleTyp": "pubmed"
+  },
+  {
+   "id": "pm42307582",
+   "typ": "studie",
+   "status": "Meta-Analyse · Disabil Rehabil",
+   "datum": "2026-06",
+   "bereich": [
+    "neuro"
+   ],
+   "titel": "Wirkungen von Erholungstherapie (recreational therapy) auf psychische und soziale Ergebnisse bei Schlaganfall-Überlebenden: eine systematische Übersichtsarbeit und Metaanalyse",
+   "quelle": "Sun et al., Disabil Rehabil 2026 · PMID 42307582",
+   "kurz": "",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42307582/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Effects of recreational therapy on psychological and social outcomes among stroke survivors: a systematic review and meta-analysis.",
+   "pruefung": 2
+  },
+  {
    "id": "pm42335365",
    "typ": "studie",
    "status": "Meta-Analyse · J Neurol Phys Ther",
@@ -2006,6 +2116,44 @@
    "quelleTyp": "pubmed",
    "originaltitel": "Effect of stretching and strengthening exercises alone or combined with myofascial reorganization for women with genito-pelvic/penetration pain disorder: A pilot randomized trial.",
    "pruefung": 2,
+   "kurzTyp": "fazit"
+  },
+  {
+   "id": "pm42190170",
+   "typ": "studie",
+   "status": "Meta-Analyse · Top Stroke Rehabil",
+   "datum": "2026-05",
+   "bereich": [
+    "neuro"
+   ],
+   "titel": "Die Auswirkungen eines fortgeschrittenen pflegerischen Programms auf die Lebensqualität und psychischen Ergebnisse von Schlaganfallpatienten: eine Meta-Analyse",
+   "quelle": "Ye et al., Top Stroke Rehabil 2027 · PMID 42190170",
+   "kurz": "",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42190170/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "The effects of advanced nursing program on the quality of life and psychological outcomes of patients with stroke: a meta-analysis.",
+   "pruefung": 2
+  },
+  {
+   "id": "pm42157052",
+   "typ": "studie",
+   "status": "RCT · PM R",
+   "datum": "2026-05",
+   "bereich": [
+    "neuro"
+   ],
+   "titel": "Effekt einer auf virtuellem Gehen und therapeutischer Bewegung basierenden Intervention auf Gangbild und Gleichgewicht bei Menschen mit unvollständiger Rückenmarksverletzung",
+   "quelle": "Mollà-Casanova et al., PM R 2026 · PMID 42157052",
+   "kurz": "Fazit der Autoren: Die Autoren schließen, dass die Ergänzung eines Bewegungsprogramms durch eine VW-Intervention Gangbild und Gleichgewicht bei Menschen mit unvollständiger Rückenmarksverletzung verbessern könnte.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42157052/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Effect of a virtual walking and therapeutic exercise-based intervention on gait and balance in people with incomplete spinal cord injury.",
+   "pruefung": 2,
+   "aenderung": "Die Ergebnisse deuten darauf hin, dass virtuelles Gehen als Ergänzung zu einem Bewegungsprogramm das Gangbild und das Gleichgewicht verbessern könnte; dies bedarf jedoch weiterer Bestätigung.",
    "kurzTyp": "fazit"
   },
   {
