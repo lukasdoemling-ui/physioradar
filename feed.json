@@ -1,72 +1,99 @@
 {
  "version": 1,
- "generated": "2026-12-24T10:19:49.342Z",
+ "generated": "2026-12-25T10:28:37.284Z",
  "lastAwmfCheck": null,
  "awmfStand": null,
  "awmfBackfill5": true,
  "diagnose": {
-  "lauf": "2026-12-24T10:18:10.360Z",
+  "lauf": "2026-12-25T10:27:27.986Z",
   "ki": "Claude",
-  "versucht": 10,
-  "kurzOk": 4,
+  "versucht": 6,
+  "kurzOk": 5,
   "irrelevant": 0,
-  "nachgeholt": 0,
+  "nachgeholt": 1,
   "gruende": {
-   "Gegenprüfung: nicht belegt": 62,
-   "nichts eindeutig belegt – nur Titel": 5,
-   "zu lang": 2,
-   "Zahl nicht in der Quelle": 5,
-   "Gegenprüfung nicht möglich": 2
+   "Gegenprüfung: nicht belegt": 18,
+   "Einordnung verworfen": 3,
+   "zu lang": 3,
+   "nichts eindeutig belegt – nur Titel": 1,
+   "Zahl nicht in der Quelle": 1,
+   "Gegenprüfung nicht möglich": 1
   },
   "beispiele": [
    {
-    "pmid": "43233384",
+    "pmid": "42077180",
     "nichtBelegt": [
-     "Die Studie untersuchte, ob eine textnachrichtenbasierte Selbstmanagement-Intervention (TEXT4myBACK) bei Menschen mit akuten oder subakuten Kreuzschmerzen klinische, verhaltensbezogene und versorgungsbezogene Ergebnisse besser verbessert als eine Kontrollintervention mit Aufklärung.",
-     "In der randomisierten kontrollierten Studie wurden 304 Teilnehmende über 12 Monate nachverfolgt.",
-     "Im primären hierarchischen Kompositendpunkt war die Kontrollgruppe überlegen (WR 0,77; 95%-KI 0,67-0,88), vor allem durch den EQ-5D-VAS und die Mobilität."
-    ]
-   },
-   {
-    "pmid": "43230506",
-    "nichtBelegt": [
-     "Untersucht wird, ob die Kombination aus Quanduzhong-Kapseln und lumbaler Schräg-Zug-Manipulation bei Patienten mit lumbalem Bandscheibenvorfall mit Radikulopathie und leichten Schmerzen wirksamer und sicherer ist als jede Behandlung allein.",
-     "In allen Gruppen verbesserte sich der Oswestry Disability Index (ODI) gegenüber dem Ausgangswert zu allen Messzeitpunkten signifikant.",
-     "Nach 2 Wochen war die Kombinationstherapie der Quanduzhong-Monotherapie beim ODI überlegen (mittlere Differenz 3,0; p = 0,03), ebenso bei der Bein-Schmerz-VAS (mittlere Differenz 0,4; p = 0,005)."
-    ]
-   },
-   {
-    "pmid": "42307582",
-    "nichtBelegt": [
-     "Es handelt sich um eine systematische Übersichtsarbeit mit Metaanalyse; eingeschlossen wurden 19 Studien. (Zahl nicht in der Quelle: 19)",
-     "Untersucht wurde, welche Wirkungen Erholungstherapie auf psychische und soziale Ergebnisse bei Schlaganfall-Überlebenden hat, und welche zentralen Merkmale der Intervention dabei eine Rolle spielen.",
-     "Eine kunstbasierte Erholungstherapie könnte depressive Symptome lindern; über 3 Monate hinaus zeigte sich kein bedeutsamer, anhaltender Effekt."
-    ]
-   },
-   {
-    "pmid": "42190170",
-    "nichtBelegt": [
-     "Die Meta-Analyse verglich die Wirksamkeit eines fortgeschrittenen pflegerischen Programms mit der üblichen Pflege bei Schlaganfallpatienten hinsichtlich Prognose und Lebensqualität.",
-     "Eingeschlossen wurden randomisiert kontrollierte Studien, insgesamt 18 Studien mit 2845 Teilnehmenden.",
-     "Im Vergleich zur üblichen Pflege verbesserte das fortgeschrittene pflegerische Programm den Barthel-Index (SMD 0,70), was auf eine Verbesserung der Alltagsaktivitäten hindeutet."
-    ]
-   },
-   {
-    "pmid": "43173383",
-    "nichtBelegt": [
-     "Eingeschlossen wurden 10 epidemiologische Studien, überwiegend Fall-Kontroll-Studien, mit insgesamt 93.474 Personen im 1-Tages-Zeitfenster und 1.366.036 im 7-Tages-Zeitfenster.",
-     "Für das 7-Tages-Zeitfenster ergab sich eine signifikante Assoziation (OR = 1,76; 1,04-3,00; P = 0,0363).",
-     "Die Prädiktionsintervalle waren über alle Zeitfenster sehr breit, und die Sicherheit der Evidenz war gering bis sehr gering."
+     "Es wurde untersucht, ob ein achtwöchiges Ganzkörpervibrationstraining die Spastik der unteren Extremität bei Schlaganfallüberlebenden verringert.",
+     "In der Interventionsgruppe sank die Spastik der Wadenmuskulatur (M. triceps surae) laut Modified Ashworth Scale vom Ausgangswert bis zur Mitte der Intervention um durchschnittlich 0,45 Punkte, und dieser Wert blieb nach der Intervention erhalten.",
+     "Die Autoren schließen, dass Ganzkörpervibrationstherapie zu Verbesserungen der Spastik der unteren Extremität bei Schlaganfallüberlebenden beitragen kann und einige moderate Effektstärken zeigt."
     ]
    }
   ],
-  "zweiterVersuch": 9,
-  "protokolle": 1,
-  "nurFazit": 3,
+  "zweiterVersuch": 6,
+  "nurFazit": 5,
   "aenderungOk": 2
  },
  "hinweis": "KI-erstellte Zusammenfassungen (ki: true) sind nicht ärztlich geprüft. Maßgeblich ist die verlinkte Originalquelle. Publikationsdaten: PubMed®/NLM.",
  "items": [
+  {
+   "id": "pm43237428",
+   "typ": "studie",
+   "status": "RCT · CNS Neurosci Ther",
+   "datum": "2026-12",
+   "bereich": [
+    "neuro"
+   ],
+   "titel": "Integrative Medizin moduliert die Gehirnaktivität und verbessert die kognitive Funktion bei kognitiver Beeinträchtigung nach Schlaganfall",
+   "quelle": "Li et al., CNS Neurosci Ther 2026 · PMID 43237428",
+   "kurz": "Fazit der Autoren: Im Vergleich zur alleinigen konventionellen Rehabilitation war die Kombination aus Akupunktur und Kräutermedizin mit größeren Verbesserungen der kognitiven Funktion, der Alltagsfähigkeiten und depressiver Symptome bei PSCI-Patienten assoziiert. Die explorativen rs-fMRT-Analysen in einer kleinen Stichprobe zeigten regionale Veränderungen der Hirnaktivität, deren Zusammenhang mit den klinischen Verbesserungen jedoch unklar bleibt. Weitere Validierung in größeren multizentrischen Studien ist erforderlich.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43237428/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Integrative Medicine Modulates Brain Activity and Improves Cognitive Function in Post-Stroke Cognitive Impairment.",
+   "pruefung": 2,
+   "aenderung": "Die Studie stützt den Einsatz von Akupunktur plus Kräutermedizin als mögliche Ergänzung zur konventionellen Rehabilitation bei PSCI, wobei die Autoren weitere größere multizentrische Studien für nötig halten.",
+   "kurzTyp": "fazit"
+  },
+  {
+   "id": "pm43237762",
+   "typ": "studie",
+   "status": "Meta-Analyse · Adv Respir Med",
+   "datum": "2026-12",
+   "bereich": [
+    "kardio",
+    "schmerz"
+   ],
+   "titel": "Die Wirkung von Interventionen mit langsamer Atmung auf die Blutdruckwerte bei Erwachsenen mit Hypertonie: Ein systematischer Review mit Meta-Analyse",
+   "quelle": "Themistocleous et al., Adv Respir Med 2026 · PMID 43237762",
+   "kurz": "Fazit der Autoren: Langsame Atmungsinterventionen können den Blutdruck bei Erwachsenen mit Hypertonie senken, die Befunde bleiben jedoch unsicher. Gründe sind die geringe Zahl unabhängiger Studien, die erhebliche Heterogenität, methodische Schwächen und die sehr niedrige Evidenzsicherheit. Der Verlust der statistischen Signifikanz unter REML-Hartung-Knapp-Inferenz schränkt das Vertrauen in die Schätzungen weiter ein. Ob verlängerte Ausatmung über andere langsame Atemmuster hinaus zusätzlich wirkt, ist derzeit nicht geklärt.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43237762/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "The Effects of Slow-Breathing Interventions on Blood Pressure Parameters in Adults with Hypertension: A Systematic Review with Meta-Analysis.",
+   "pruefung": 2,
+   "kurzTyp": "fazit"
+  },
+  {
+   "id": "pm43236593",
+   "typ": "studie",
+   "status": "Meta-Analyse · Front Neurol",
+   "datum": "2026-12",
+   "bereich": [
+    "neuro"
+   ],
+   "titel": "Kombinierte bilaterale vs. unilaterale rTMS zur motorischen Erholung nach Schlaganfall: systematische Übersichtsarbeit und Meta-Analyse",
+   "quelle": "Kannan et al., Front Neurol 2026 · PMID 43236593",
+   "kurz": "Fazit der Autoren: Die kombinierte bilaterale rTMS zeigt derzeit keine eindeutige Überlegenheit gegenüber unilateraler hochfrequenter oder niederfrequenter Stimulation zur motorischen Erholung nach Schlaganfall. Ein Nutzen gegenüber Scheinstimulation wurde beobachtet, war aber grenzwertig signifikant und von starker Heterogenität begleitet. Die geringe Zahl an Studien, die weiten Konfidenzintervalle und die starke Heterogenität erlauben nach Angaben der Autoren keine sicheren Schlussfolgerungen oder Änderungen der klinischen Praxis; größere, standardisierte randomisierte Studien werden benötigt.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43236593/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Combined bilateral vs. unilateral rTMS for post-stroke motor recovery: a systematic review and meta-analysis.",
+   "pruefung": 2,
+   "kurzTyp": "fazit"
+  },
   {
    "id": "pm43233384",
    "typ": "studie",
@@ -969,6 +996,26 @@
    "quelleTyp": "pubmed",
    "originaltitel": "Internet-Delivered Cognitive Behavioral Therapy for Pediatric Chronic Pain: A Systematic Review and Meta-Analysis.",
    "pruefung": 2
+  },
+  {
+   "id": "pm43235415",
+   "typ": "studie",
+   "status": "RCT · Trials",
+   "datum": "2026-10",
+   "bereich": [
+    "knie",
+    "geri"
+   ],
+   "titel": "Wirkung von Core-Stabilisierungsübungen auf Gleichgewicht und Lebensqualität bei Patienten nach Knieendoprothese im Gazastreifen, Palästina: eine randomisierte kontrollierte Studie",
+   "quelle": "Mousa et al., Trials 2026 · PMID 43235415",
+   "kurz": "Fazit der Autoren: Die Autoren schließen, dass das Hinzufügen von Core-Stabilisierungsübungen zur konventionellen postoperativen Physiotherapie zusätzlichen Nutzen bringen kann, besonders für Gleichgewicht und Lebensqualität. Sie weisen jedoch darauf hin, dass die Verbesserungen gegenüber dem frühen postoperativen Ausgangswert zum Teil auf die natürliche postoperative Erholung zurückzuführen sein können.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43235415/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Effect of core stabilization exercises on balance and quality of life among patients with total knee replacement in Gaza Strip, Palestine: a randomized controlled trial.",
+   "pruefung": 2,
+   "kurzTyp": "fazit"
   },
   {
    "id": "pm42928993",
@@ -1896,13 +1943,17 @@
    "bereich": [
     "neuro"
    ],
-   "titel": "Innovative technologies for gait rehabilitation in incomplete spinal cord injury: A systematic review and meta-analysis.",
+   "titel": "Innovative Technologien für die Gangrehabilitation bei unvollständiger Rückenmarksverletzung: Ein systematisches Review und eine Meta-Analyse",
    "quelle": "de Carvalho et al., PM R 2026 · PMID 42324636",
-   "kurz": "",
+   "kurz": "Fazit der Autoren: RAGT scheint die am konsistentesten wirksame Intervention zur Verbesserung gangbezogener Outcomes bei iSCI zu sein. Zusätzliche hochwertige randomisierte kontrollierte Studien sind jedoch nötig, um diese Befunde zu bestätigen und die klinische Entscheidungsfindung zu unterstützen.",
    "praxis": "",
    "link": "https://pubmed.ncbi.nlm.nih.gov/42324636/",
-   "ki": false,
-   "quelleTyp": "pubmed"
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Innovative technologies for gait rehabilitation in incomplete spinal cord injury: A systematic review and meta-analysis.",
+   "pruefung": 2,
+   "aenderung": "Laut dieser Arbeit scheint robotergestütztes Gangtraining bei unvollständiger Rückenmarksverletzung die konsistenteste Wirkung auf gangbezogene Outcomes zu haben, wobei die Autoren weitere hochwertige Studien für eine Bestätigung fordern.",
+   "kurzTyp": "fazit"
   },
   {
    "id": "pm42307582",
@@ -2117,6 +2168,24 @@
    "originaltitel": "Effect of stretching and strengthening exercises alone or combined with myofascial reorganization for women with genito-pelvic/penetration pain disorder: A pilot randomized trial.",
    "pruefung": 2,
    "kurzTyp": "fazit"
+  },
+  {
+   "id": "pm42077180",
+   "typ": "studie",
+   "status": "RCT · Top Stroke Rehabil",
+   "datum": "2026-05",
+   "bereich": [
+    "neuro"
+   ],
+   "titel": "Auswirkungen von Ganzkörpervibrationstraining auf die Spastik der unteren Extremität bei Schlaganfallüberlebenden: eine einfach verblindete randomisierte kontrollierte Studie",
+   "quelle": "Dong et al., Top Stroke Rehabil 2027 · PMID 42077180",
+   "kurz": "",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42077180/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Effects of whole-body vibration exercise on lower limb spasticity for stroke survivors: a single-blind randomized controlled trial.",
+   "pruefung": 2
   },
   {
    "id": "pm42190170",
