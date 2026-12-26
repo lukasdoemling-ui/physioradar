@@ -1,37 +1,18 @@
 {
  "version": 1,
- "generated": "2026-12-25T10:28:37.284Z",
+ "generated": "2026-12-26T09:54:34.768Z",
  "lastAwmfCheck": null,
  "awmfStand": null,
  "awmfBackfill5": true,
  "diagnose": {
-  "lauf": "2026-12-25T10:27:27.986Z",
+  "lauf": "2026-12-26T09:54:34.760Z",
   "ki": "Claude",
-  "versucht": 6,
-  "kurzOk": 5,
+  "versucht": 0,
+  "kurzOk": 0,
   "irrelevant": 0,
-  "nachgeholt": 1,
-  "gruende": {
-   "Gegenprüfung: nicht belegt": 18,
-   "Einordnung verworfen": 3,
-   "zu lang": 3,
-   "nichts eindeutig belegt – nur Titel": 1,
-   "Zahl nicht in der Quelle": 1,
-   "Gegenprüfung nicht möglich": 1
-  },
-  "beispiele": [
-   {
-    "pmid": "42077180",
-    "nichtBelegt": [
-     "Es wurde untersucht, ob ein achtwöchiges Ganzkörpervibrationstraining die Spastik der unteren Extremität bei Schlaganfallüberlebenden verringert.",
-     "In der Interventionsgruppe sank die Spastik der Wadenmuskulatur (M. triceps surae) laut Modified Ashworth Scale vom Ausgangswert bis zur Mitte der Intervention um durchschnittlich 0,45 Punkte, und dieser Wert blieb nach der Intervention erhalten.",
-     "Die Autoren schließen, dass Ganzkörpervibrationstherapie zu Verbesserungen der Spastik der unteren Extremität bei Schlaganfallüberlebenden beitragen kann und einige moderate Effektstärken zeigt."
-    ]
-   }
-  ],
-  "zweiterVersuch": 6,
-  "nurFazit": 5,
-  "aenderungOk": 2
+  "nachgeholt": 0,
+  "gruende": {},
+  "beispiele": []
  },
  "hinweis": "KI-erstellte Zusammenfassungen (ki: true) sind nicht ärztlich geprüft. Maßgeblich ist die verlinkte Originalquelle. Publikationsdaten: PubMed®/NLM.",
  "items": [
