@@ -1,21 +1,259 @@
 {
  "version": 1,
- "generated": "2026-12-26T09:54:34.768Z",
+ "generated": "2026-12-27T10:20:12.147Z",
  "lastAwmfCheck": null,
  "awmfStand": null,
  "awmfBackfill5": true,
  "diagnose": {
-  "lauf": "2026-12-26T09:54:34.760Z",
+  "lauf": "2026-12-27T10:14:29.290Z",
   "ki": "Claude",
-  "versucht": 0,
-  "kurzOk": 0,
-  "irrelevant": 0,
+  "versucht": 38,
+  "kurzOk": 31,
+  "irrelevant": 4,
   "nachgeholt": 0,
-  "gruende": {},
-  "beispiele": []
+  "gruende": {
+   "Gegenprüfung: nicht belegt": 110,
+   "Zahl nicht in der Quelle": 13,
+   "zu lang": 16,
+   "Einordnung verworfen": 7,
+   "nichts eindeutig belegt – nur Titel": 3,
+   "Empfehlung, die nicht in der Quelle steht": 3
+  },
+  "beispiele": [
+   {
+    "pmid": "43092945",
+    "nichtBelegt": [
+     "Es handelt sich um eine systematische Übersichtsarbeit und Metaanalyse randomisiert-kontrollierter Studien; eingeschlossen wurden 17 Studien mit 905 Teilnehmenden. (Zahl nicht in der Quelle: 17)",
+     "Untersucht wurde, ob Krafttraining kombiniert mit Ernährungssupplementierung bei älteren Erwachsenen (≥ 60 Jahre) mit Sarkopenie wirkt und ob sich die Wirksamkeit je nach Einnahmezeitpunkt (nach dem Training oder täglich) unterscheidet.",
+     "Für die Ganganggeschwindigkeit fand sich kein klarer Effekt; der BMI unterschied sich bei täglicher Supplementierung nicht signifikant."
+    ]
+   },
+   {
+    "pmid": "43143543",
+    "nichtBelegt": [
+     "Die Studie war nicht darauf ausgelegt, Wirksamkeit nachzuweisen, daher müssen die Befunde in einer ausreichend großen Studie mit aktiver Vergleichsgruppe bestätigt werden. (Empfehlung, die nicht in der Quelle steht)",
+     "Die Studie untersuchte die kurzfristigen Effekte eines zweiwöchigen Balneotherapieprogramms auf Schmerz, körperliche Funktion, Müdigkeit und mechanische Schmerztoleranz sowie auf die lumbale Hauttemperatur bei älteren Menschen mit chronischen Kreuzschmerzen.",
+     "Eine Schmerzreduktion von mindestens 30 % erreichten 44 % der Balneotherapiegruppe und 17 % der Kontrollen."
+    ]
+   },
+   {
+    "pmid": "43032306",
+    "nichtBelegt": [
+     "Ein jüngeres Alter ging jedoch mit größeren Veränderungen im GMFM-66 und in den COPM-Leistungswerten einher.",
+     "Die Autoren schließen aus diesen explorativen Analysen, dass ein früherer Therapiebeginn mit größeren Verbesserungen der grobmotorischen und funktionellen Leistung einhergehen kann.",
+     "Auch die grobmotorischen Ausgangsfähigkeiten waren mit Veränderungen nach HABIT-ILE verbunden; sie könnten zur Variabilität der beobachteten Veränderungen beitragen und bedürfen weiterer Untersuchung in größeren Studien."
+    ]
+   }
+  ],
+  "zweiterVersuch": 29,
+  "aenderungOk": 23,
+  "nurFazit": 16
  },
  "hinweis": "KI-erstellte Zusammenfassungen (ki: true) sind nicht ärztlich geprüft. Maßgeblich ist die verlinkte Originalquelle. Publikationsdaten: PubMed®/NLM.",
  "items": [
+  {
+   "id": "pm43155887",
+   "typ": "studie",
+   "status": "RCT · Musculoskeletal Care",
+   "datum": "2026-12",
+   "bereich": [
+    "schulter",
+    "schmerz"
+   ],
+   "titel": "Vergleichende Effekte von Dry Needling, routinemäßiger Physiotherapie und deren Kombination auf Schmerz, Beeinträchtigung und Schulterbeweglichkeit bei Personen mit chronischen Schulterschmerzen und hinterer Schulterverspannung: Eine randomisierte kontrollierte Studie",
+   "quelle": "Ashkar et al., Musculoskeletal Care 2026 · PMID 43155887",
+   "kurz": "Untersucht wurden die Effekte von Dry Needling allein und in Kombination mit routinemäßiger Physiotherapie bei chronischen Schulterschmerzen und hinterer Schulterverspannung. Es handelte sich um eine einfach verblindete randomisierte kontrollierte Studie mit 51 Teilnehmenden, die drei Gruppen zugeteilt wurden (je n = 17). Schmerzintensität und SPADI-Werte verbesserten sich in allen drei Gruppen signifikant über die Zeit. Die Kombinationsgruppe erzielte niedrigere SPADI-Werte als die routinemäßige Physiotherapie und Dry Needling, während sich Dry Needling nicht signifikant von routinemäßiger Physiotherapie unterschied. Bei Innenrotation und horizontaler Adduktion zeigten sich signifikante Gruppe-Zeit-Interaktionen.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43155887/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Comparative Effects of Dry Needling, Routine Physiotherapy, and Their Combination on Pain, Disability and Shoulder Mobility in Individuals With Chronic Shoulder Pain and Posterior Shoulder Tightness: A Randomised Controlled Trial.",
+   "pruefung": 2
+  },
+  {
+   "id": "pm43142266",
+   "typ": "studie",
+   "status": "Meta-Analyse · Musculoskeletal Care",
+   "datum": "2026-12",
+   "bereich": [
+    "sport"
+   ],
+   "titel": "Injektionstherapien bei Achillessehnen-Tendinopathie und verwandten Achillessehnenerkrankungen: Eine systematische Übersichtsarbeit und Metaanalyse randomisiert kontrollierter Studien",
+   "quelle": "Moftakhari-Hajimirzaei et al., Musculoskeletal Care 2026 · PMID 43142266",
+   "kurz": "Fazit der Autoren: Therapeutische Injektionen können den mittelfristigen Schmerz senken, welche Methode dafür verantwortlich ist, bleibt unklar. PRP kann im langfristigen Verlauf die Sehnendicke gegenüber Sham-Behandlung verringern; Vorteile bei Schmerz oder Funktion wurden jedoch nicht nachgewiesen. Angesichts der niedrigen Evidenzsicherheit und der hohen Heterogenität sollten die Befunde vorsichtig interpretiert werden.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43142266/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Injection Therapies for Achilles Tendinopathy and Related Achilles Tendon Disorders: A Systematic Review and Meta-Analysis of Randomised Controlled Trials.",
+   "pruefung": 2,
+   "kurzTyp": "fazit"
+  },
+  {
+   "id": "pm43149928",
+   "typ": "studie",
+   "status": "RCT · Eur J Sport Sci",
+   "datum": "2026-12",
+   "bereich": [
+    "sport"
+   ],
+   "titel": "Auswirkungen der ischämischen Konditionierung nach dem Training auf die körperliche, physiologische und subjektive Erholung nach wiederholten Sprintbelastungen bei wettkampfaktiven männlichen Mannschaftssportlern",
+   "quelle": "Marocolo et al., Eur J Sport Sci 2027 · PMID 43149928",
+   "kurz": "Untersucht wurde, ob eine ischämische Konditionierung (PEIC), die unmittelbar nach dem Training angewendet wird, die Erholung nach einem muskelschädigenden Protokoll mit wiederholten Sprints verbessert. Verglichen wurde sie mit einer Scheinintervention (SHAM). Bei Sprintleistung, Countermovement-Sprung und maximaler isometrischer Willkürkontraktion zeigte sich kein Interaktionseffekt zwischen Bedingung und Zeit. Deskriptiv schien PEIC akute Leistungseinbußen bei Sprint (10 min) und Sprung (10 min, 24 h, 48 h) abzuschwächen. Die Kreatinkinase war nach PEIC bei 24 und 48 Stunden niedriger (p = 0,04); Laktat, Muskelkater, Belastungsempfinden und Oberschenkelumfang unterschieden sich nicht.",
+   "praxis": "Die Autoren schließen, dass PEIC bei wettkampfaktiven männlichen Mannschaftssportlern einzelne Aspekte der Erholung nach wiederholter Sprintbelastung unterstützen kann. Sie bezeichnen die Befunde ausdrücklich als vorläufig.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43149928/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Effects of Post-Exercise Ischemic Conditioning on Physical, Physiological, and Perceptual Recovery Following Repeated Sprint Efforts in Competitive Male Team Sport Athletes.",
+   "pruefung": 2,
+   "praxisLabel": "Fazit der Autoren (laut Abstract)",
+   "aenderung": "Laut dieser vorläufigen Studie könnte PEIC einzelne Erholungsparameter nach Sprintbelastung unterstützen, was jedoch durch weitere Untersuchungen bestätigt werden müsste."
+  },
+  {
+   "id": "pm43114992",
+   "typ": "studie",
+   "status": "RCT · J Musculoskelet Neuronal Interact",
+   "datum": "2026-12",
+   "bereich": [
+    "knie",
+    "sport",
+    "schmerz"
+   ],
+   "titel": "Hinzufügen von Blutflussrestriktion zu Kräftigungsübungen bei der Behandlung des patellofemoralen Schmerzsyndroms",
+   "quelle": "Hewidy et al., J Musculoskelet Neuronal Interact 2026 · PMID 43114992",
+   "kurz": "Verglichen wurde, ob Kräftigungsübungen allein oder Kräftigungsübungen kombiniert mit Blutflussrestriktionstraining (BFRT) bei Patienten mit patellofemoralem Schmerzsyndrom (PFPS) wirksamer sind. Es handelte sich um eine doppelblinde randomisierte kontrollierte Studie mit 50 Patienten über sechs Wochen. In beiden Gruppen verbesserten sich alle Messgrößen signifikant. Die BFRT-Gruppe zeigte nach drei und sechs Wochen signifikant größere Verbesserungen bei Quadrizepskraft, Schmerz und Hüftabduktorenkraft sowie nach sechs Wochen bessere Funktionswerte. Für Gelenkpositionssinn und dynamische Balance gab es keine signifikanten Gruppenunterschiede.",
+   "praxis": "Die Autoren sehen vorläufige Evidenz, dass das Hinzufügen von BFRT zu Kräftigungsübungen bei PFPS Quadrizepskraft, Hüftkraft und Funktion verbessern und Schmerzen reduzieren kann. Wegen der kurzen Nachbeobachtungszeit, der kleinen Stichprobe und des fehlenden zusätzlichen Nutzens für Propriozeption und Balance sollten die Befunde als vorläufig betrachtet werden.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43114992/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Adding Blood Flow Restriction to Strengthening Exercises in Management of Patellofemoral Pain Syndrome.",
+   "pruefung": 2,
+   "praxisLabel": "Fazit der Autoren (laut Abstract)",
+   "aenderung": "Die Arbeit stützt vorläufig den Einsatz von BFRT als Ergänzung zu Kräftigungsübungen bei PFPS, wobei die Autoren die Befunde selbst als vorläufig einstufen."
+  },
+  {
+   "id": "pm43117066",
+   "typ": "studie",
+   "status": "RCT · Phys Ther",
+   "datum": "2026-12",
+   "bereich": [
+    "sport",
+    "schmerz"
+   ],
+   "titel": "Ermittlung, wer am meisten von Physiotherapie oder Stoßwellentherapie bei proximaler Hamstring-Tendinopathie profitiert: eine explorative Effektmodifikator-Analyse einer randomisierten klinischen Studie",
+   "quelle": "Rich et al., Phys Ther 2026 · PMID 43117066",
+   "kurz": "Fazit der Autoren: Die Autoren schließen, dass die untersuchten Ausgangsmerkmale die Reaktion auf Physiotherapie im Vergleich zu Stoßwellentherapie bei PHT modifizieren können. Die Ergebnisse weisen auf Möglichkeiten für eine personalisierte Behandlung hin, müssen jedoch in größeren Studien bestätigt werden.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43117066/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Identifying who benefits most from physical therapy or shockwave therapy in proximal hamstring tendinopathy: an exploratory effect modifier analysis of a randomized clinical trial.",
+   "pruefung": 2,
+   "aenderung": "Die Befunde deuten darauf hin, dass sich die Wahl zwischen Physiotherapie und Stoßwellentherapie bei PHT nach Patientenmerkmalen wie Alter, Geschlecht, Kinesiophobie und körperlicher Aktivität richten könnte, was jedoch noch in größeren Studien bestätigt werden muss.",
+   "kurzTyp": "fazit"
+  },
+  {
+   "id": "pm43160788",
+   "typ": "studie",
+   "status": "RCT · BMJ Open Respir Res",
+   "datum": "2026-12",
+   "bereich": [
+    "kardio"
+   ],
+   "titel": "Randomisierte kontrollierte Studie zur Durchführbarkeit und Wirksamkeit eines COPD-Versorgungsbündels für Patienten mit stationär behandelter akuter Exazerbation",
+   "quelle": "Acharya et al., BMJ Open Respir Res 2026 · PMID 43160788",
+   "kurz": "Fazit der Autoren: Die Autoren schlussfolgern, dass die Umsetzung des AECOPD-Versorgungsbündels im indischen Gesundheitswesen machbar war und mit niedrigerer Mortalität sowie besserer Adhärenz zur pulmonalen Rehabilitation einherging. Eine signifikante Reduktion der Wiederaufnahmen wurde nicht erreicht. Größere Studien seien nötig, um diese Befunde zu bestätigen und die zugrunde liegenden Mechanismen zu untersuchen.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43160788/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Randomised controlled trial evaluating feasibility and effectiveness of a COPD care bundle for individuals hospitalised with an acute exacerbation.",
+   "pruefung": 2,
+   "aenderung": "Laut dieser Arbeit scheint die Umsetzung eines standardisierten Versorgungsbündels nach einer akuten COPD-Exazerbation machbar zu sein und die Adhärenz zur pulmonalen Rehabilitation zu verbessern, wobei die Befunde nach Angabe der Autoren durch größere Studien bestätigt werden müssen.",
+   "kurzTyp": "fazit"
+  },
+  {
+   "id": "pm43137056",
+   "typ": "studie",
+   "status": "RCT · Musculoskeletal Care",
+   "datum": "2026-12",
+   "bereich": [
+    "ws",
+    "schmerz"
+   ],
+   "titel": "Externes Feedback durch ein Rumpfgeschirr während der Selbstübung zur lumbalen Stabilisierung bei Patienten mit Kreuzschmerzen und Bewegungskontrollstörung: Eine randomisierte kontrollierte Studie",
+   "quelle": "Toraiwa et al., Musculoskeletal Care 2026 · PMID 43137056",
+   "kurz": "Fazit der Autoren: Die Autoren schließen, dass lumbale Stabilisierungs-Selbstübungen mit einem Rumpfgeschirr bei Patienten mit Kreuzschmerzen und Bewegungskontrollstörungen kurzfristig größere Vorteile für Schmerz und Bewegungskontrolle bringen können.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43137056/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "External Feedback From a Trunk Harness During Lumbar Stabilisation Self-Exercise in Patients With Low Back Pain and Movement Control Disorder: A Randomised Controlled Trial.",
+   "pruefung": 2,
+   "aenderung": "Die Arbeit legt nahe, dass bei Kreuzschmerzen mit Bewegungskontrollstörung der Einsatz eines Rumpfgeschirrs bei häuslichen Stabilisierungsübungen kurzfristig hilfreich sein könnte.",
+   "kurzTyp": "fazit"
+  },
+  {
+   "id": "pm43144846",
+   "typ": "studie",
+   "status": "RCT · Nurs Health Sci",
+   "datum": "2026-12",
+   "bereich": [
+    "kardio",
+    "schmerz"
+   ],
+   "titel": "Auswirkungen von Virtual Reality und Atemübungen auf Symptome und Lebensqualität bei Patienten unter Hämodialyse: Eine randomisierte kontrollierte Studie",
+   "quelle": "Bulut et al., Nurs Health Sci 2026 · PMID 43144846",
+   "kurz": "Die Studie untersuchte, welche Wirkung Virtual Reality und Atemübungen auf dialysebedingte Symptome und die Lebensqualität von Patienten unter Hämodialyse haben. Es handelte sich um eine randomisierte kontrollierte Studie mit drei Gruppen (Virtual Reality, Atemübungen, Kontrolle) und 138 Patienten aus fünf Dialysezentren. Beide Interventionsgruppen zeigten eine signifikante Verbesserung der allgemeinen, körperlichen und psychischen gesundheitsbezogenen Lebensqualität gegenüber dem Ausgangswert. Die Virtual-Reality-Gruppe hatte nach der Intervention in mehreren Bereichen signifikant höhere Lebensqualitätswerte. In der ersten Woche traten Mundtrockenheit, Brustschmerzen und Reizbarkeit in der Virtual-Reality-Gruppe signifikant seltener auf als in den anderen Gruppen.",
+   "praxis": "Beide Ansätze können laut den Autoren in die pflegerische Versorgung integriert werden, um die Lebensqualität zu verbessern. Virtual Reality kann dabei möglicherweise helfen, ausgewählte Symptome zu behandeln.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43144846/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Effects of Virtual Reality and Breathing Exercises on Symptoms and Quality of Life in Patients Receiving Hemodialysis: A Randomized Controlled Trial.",
+   "pruefung": 2,
+   "praxisLabel": "Fazit der Autoren (laut Abstract)",
+   "aenderung": "Virtual Reality und Atemübungen könnten als ergänzende, nicht-medikamentöse Maßnahmen in die Versorgung von Dialysepatienten einbezogen werden, um die Lebensqualität zu verbessern."
+  },
+  {
+   "id": "pm43127949",
+   "typ": "studie",
+   "status": "Meta-Analyse · Musculoskeletal Care",
+   "datum": "2026-12",
+   "bereich": [
+    "ws",
+    "schmerz"
+   ],
+   "titel": "Auswirkungen von Training mit Blutflussrestriktion auf die tiefe Rumpfmuskulatur: Systematische Übersichtsarbeit und Meta-Analyse",
+   "quelle": "Sharma et al., Musculoskeletal Care 2026 · PMID 43127949",
+   "kurz": "Es wird untersucht, wie sich Training mit Blutflussrestriktion (BFRT) mit geringer Belastung auf die Rumpfmuskulatur auswirkt, insbesondere bei chronisch unspezifischen Kreuzschmerzen. Eingeschlossen wurden randomisierte kontrollierte Studien und Crossover-Studien, die BFRT mit Nicht-BFRT oder konventionellem Training verglichen; die Fallzahl umfasst 176 Teilnehmer aus fünf RCTs. In der Meta-Analyse zeigte sich kein signifikanter Effekt der BFRT auf die gesamte EMG-Muskelaktivierung der Rumpfmuskeln (SMD = -0,01; 95 %-KI -0,37 bis 0,36; I² = 56 %; p = 0,97). Für den M. transversus abdominis war die Heterogenität in der Sensitivitätsanalyse gering (I² = 0 %). Sekundäre Outcomes konnten aufgrund heterogener Berichterstattung nicht gepoolt werden; einzelne Studien berichteten narrativ günstige Trends bei Kraft, Ausdauer und Schmerz.",
+   "praxis": "Die derzeitige Evidenz von niedriger bis moderater Sicherheit zeigt, dass Low-Load-BFRT im gepoolten Ergebnis keine bessere Verbesserung der Aktivierung oder Dicke der Rumpfmuskulatur erbringt als traditionelle Übungen. Einzelne Studien berichten narrative Vorteile für Kraft, Ausdauer und Schmerz, doch die gepoolte Evidenz reicht nicht aus, um eine eindeutige Wirksamkeit zu belegen.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43127949/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Effects of Blood Flow Restriction Training on Core Musculature: A Systematic Review and Meta-Analysis.",
+   "pruefung": 2,
+   "praxisLabel": "Fazit der Autoren (laut Abstract)",
+   "aenderung": "Laut dieser Arbeit ist Low-Load-BFRT für die Rumpfmuskulatur nicht nachweislich wirksamer als herkömmliches Training, die Evidenz für einen Vorteil bleibt unzureichend."
+  },
+  {
+   "id": "pm43138127",
+   "typ": "studie",
+   "status": "RCT · J Vasc Res",
+   "datum": "2026-12",
+   "bereich": [
+    "kardio"
+   ],
+   "titel": "Auswirkungen von Trainingsart und Intensität auf die retinale mikrovaskuläre Struktur und Funktion bei Patienten mit Herzinsuffizienz und erhaltener Ejektionsfraktion: Eine randomisierte Pilotstudie zur Bewegungsintervention",
+   "quelle": "Streese et al., J Vasc Res 2026 · PMID 43138127",
+   "kurz": "Fazit der Autoren: Die Autoren schließen, dass sowohl MCT als auch HIIT geeignete Therapieoptionen sind, um die mikrovaskuläre Gesundheit bei Patienten mit HFpEF zu verbessern.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43138127/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Effects of Exercise Mode and Intensity on Retinal Microvascular Structure and Function in Heart Failure Patients with Preserved Ejection Fraction: A Pilot Exercise Intervention Trial.",
+   "pruefung": 2,
+   "kurzTyp": "fazit"
+  },
   {
    "id": "pm43237428",
    "typ": "studie",
@@ -605,6 +843,185 @@
    "kurzTyp": "fazit"
   },
   {
+   "id": "pm43092945",
+   "typ": "studie",
+   "status": "Meta-Analyse · Nutrients",
+   "datum": "2026-11",
+   "bereich": [
+    "geri"
+   ],
+   "titel": "Krafttraining kombiniert mit Ernährungssupplementierung bei älteren Erwachsenen mit Sarkopenie: Eine systematische Übersichtsarbeit und Metaanalyse zu Supplementierungsschemata nach dem Training und täglicher Supplementierung",
+   "quelle": "Yin et al., Nutrients 2026 · PMID 43092945",
+   "kurz": "",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43092945/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Resistance Training Combined with Nutritional Supplementation in Older Adults with Sarcopenia: A Systematic Review and Meta-Analysis of Post-Exercise and Daily Supplementation Schedules.",
+   "pruefung": 2
+  },
+  {
+   "id": "pm43064839",
+   "typ": "studie",
+   "status": "Meta-Analyse · Lasers Med Sci",
+   "datum": "2026-11",
+   "bereich": [
+    "schulter"
+   ],
+   "titel": "Wirksamkeit der Lasertherapie beim subakromialen Impingement-Syndrom: eine Netzwerk-Metaanalyse randomisiert kontrollierter Studien",
+   "quelle": "Wang et al., Lasers Med Sci 2026 · PMID 43064839",
+   "kurz": "Fazit der Autoren: Nach der aktuellen Evidenz besteht kein Unterschied zwischen HILT + CPT und LLLT + CPT bei der Schmerzlinderung bei Patienten mit subakromialem Impingement-Syndrom. Beide können den Schmerz verringern, eine Verbesserung der Schulterfunktion wurde jedoch nicht festgestellt.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43064839/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Efficacy of laser therapy for subacromial impingement syndrome: a network meta-analysis of randomized controlled trials.",
+   "pruefung": 2,
+   "aenderung": "Laut dieser Arbeit kann eine Lasertherapie zusätzlich zur konventionellen Physiotherapie den Schmerz beim subakromialen Impingement-Syndrom lindern, eine bessere Schulterfunktion ist aber nicht belegt.",
+   "kurzTyp": "fazit"
+  },
+  {
+   "id": "pm43091438",
+   "typ": "studie",
+   "status": "RCT · Med Sci (Basel)",
+   "datum": "2026-11",
+   "bereich": [
+    "geri"
+   ],
+   "titel": "Auswirkungen eines überwachten multikomponentenbasierten Trainings im Vergleich zu Gesundheitsaufklärung auf funktionelle Kapazität, Sturzrisiko, Gebrechlichkeit und klinisch-funktionelle Vulnerabilität bei prä-gebrechlichen und gebrechlichen älteren Frauen: Eine randomisierte kontrollierte Studie",
+   "quelle": "Arantes et al., Med Sci (Basel) 2026 · PMID 43091438",
+   "kurz": "Fazit der Autoren: Das überwachte multikomponentenbasierte Training verbesserte die Gehfähigkeit im Vergleich zur Gesundheitsaufklärung, während die Evidenz für Verbesserungen beim Sturzrisiko und bei multidimensionalen gebrechlichkeitsbezogenen Outcomes weniger eindeutig ist. Die Befunde sind vorläufig und erfordern wegen der kleineren als geplanten Stichprobe und des Verlusts an Nachbeobachtung eine vorsichtige Interpretation.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43091438/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Effects of Supervised Multicomponent Exercise Versus Health Education on Functional Capacity, Fall Risk, Frailty, and Clinical-Functional Vulnerability in Prefrail and Frail Older Women: A Randomized Controlled Trial.",
+   "pruefung": 2,
+   "aenderung": "Die Arbeit stützt, dass überwachtes multikomponentenbasiertes Training bei prä-gebrechlichen und gebrechlichen älteren Frauen die Gehfähigkeit verbessern kann, wobei die Befunde zu Sturzrisiko und Gebrechlichkeit vorläufig bleiben.",
+   "kurzTyp": "fazit"
+  },
+  {
+   "id": "pm43092815",
+   "typ": "studie",
+   "status": "RCT · Sensors (Basel)",
+   "datum": "2026-11",
+   "bereich": [
+    "knie",
+    "schmerz"
+   ],
+   "titel": "Intermittierende lokale Muskelvibration erzeugt kleinere Fehler beim Gelenkstellungssinn des Knies als kontinuierliche Vibration: Eine randomisierte Crossover-Studie bei Kniearthrose",
+   "quelle": "Hou et al., Sensors (Basel) 2026 · PMID 43092815",
+   "kurz": "Verglichen wurden die unmittelbaren Reaktionen auf zwei Protokolle der lokalen Muskelvibration (intermittierend versus kontinuierlich) bei 40 Erwachsenen mit Kniearthrose. Die Teilnehmenden wurden 1:1 randomisiert, erhielten nach einer Auswaschphase das jeweils andere Protokoll, und die Vibration zielte auf den M. vastus medialis während 120 s Aufstehübungen. Die intermittierende Vibration führte zu kleineren Fehlern beim Gelenkstellungssinn (JPS) des Knies als die kontinuierliche Vibration bei 20°, 40° und 60° Flexion (1,96° versus 2,87°, 2,17° versus 3,20° und 2,78° versus 4,72°). Die intermittierende Vibration verursachte zudem geringere Veränderungen des präfrontalen Gesamthämoglobins, des oxygenierten und des gesamten Muskelhämoglobins als die kontinuierliche Vibration.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43092815/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Intermittent Local Muscle Vibration Produces Smaller Knee Joint Position Sense Errors than Continuous Vibration: A Randomized Crossover Study in Knee Osteoarthritis.",
+   "pruefung": 2,
+   "aenderung": "Laut dieser Arbeit scheint bei Kniearthrose für die unmittelbare Verbesserung des Gelenkstellungssinns das intermittierende Vibrationsprotokoll dem kontinuierlichen vorzuziehen zu sein, wobei die Aussagekraft nur unmittelbare Effekte betrifft."
+  },
+  {
+   "id": "pm42987491",
+   "typ": "studie",
+   "status": "RCT · Musculoskelet Sci Pract",
+   "datum": "2026-11",
+   "bereich": [
+    "schulter",
+    "schmerz"
+   ],
+   "titel": "Wirkung der perkutanen Elektrolyse in Kombination mit Übungstherapie auf Schmerz und Funktion bei chronischer lateraler Epicondylitis: Eine randomisierte kontrollierte Studie",
+   "quelle": "Alyanak et al., Musculoskelet Sci Pract 2026 · PMID 42987491",
+   "kurz": "Untersucht wird, ob die Übungstherapie plus perkutane Elektrolyse (PE) gegenüber der Übungstherapie allein bei chronischer lateraler Epicondylitis Schmerz und Funktion stärker verbessert. Es handelt sich um eine prospektive randomisierte kontrollierte Studie mit 68 Teilnehmenden (je 34 pro Gruppe). Über die Zeit zeigten sich in allen Zielgrößen signifikante Gruppenunterschiede (alle p < 0,001). Nach 3 Monaten war die Schmerzintensität (VAS) in der PE-Gruppe um 3,30 Punkte stärker gesunken (95%-KI -3,97 bis -2,63), der PRTEE-Gesamtwert um 20,78 Punkte (95%-KI -25,98 bis -15,57). In einer explorativen Post-hoc-Analyse erreichten 79,4 % der PE-Gruppe gegenüber 2,9 % der Kontrollgruppe eine klinisch bedeutsame PRTEE-Verbesserung. Es traten keine schwerwiegenden unerwünschten Ereignisse auf.",
+   "praxis": "Die Autoren schließen, dass die Ergänzung der ultraschallgesteuerten PE zu dem getesteten 2-wöchigen Heimübungsprogramm über den 3-monatigen Nachbeobachtungszeitraum mit größeren Verbesserungen bei Schmerz und Funktion verbunden war als Übung allein. Langzeiteffekte und die Übertragbarkeit auf andere Rehabilitationsprogramme bleiben jedoch unklar.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42987491/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Effect of percutaneous electrolysis combined with exercise on pain and function in chronic lateral epicondylitis: A randomized controlled trial.",
+   "pruefung": 2,
+   "praxisLabel": "Fazit der Autoren (laut Abstract)",
+   "aenderung": "Die Arbeit spricht dafür, dass die Ergänzung einer ultraschallgesteuerten Elektrolyse zu einem Heimübungsprogramm bei chronischer lateraler Epicondylitis kurzfristig Schmerz und Funktion stärker verbessern kann als Übung allein; Langzeitwirkung und Übertragbarkeit auf andere Programme sind noch offen."
+  },
+  {
+   "id": "pm43068458",
+   "typ": "studie",
+   "status": "Meta-Analyse · Age Ageing",
+   "datum": "2026-11",
+   "bereich": [
+    "geri"
+   ],
+   "titel": "Räumlich-zeitliche Parameter des instrumentierten Timed-Up-and-Go-Tests und Sturzanamnese bei älteren Erwachsenen: ein systematischer Review und eine Metaanalyse",
+   "quelle": "Camacho-Gama et al., Age Ageing 2026 · PMID 43068458",
+   "kurz": "Fazit der Autoren: Die iTUG-Parameter unterschieden sich zwischen sturzbezogenen Gruppen, aber Ausmaß und Konsistenz der Zusammenhänge variierten. Die Dauer des Aufstehens zeigte den konsistentesten Zusammenhang; die meisten anderen Ergebnisse erfordern aufgrund der Heterogenität und unterschiedlicher Sturzrisiko-Klassifikation eine vorsichtige Interpretation.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43068458/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Spatiotemporal parameters of the instrumented Timed Up and Go test and fall history in older adults: a systematic review and meta-analysis.",
+   "pruefung": 2,
+   "aenderung": "Die Dauer des Aufstehens aus dem Sitzen scheint als Parameter zur Sturzrisikoeinschätzung am ehesten geeignet, die übrigen Parameter sind nach den Autoren nur vorsichtig zu interpretieren.",
+   "kurzTyp": "fazit"
+  },
+  {
+   "id": "pm42976660",
+   "typ": "studie",
+   "status": "RCT · J ISAKOS",
+   "datum": "2026-11",
+   "bereich": [
+    "schulter",
+    "sport"
+   ],
+   "titel": "Verbessert ein skapulafokussiertes Krafttraining vor der Operation die funktionellen Ergebnisse und verringert den Schmerz am Processus coracoideus? Eine randomisierte kontrollierte Studie.",
+   "quelle": "Kongklam et al., J ISAKOS 2026 · PMID 42976660",
+   "kurz": "Die Studie untersuchte, ob ein strukturiertes, skapulafokussiertes Prähabilitationsprogramm vor einer arthroskopischen Rotatorenmanschetten-Reparatur die Kraft und Symmetrie der periskapulären Muskulatur sowie die postoperativen klinischen Ergebnisse verbessert. Es handelte sich um eine prospektive randomisierte kontrollierte Studie mit 50 Patienten mit Rotatorenmanschettenrissen. Beide Gruppen verbesserten sich postoperativ deutlich und fortschreitend. Nach 6 Monaten gab es keine statistisch signifikanten Gruppenunterschiede bei VAS (p = 0,909), ASES (p = 0,254), Constant-Score (p = 0,497) oder SPADI (p = 0,903). Der Druckschmerz am Processus coracoideus bildete sich in beiden Gruppen ohne signifikante Unterschiede zurück.",
+   "praxis": "Skapulafokussierte Prähabilitation vor der arthroskopischen Rotatorenmanschetten-Reparatur verbesserte die von Patienten berichteten klinischen Ergebnisse nicht im Vergleich zur Standardrehabilitation. Mehr Patienten in der Interventionsgruppe zeigten eine Verbesserung der Kraft des unteren Trapezius, der Unterschied war jedoch nicht statistisch signifikant. Weitere Studien sind nötig, um zu prüfen, ob gezielte Prähabilitation die neuromuskuläre Erholung nach der Operation verbessert.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42976660/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Does scapular muscle training program preoperatively improve the functional outcomes and decrease coracoid pain?: A randomized controlled trial.",
+   "pruefung": 2,
+   "praxisLabel": "Fazit der Autoren (laut Abstract)"
+  },
+  {
+   "id": "pm43056144",
+   "typ": "studie",
+   "status": "RCT · J Int Soc Sports Nutr",
+   "datum": "2026-11",
+   "bereich": [
+    "sport"
+   ],
+   "titel": "Leistung der unteren Extremität und Muskelkater nach kurzzeitiger Zufuhr von Zartbitterschokolade bei CrossFit®-trainierten Frauen: eine explorative Sekundäranalyse",
+   "quelle": "Safari et al., J Int Soc Sports Nutr 2026 · PMID 43056144",
+   "kurz": "Die Studie untersuchte, ob Zartbitterschokolade (30 g/Tag, 85 % Kakao) bei trainierten Frauen die Leistung der unteren Extremität und den verzögert einsetzenden Muskelkater (DOMS) nach einem CrossFit-Workout beeinflusst. Es handelt sich um eine Sekundäranalyse einer randomisierten Crossover-Studie mit 15 weiblichen CrossFit-Athletinnen; eine eigene Fallzahlberechnung für diese Ergebnisse wurde nicht durchgeführt. Die Sprunghöhe war mit Zartbitterschokolade bei 34,48 ± 5,09 cm, mit Placebo bei 30,22 ± 2,34 cm (mittlere Differenz 4,27 cm, 95 %-KI 1,45 bis 7,08; Holm-adjustierter p = 0,017). Bei 19 von 22 Dynamometrie-Ergebnissen blieben Gruppenunterschiede nach FDR-Korrektur bestehen. Für den Muskelkater zeigte sich nur beim Musculus gastrocnemius ein signifikanter Bedingungs-mal-Zeit-Effekt; ein Haupteffekt der Bedingung wurde nicht bestätigt.",
+   "praxis": "Zartbitterschokolade war mit höheren Werten bei ausgewählten Ergebnissen der unteren Extremität verbunden. Die Autoren betonen jedoch, dass diese explorativen Befunde keine phasenspezifische Wirksamkeit, keine gleichen Effekte über die Zyklusphasen hinweg und keinen konsistenten Nutzen beim Muskelkater belegen. Die ungewöhnlich großen Leistungsschätzungen sowie nicht modellierte Perioden- und Übertragungseffekte erfordern Vorsicht.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43056144/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Lower-limb performance and muscle soreness after short-term dark chocolate intake in CrossFit®-trained women: an exploratory secondary analysis.",
+   "pruefung": 2,
+   "praxisLabel": "Fazit der Autoren (laut Abstract)",
+   "aenderung": "Die Studie liefert nur explorative Hinweise auf eine mögliche Leistungssteigerung und bestätigt keinen konsistenten Nutzen für den Muskelkater, weshalb sich für die Praxis derzeit keine belastbare Empfehlung ableiten lässt."
+  },
+  {
+   "id": "pm43063116",
+   "typ": "studie",
+   "status": "Meta-Analyse · Medicine (Baltimore)",
+   "datum": "2026-11",
+   "bereich": [
+    "neuro",
+    "becken"
+   ],
+   "titel": "Auswirkungen eines telerehabilitativen Beckenbodentrainings auf Harninkontinenz bei Patienten mit Multipler Sklerose: Systematische Übersichtsarbeit und Meta-Analyse randomisierter kontrollierter Studien",
+   "quelle": "Yan et al., Medicine (Baltimore) 2026 · PMID 43063116",
+   "kurz": "Fazit der Autoren: Das telerehabilitative PFMT zeigte positive Effekte auf Harninkontinenz und Blasenüberaktivität bei MS-Patienten, sein Einfluss auf die Lebensqualität bleibt jedoch unklar. Weitere großangelegte, hochwertige RCTs sind nötig, um die Langzeitwirksamkeit zu bestätigen und die Entwicklung klinischer Leitlinien für die Telerehabilitation in der MS-Rehabilitation zu unterstützen.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43063116/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Effects of telerehabilitation pelvic floor muscle training on urinary incontinence in patients with multiple sclerosis: A systematic review and meta-analysis of randomized controlled trials.",
+   "pruefung": 2,
+   "kurzTyp": "fazit"
+  },
+  {
    "id": "pm41965313",
    "typ": "studie",
    "status": "RCT · Thorax",
@@ -979,6 +1396,65 @@
    "pruefung": 2
   },
   {
+   "id": "pm43167724",
+   "typ": "studie",
+   "status": "RCT · BMC Musculoskelet Disord",
+   "datum": "2026-10",
+   "bereich": [
+    "ws",
+    "schmerz"
+   ],
+   "titel": "Der Effekt funktionellen inspiratorischen Muskeltrainings auf Zwerchfellfunktion und Rumpfstabilisierung bei Patienten mit chronischen unspezifischen Kreuzschmerzen: eine randomisierte kontrollierte Studie",
+   "quelle": "Eyuboglu et al., BMC Musculoskelet Disord 2026 · PMID 43167724",
+   "kurz": "Untersucht wurde, ob ein funktionelles inspiratorisches Muskeltraining (F-IMT) bei Menschen mit chronischen unspezifischen Kreuzschmerzen Zwerchfellfunktion, Rumpfausdauer, Atemmuskelkraft und Beeinträchtigung stärker verbessert als Brustkorb-Expansionsübungen. An der randomisierten kontrollierte Studie nahmen 40 Patienten teil (je 20 in Interventions- und Kontrollgruppe), die über 10 Wochen trainierten. Nach 10 Wochen war die Zwerchfelldicke in der F-IMT-Gruppe nach Anpassung an den Ausgangswert größer als in der Kontrollgruppe (adjustierte Differenz 2,434 mm; 95%-KI 1,714 bis 3,261; P < ,001). Die F-IMT-Gruppe hatte zudem weniger Schmerzen sowie höhere Atemmuskelkraft, Rumpfausdauer und Zwerchfellbeweglichkeit (jeweils P ≤ ,010).",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43167724/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "The effect of functional inspiratory muscle training on diaphragm function and core stabilisation in patients with chronic non-specific low back pain: a randomised controlled trial.",
+   "pruefung": 2,
+   "aenderung": "Die Ergebnisse deuten darauf hin, dass F-IMT als vielversprechende Ergänzung in der Rehabilitation bei chronischen unspezifischen Kreuzschmerzen in Betracht gezogen werden kann."
+  },
+  {
+   "id": "pm43143543",
+   "typ": "studie",
+   "status": "RCT · BMC Complement Med Ther",
+   "datum": "2026-10",
+   "bereich": [
+    "ws",
+    "schmerz",
+    "geri"
+   ],
+   "titel": "Zweiwöchige Balneotherapie im Kurbetrieb bei chronischen Kreuzschmerzen älterer Erwachsener: eine randomisierte kontrollierte Pilotstudie.",
+   "quelle": "Albuquerque et al., BMC Complement Med Ther 2026 · PMID 43143543",
+   "kurz": "",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43143543/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Two-week balneotherapy in a spa setting for chronic low back pain in older adults: a pilot randomized controlled trial.",
+   "pruefung": 2
+  },
+  {
+   "id": "pm43032306",
+   "typ": "studie",
+   "status": "RCT · Front Neurol",
+   "datum": "2026-10",
+   "bereich": [
+    "neuro",
+    "kinder"
+   ],
+   "titel": "Therapiebeginn und Merkmale, die mit Verbesserung nach HABIT-ILE bei Säuglingen mit unilateraler Zerebralparese verbunden sind: Sekundäranalyse einer randomisierten kontrollierten Studie",
+   "quelle": "Carton de Tournai et al., Front Neurol 2026 · PMID 43032306",
+   "kurz": "",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43032306/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Therapy onset and characteristics associated with improvement following HABIT-ILE in infants with unilateral cerebral palsy: secondary analysis of a randomized controlled trial.",
+   "pruefung": 2
+  },
+  {
    "id": "pm43235415",
    "typ": "studie",
    "status": "RCT · Trials",
@@ -1112,6 +1588,162 @@
    "ki": true,
    "quelleTyp": "pubmed",
    "originaltitel": "Comparative efficacy of therapeutic exercise, percutaneous electrolysis, and magnetic neuromodulation in occupational lateral epicondylalgia: A randomized controlled trial.",
+   "pruefung": 2,
+   "kurzTyp": "fazit"
+  },
+  {
+   "id": "pm43161708",
+   "typ": "studie",
+   "status": "Meta-Analyse · BMC Cardiovasc Disord",
+   "datum": "2026-09",
+   "bereich": [
+    "kardio"
+   ],
+   "titel": "Bewegungsbasierte kardiale Rehabilitation und gesundheitsbezogene Lebensqualität bei koronarer Herzkrankheit: systematische Übersichtsarbeit und Meta-Analyse nach Bewegungsform und Krankheitsstatus",
+   "quelle": "Gu et al., BMC Cardiovasc Disord 2026 · PMID 43161708",
+   "kurz": "Fazit der Autoren: Bewegungsbasierte kardiale Rehabilitation kann die gesundheitsbezogene Lebensqualität bei Patienten mit koronarer Herzkrankheit verbessern, wobei die Sicherheit der Evidenz weiterhin begrenzt ist. Die Befunde zu Bewegungsform und Krankheitsstatus sollten als hypothesengenerierend und nicht als Beleg für eine eindeutige Überlegenheit einzelner Subgruppen betrachtet werden.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43161708/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Exercise-based cardiac rehabilitation and health-related quality of life in coronary artery disease: a systematic review and meta-analysis by exercise modality and disease status.",
+   "pruefung": 2,
+   "aenderung": "Die Arbeit bestätigt, dass Bewegungstherapie in der kardialen Rehabilitation die Lebensqualität bei KHK-Patienten verbessern kann, wobei die Evidenz laut Autoren begrenzt ist und Unterschiede nach Bewegungsform nur als Hypothesen gelten.",
+   "kurzTyp": "fazit"
+  },
+  {
+   "id": "pm43127454",
+   "typ": "studie",
+   "status": "Meta-Analyse · BMC Urol",
+   "datum": "2026-09",
+   "bereich": [
+    "becken"
+   ],
+   "titel": "Vergleichende Wirksamkeit von Beckenbodenmuskeltraining-Strategien bei Harninkontinenz nach radikaler Prostatektomie: ein systematischer Review und eine Netzwerk-Metaanalyse",
+   "quelle": "He et al., BMC Urol 2026 · PMID 43127454",
+   "kurz": "Fazit der Autoren: Auf PFMT basierende Rehabilitation kann die Kontinenzerholung nach radikaler Prostatektomie verbessern. Die Evidenz belegt jedoch nicht die klinische Überlegenheit einer bestimmten Strategie und stützt keinen definitiven stadienspezifischen Behandlungspfad. Die Ergebnisse und Rankings sind aufgrund klinischer Heterogenität, uneinheitlicher Kontinenzdefinitionen, Unpräzision, dünner Netzwerke und indirekter Evidenz mit Vorsicht zu interpretieren. Die Evidenz zur patientenberichteten Schwere urinärer Symptome bleibt nicht schlüssig.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43127454/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Comparative effectiveness of pelvic floor muscle training strategies for urinary incontinence after radical prostatectomy: a systematic review and network meta-analysis.",
+   "pruefung": 2,
+   "kurzTyp": "fazit"
+  },
+  {
+   "id": "pm43120466",
+   "typ": "studie",
+   "status": "RCT · BMC Womens Health",
+   "datum": "2026-09",
+   "bereich": [
+    "becken"
+   ],
+   "titel": "5E-Rehabilitationsmodell zur Selbstmanagement-Förderung bei Frauen mit Belastungsinkontinenz: eine randomisierte Studie mit gemischten Methoden",
+   "quelle": "Guo et al., BMC Womens Health 2026 · PMID 43120466",
+   "kurz": "Untersucht wird, ob eine auf dem 5E-Rehabilitationsmodell basierende Selbstmanagement-Intervention bei Frauen mit Belastungsinkontinenz wirksam und machbar ist. Die Studie ist eine randomisierte Studie mit einem sequenziell-erklärenden Mixed-Methods-Design; die Patientinnen wurden einer Interventions- (n = 41) oder Kontrollgruppe (n = 41) zugeteilt. Die Inkontinenzepisoden innerhalb von 72 Stunden sanken in der Interventionsgruppe stärker (von 7,69 ± 1,99 auf 4,87 ± 1,36) als in der Kontrollgruppe (von 7,66 ± 1,74 auf 6,16 ± 1,55), mit signifikanter Zeit-×-Gruppen-Interaktion (P < 0,05). Die BPMSES-Werte stiegen in der Interventionsgruppe stärker, und die PFMT-Adhärenz war in Woche 12 höher (74,4 % vs. 31,6 %, P < 0,001); qualitative Befunde zeigten gesteigerte Selbstwirksamkeit, bessere Adhärenz und Akzeptanz.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43120466/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "5E rehabilitation model for self-management in women with stress urinary incontinence: a randomised mixed methods study.",
+   "pruefung": 2,
+   "aenderung": "Die Arbeit stützt, dass ein strukturiertes Selbstmanagement-Programm bei Belastungsinkontinenz mit besserer PFMT-Adhärenz und weniger Inkontinenzepisoden verbunden sein kann; eine breitere Umsetzung ist laut den Autoren noch nicht bestätigt."
+  },
+  {
+   "id": "pm42721828",
+   "typ": "studie",
+   "status": "RCT · Braz J Phys Ther",
+   "datum": "2026-09",
+   "bereich": [
+    "sport"
+   ],
+   "titel": "Knöchelpumpübungen bringen nach akuter Sprunggelenksverstauchung keine klinisch bedeutsamen Vorteile bei Schwellung, Schmerz, Funktion oder Beweglichkeit: eine randomisierte kontrollierte Studie",
+   "quelle": "Nunes et al., Braz J Phys Ther 2026 · PMID 42721828",
+   "kurz": "Fazit der Autoren: Die Autoren schließen, dass das Hinzufügen von Knöchelpumpübungen zur üblichen Behandlung eine statistisch signifikante, aber kleine kurzfristige Reduktion der Schwellung bewirkte, die wahrscheinlich nicht klinisch bedeutsam ist. Bei Schmerz, Beweglichkeit und Funktion wurden keine Vorteile beobachtet, und nach 15 Tagen gab es keine Unterschiede zwischen den Gruppen.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42721828/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Ankle pump exercises do not produce clinically meaningful benefits in oedema, pain, functionality or mobility after acute ankle sprain: a randomised controlled trial.",
+   "pruefung": 2,
+   "aenderung": "Nach dieser Arbeit sind Knöchelpumpübungen zusätzlich zur üblichen Behandlung bei akuter Sprunggelenksverstauchung zur Verbesserung von Schmerz, Funktion oder Beweglichkeit nicht belegt; der kurzfristige Schwellungseffekt wird von den Autoren als wahrscheinlich nicht klinisch bedeutsam eingeschätzt.",
+   "kurzTyp": "fazit"
+  },
+  {
+   "id": "pm43120291",
+   "typ": "studie",
+   "status": "Meta-Analyse · BMC Womens Health",
+   "datum": "2026-09",
+   "bereich": [
+    "becken",
+    "schmerz"
+   ],
+   "titel": "Bewegungstherapie bei chronischen Beckenschmerzen bei prämenopausalen Frauen: ein systematischer Review und eine Meta-Analyse",
+   "quelle": "Sun et al., BMC Womens Health 2026 · PMID 43120291",
+   "kurz": "Fazit der Autoren: Die Evidenz zur Bewegungstherapie bei kurz- und langfristigem Schmerz und Lebensqualität ist sehr unsicher. Studien mit niedrigem Verzerrungsrisiko sind erforderlich, um diese Effekte zu bestätigen und zu klären, ob eine bestimmte Bewegungsform wirksamer ist.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43120291/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Exercise for chronic pelvic pain in pre-menopausal women: a systematic review and meta-analysis.",
+   "pruefung": 2,
+   "kurzTyp": "fazit"
+  },
+  {
+   "id": "pm43104364",
+   "typ": "studie",
+   "status": "RCT · BMC Womens Health",
+   "datum": "2026-09",
+   "bereich": [
+    "becken"
+   ],
+   "titel": "Vergleichende Wirksamkeit von motivierender Gesprächsführung versus Beckenbodenmuskeltraining auf die Sexualfunktion bei Frauen mit Endometriose: eine aktiv kontrollierte randomisierte Studie",
+   "quelle": "Raeisian et al., BMC Womens Health 2026 · PMID 43104364",
+   "kurz": "Verglichen wurden motivierende Gesprächsführung (MI) und Beckenbodenmuskeltraining (PFMT) hinsichtlich ihrer Wirkung auf die Sexualfunktion bei Frauen mit Endometriose, da bisher kein direkter Vergleich beider Ansätze vorlag. Die Studie war eine randomisierte Studie mit 60 Frauen (30 pro Gruppe). In beiden Gruppen verbesserte sich die Sexualfunktion (FSFI) im Verlauf deutlich. Zwischen den Gruppen zeigte sich zu keinem Messzeitpunkt ein statistisch signifikanter Unterschied. Die Zeit hatte einen signifikanten Effekt, Gruppe und Zeit-Gruppen-Interaktion nicht.",
+   "praxis": "Sowohl motivierende Gesprächsführung als auch Beckenbodenmuskeltraining waren mit einer verbesserten Sexualfunktion bei Frauen mit Endometriose verbunden. Es wurde kein statistisch signifikanter Unterschied zwischen den Interventionen beobachtet. Beide Ansätze bieten nicht-invasive, ergänzende Optionen, wobei weitere groß angelegte Studien nötig sind, um diese Befunde zu bestätigen und die vergleichende Langzeitwirksamkeit festzustellen.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43104364/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Comparative effectiveness of motivational interviewing versus pelvic floor muscle training on sexual function in women with endometriosis: an active-controlled randomized trial.",
+   "pruefung": 2,
+   "praxisLabel": "Fazit der Autoren (laut Abstract)",
+   "aenderung": "Beide Ansätze können als nicht-invasive, ergänzende Optionen bei endometriosebedingter Sexualfunktionsstörung in Betracht gezogen werden, die Vergleichbarkeit der Langzeitwirkung ist jedoch noch nicht gesichert."
+  },
+  {
+   "id": "pm43167868",
+   "typ": "studie",
+   "status": "RCT · J Neuroeng Rehabil",
+   "datum": "2026-09",
+   "bereich": [
+    "neuro"
+   ],
+   "titel": "Aufgabenorientiertes Laufbandtraining mit versus ohne posteriore elastische Widerstand bei chronischen Schlaganfallüberlebenden mit eingeschränkter Gehfähigkeit: Eine randomisierte kontrollierte Studie mit explorativen Assoziationen zwischen Kraft, Bodenreaktionskraft und Gehgeschwindigkeit",
+   "quelle": "Cheng et al., J Neuroeng Rehabil 2026 · PMID 43167868",
+   "kurz": "Untersucht wurde, ob das Hinzufügen eines posterioren elastischen Widerstands zum intensitätsangepassten aufgabenorientierten Laufbandtraining bei chronischen Schlaganfallpatienten mit eingeschränkter Gehfähigkeit zusätzliche Vorteile bringt. Die Studie umfasste 40 Teilnehmende, die zwei Gruppen zugeteilt wurden. In den unbereinigten Analysen zeigten beide Gruppen signifikante Zeiteffekte, unter anderem bei Gehgeschwindigkeit und Sauerstoffaufnahme. Nach Adjustierung für die Dauer seit dem Schlaganfall waren mehrere Zeiteffekte abgeschwächt. Ein Gruppenunterschied zeigte sich nur bei einem vertikalen Bodenreaktionskraft-Peak auf der betroffenen Seite bei maximaler Geschwindigkeit (zugunsten der Gruppe mit Widerstand, p = 0,049); breite Gruppe-×-Zeit-Interaktionen wurden nicht beobachtet.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43167868/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Task-oriented treadmill training with versus without posterior elastic resistance in chronic stroke survivors with limited walking function: a randomised controlled trial with exploratory strength-GRF-speed associations.",
+   "pruefung": 2,
+   "aenderung": "Posteriorer elastischer Widerstand kann laut dieser Arbeit als machbare Ergänzung zum Laufbandtraining erwogen werden, um die Belastung der betroffenen Seite beim schnellen Gehen zu erhöhen, ohne dass dadurch eine breite Überlegenheit bei funktionellen Ergebnissen belegt ist."
+  },
+  {
+   "id": "pm42987449",
+   "typ": "studie",
+   "status": "Meta-Analyse · J Am Med Dir Assoc",
+   "datum": "2026-09",
+   "bereich": [
+    "geri"
+   ],
+   "titel": "Multikomponenten-Training zur Prävention von Stürzen und sturzbedingten Verletzungen bei selbstständig lebenden älteren Erwachsenen: Ein systematischer Review und eine multilevel Meta-Analyse",
+   "quelle": "Yang et al., J Am Med Dir Assoc 2026 · PMID 42987449",
+   "kurz": "Fazit der Autoren: Die Autoren schließen, dass Multikomponenten-Training Stürze und sturzbedingte Verletzungen bei selbstständig lebenden älteren Erwachsenen reduziert, wobei die konsistenteste Evidenz für schwere verletzungsbedingte Stürze besteht, während die Effekte auf Frakturen unsicher bleiben. Die erhebliche Heterogenität zwischen den Kohorten zeigt, dass Unterschiede in Umsetzung, Exposition und Erfassung der Outcomes bei der Übertragung gepoolter Effekte in die Praxis berücksichtigt werden sollten. Die Sicherheit der Evidenz war für die Sturzhäufigkeit und das Sturzrisiko niedrig, für schwere verletzungsbedingte Stürze moderat.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42987449/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Multicomponent Exercise for Preventing Falls and Fall-Related Injuries in Community-Dwelling Older Adults: A Systematic Review and Multilevel Meta-Analysis.",
    "pruefung": 2,
    "kurzTyp": "fazit"
   },
@@ -1485,6 +2117,49 @@
    "kurzTyp": "fazit"
   },
   {
+   "id": "pm43046035",
+   "typ": "studie",
+   "status": "RCT · BMC Musculoskelet Disord",
+   "datum": "2026-08",
+   "bereich": [
+    "kinder",
+    "sport",
+    "knie"
+   ],
+   "titel": "Wirkung von sechswöchigen Sprunggelenk-Dehnübungen auf die Dorsalflexion des Sprunggelenks und vordere Knieschmerzen bei Kindern mit Fußpronation: eine randomisierte kontrollierte Studie",
+   "quelle": "Rouhafza et al., BMC Musculoskelet Disord 2026 · PMID 43046035",
+   "kurz": "Fazit der Autoren: Die Autoren schließen, dass sechs Wochen Sprunggelenk-Dehnübungen Dorsalflexion, vordere Knieschmerzen und Genu recurvatum bei Kindern mit Fußpronation signifikant verbessert haben. Die Intervention sei kostengünstig und könne eine nützliche Komponente im klinischen Management sein. Da sich Gehgeschwindigkeit und Schrittlänge nicht verbesserten, seien für breitere funktionelle Gewinne möglicherweise Kombinationen mit Kräftigungs- oder ganganalytischem Training nötig.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43046035/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Effect of six weeks of ankle stretching exercises on ankle dorsiflexion range of motion and anterior knee pain in children with ankle pronation: a randomized controlled trial.",
+   "pruefung": 2,
+   "aenderung": "Dehnübungen für das Sprunggelenk können laut dieser Studie als kostengünstige Ergänzung bei Kindern mit Fußpronation und vorderen Knieschmerzen in Betracht gezogen werden, wobei funktionelle Verbesserungen des Gehens damit nicht nachgewiesen wurden.",
+   "kurzTyp": "fazit"
+  },
+  {
+   "id": "pm43079379",
+   "typ": "studie",
+   "status": "RCT · BMC Musculoskelet Disord",
+   "datum": "2026-08",
+   "bereich": [
+    "knie",
+    "sport"
+   ],
+   "titel": "Verbesserung der funktionellen Bewegung, der Landemechanik und des dynamischen Gleichgewichts nach TRX-Training bei körperlich aktiven Sportlern nach VKB-Rekonstruktion: eine randomisierte kontrollierte Studie",
+   "quelle": "Zarezadeh et al., BMC Musculoskelet Disord 2026 · PMID 43079379",
+   "kurz": "Untersucht wurde, ob ein sechswöchiges TRX-Schlingentraining die Bewegungsqualität, die Landemechanik und das dynamische Gleichgewicht bei männlichen Sportlern nach einer Kreuzbandrekonstruktion (ACLR) stärker verbessert als eine traditionelle Rehabilitation. Es handelte sich um eine parallele randomisierte kontrollierte Studie (1:1) mit verblindeter Ergebnisbeurteilung. Die Fallzahl wird im Abstract nicht angegeben. Nach sechs Wochen zeigte die TRX-Gruppe signifikant größere Verbesserungen als die Vergleichsgruppe beim dynamischen Gleichgewicht in allen vier Y-Balance-Richtungen (anterior, posteromedial, posterolateral und composite reach; jeweils p < 0,001). Auch die Bewegungsqualität (FMS) und die Landemechanik (LESS) verbesserten sich in der TRX-Gruppe stärker (jeweils p < 0,001).",
+   "praxis": "Die Autoren schließen, dass das sechswöchige TRX-Training den traditionellen Rehabilitationsansatz bei männlichen Sportlern nach ACLR hinsichtlich Bewegungsqualität, Landemechanik und dynamischem Gleichgewicht übertrifft. Instabilitätsbasiertes, mehrebenen-orientiertes Training könnte demnach die funktionelle Bewegung, die Landemechanik und das dynamische Gleichgewicht in den fortgeschrittenen Rehabilitationsphasen vor der Rückkehr in den Sport verbessern.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43079379/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Improvement in functional movement, landing mechanics, and dynamic balance following TRX training in physically active athletes after ACL reconstruction: a randomized controlled trial.",
+   "pruefung": 2,
+   "praxisLabel": "Fazit der Autoren (laut Abstract)",
+   "aenderung": "Die Ergebnisse legen nahe, dass TRX-Schlingentraining als Ergänzung in den fortgeschrittenen Rehabilitationsphasen nach VKB-Rekonstruktion erwogen werden kann, wobei die Autoren dies als Hinweis und nicht als gesicherten Standard formulieren."
+  },
+  {
    "id": "pm43200285",
    "typ": "studie",
    "status": "RCT · J Bodyw Mov Ther",
@@ -1760,6 +2435,46 @@
    "originaltitel": "A complementary technique that improves flexibility without compromising strength: The role of ultrasound-guided nerve stimulation.",
    "pruefung": 2,
    "praxisLabel": "Fazit der Autoren (laut Abstract)"
+  },
+  {
+   "id": "pm43167878",
+   "typ": "studie",
+   "status": "RCT · J Neuroeng Rehabil",
+   "datum": "2026-07",
+   "bereich": [
+    "neuro"
+   ],
+   "titel": "Kontraläsionale plantare periphere elektrische Stimulation kombiniert mit kontraläsionaler repetitiver transkranieller Magnetstimulation des posterioren parietalen Kortex fördert die motorische Erholung der unteren Extremität bei Schlaganfallpatienten mit Hemiparese: eine randomisierte, doppelblinde, faktorielle kontrollierte Studie",
+   "quelle": "Wang et al., J Neuroeng Rehabil 2026 · PMID 43167878",
+   "kurz": "Fazit der Autoren: Die Autoren schließen, dass die kombinierte kontraläsionale plantare PES und kontraläsionale PPC-TMS die motorische Erholung der betroffenen Seite bei Patienten mit subakuter Hemiparese nach Schlaganfall deutlich verbessert. Die Kombination zeige synergistische Effekte und liefere vorläufige klinische Evidenz für eine Strategie der „kontraläsionalen dualen Bahnstimulation“.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43167878/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Contralesional plantar peripheral electrical stimulation combined with contralesional posterior parietal cortex repetitive transcranial magnetic stimulation promotes lower-limb motor recovery in stroke patients with hemiparesis: a randomized, double-blind, factorial controlled trial.",
+   "pruefung": 2,
+   "aenderung": "Die Studie stützt vorläufig den Einsatz einer kombinierten kontraläsionalen Stimulation als mögliche Ergänzung zur konventionellen Rehabilitation bei subakutem Schlaganfall, wobei die Autoren ihre Evidenz selbst als vorläufig bezeichnen.",
+   "kurzTyp": "fazit"
+  },
+  {
+   "id": "pm42575766",
+   "typ": "studie",
+   "status": "RCT · J Sci Med Sport",
+   "datum": "2026-07",
+   "bereich": [
+    "sport"
+   ],
+   "titel": "Wirksamkeit einer exzentrischen Wadenmuskel-Übungstherapie bei Patienten mit chronischer Achillessehnen-Tendinopathie im Mittelteil: eine randomisierte kontrollierte Studie",
+   "quelle": "Janssen et al., J Sci Med Sport 2026 · PMID 42575766",
+   "kurz": "Verglichen wurde die kurzfristige Wirksamkeit der exzentrischen Wadenmuskel-Übungstherapie (EET) mit einer Scheintherapie (Krafttraining der oberen Extremitäten, UET) bei Erwachsenen mit chronischer Achillessehnen-Tendinopathie im Mittelteil. Es handelt sich um eine randomisierte kontrollierte Studie. Nach 12 Wochen verbesserte sich der mittlere VISA-A-Score in der EET-Gruppe um 10 Punkte (95%-KI 2 bis 22) und in der UET-Gruppe um 6 Punkte (95%-KI 2 bis 15). Der bereinigte Gruppenunterschied von 4 Punkten (95%-KI -7 bis 15) war nicht signifikant. 15 Prozent der Teilnehmenden gingen verloren.",
+   "praxis": "Bei Patienten mit chronischer Achillessehnen-Tendinopathie im Mittelteil zeigte sich nach 12 Wochen kein signifikanter Unterschied in der Symptomverbesserung zwischen unbeaufsichtigter Heimübungstherapie mit EET und UET. Die Befunde deuten auf eine begrenzte kurzfristige Wirksamkeit der EET als unbeaufsichtigtes Heimübungsprogramm hin.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42575766/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Effectiveness of eccentric calf muscle exercise therapy in patients with chronic midportion Achilles tendinopathy: a randomized controlled trial.",
+   "pruefung": 2,
+   "praxisLabel": "Fazit der Autoren (laut Abstract)",
+   "aenderung": "Die Ergebnisse legen nahe, dass EET als unbeaufsichtigtes Heimübungsprogramm kurzfristig nicht deutlich wirksamer ist als eine Scheintherapie."
   },
   {
    "id": "pm42522564",
