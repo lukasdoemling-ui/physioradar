@@ -1,56 +1,68 @@
 {
  "version": 1,
- "generated": "2026-12-27T10:20:12.147Z",
+ "generated": "2026-12-28T11:25:10.497Z",
  "lastAwmfCheck": null,
  "awmfStand": null,
  "awmfBackfill5": true,
  "diagnose": {
-  "lauf": "2026-12-27T10:14:29.290Z",
+  "lauf": "2026-12-28T11:24:41.941Z",
   "ki": "Claude",
-  "versucht": 38,
-  "kurzOk": 31,
-  "irrelevant": 4,
+  "versucht": 4,
+  "kurzOk": 3,
+  "irrelevant": 1,
   "nachgeholt": 0,
   "gruende": {
-   "Gegenprüfung: nicht belegt": 110,
-   "Zahl nicht in der Quelle": 13,
-   "zu lang": 16,
-   "Einordnung verworfen": 7,
-   "nichts eindeutig belegt – nur Titel": 3,
-   "Empfehlung, die nicht in der Quelle steht": 3
+   "Zahl nicht in der Quelle": 4,
+   "Gegenprüfung: nicht belegt": 7
   },
-  "beispiele": [
-   {
-    "pmid": "43092945",
-    "nichtBelegt": [
-     "Es handelt sich um eine systematische Übersichtsarbeit und Metaanalyse randomisiert-kontrollierter Studien; eingeschlossen wurden 17 Studien mit 905 Teilnehmenden. (Zahl nicht in der Quelle: 17)",
-     "Untersucht wurde, ob Krafttraining kombiniert mit Ernährungssupplementierung bei älteren Erwachsenen (≥ 60 Jahre) mit Sarkopenie wirkt und ob sich die Wirksamkeit je nach Einnahmezeitpunkt (nach dem Training oder täglich) unterscheidet.",
-     "Für die Ganganggeschwindigkeit fand sich kein klarer Effekt; der BMI unterschied sich bei täglicher Supplementierung nicht signifikant."
-    ]
-   },
-   {
-    "pmid": "43143543",
-    "nichtBelegt": [
-     "Die Studie war nicht darauf ausgelegt, Wirksamkeit nachzuweisen, daher müssen die Befunde in einer ausreichend großen Studie mit aktiver Vergleichsgruppe bestätigt werden. (Empfehlung, die nicht in der Quelle steht)",
-     "Die Studie untersuchte die kurzfristigen Effekte eines zweiwöchigen Balneotherapieprogramms auf Schmerz, körperliche Funktion, Müdigkeit und mechanische Schmerztoleranz sowie auf die lumbale Hauttemperatur bei älteren Menschen mit chronischen Kreuzschmerzen.",
-     "Eine Schmerzreduktion von mindestens 30 % erreichten 44 % der Balneotherapiegruppe und 17 % der Kontrollen."
-    ]
-   },
-   {
-    "pmid": "43032306",
-    "nichtBelegt": [
-     "Ein jüngeres Alter ging jedoch mit größeren Veränderungen im GMFM-66 und in den COPM-Leistungswerten einher.",
-     "Die Autoren schließen aus diesen explorativen Analysen, dass ein früherer Therapiebeginn mit größeren Verbesserungen der grobmotorischen und funktionellen Leistung einhergehen kann.",
-     "Auch die grobmotorischen Ausgangsfähigkeiten waren mit Veränderungen nach HABIT-ILE verbunden; sie könnten zur Variabilität der beobachteten Veränderungen beitragen und bedürfen weiterer Untersuchung in größeren Studien."
-    ]
-   }
-  ],
-  "zweiterVersuch": 29,
-  "aenderungOk": 23,
-  "nurFazit": 16
+  "beispiele": [],
+  "zweiterVersuch": 2,
+  "nurFazit": 2,
+  "aenderungOk": 2,
+  "protokolle": 1
  },
  "hinweis": "KI-erstellte Zusammenfassungen (ki: true) sind nicht ärztlich geprüft. Maßgeblich ist die verlinkte Originalquelle. Publikationsdaten: PubMed®/NLM.",
  "items": [
+  {
+   "id": "pm43244506",
+   "typ": "studie",
+   "status": "RCT · Occup Ther Int",
+   "datum": "2026-12",
+   "bereich": [
+    "neuro"
+   ],
+   "titel": "Die Wirkung des Occupational Therapy Intervention Process Model (OTIPM) auf Handlungsleistung und Zufriedenheit bei Patienten mit chronischem Schlaganfall: Eine randomisierte kontrollierte Pilotstudie",
+   "quelle": "Sadeghi et al., Occup Ther Int 2026 · PMID 43244506",
+   "kurz": "Fazit der Autoren: Die OTIPM-geleitete Ergotherapie zeigte vielversprechende vorläufige Effekte auf Handlungsleistung, Zufriedenheit und motorische Funktion bei Menschen mit chronischem Schlaganfall. Aufgrund des Pilotdesigns und der kleinen Stichprobe sind größere, ausreichend powerte randomisierte kontrollierte Studien nötig, um diese Befunde zu bestätigen.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43244506/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "The Effect of Applying the Occupational Therapy Intervention Process Model (OTIPM) on Occupational Performance and Satisfaction in Patients With Chronic Stroke: A Pilot Randomized Controlled Trial.",
+   "pruefung": 2,
+   "aenderung": "Laut dieser Pilotstudie gibt es Hinweise, dass eine OTIPM-geleitete Ergotherapie bei chronischem Schlaganfall Vorteile bringen könnte, die jedoch durch größere Studien noch bestätigt werden müssen.",
+   "kurzTyp": "fazit"
+  },
+  {
+   "id": "pm43243623",
+   "typ": "studie",
+   "status": "RCT · Psychiatr Danub",
+   "datum": "2026-12",
+   "bereich": [
+    "neuro"
+   ],
+   "titel": "Die Wirksamkeit von Kunsttherapie bei Depressionen bei Morbus Parkinson",
+   "quelle": "Telarović et al., Psychiatr Danub 2026 · PMID 43243623",
+   "kurz": "Untersucht wird, welchen Einfluss Kunsttherapie auf das Ausmaß von Depressionen bei Morbus Parkinson hat. Die Studie umfasste zwei Gruppen mit je 30 Patienten mit Morbus Parkinson; eine Gruppe erhielt zusätzlich zur medikamentösen Therapie ein Jahr lang alle drei Monate Zyklen von Kunsttherapie (bildnerisches Gestalten und Musiktherapie), die Kontrollgruppe nur die medikamentöse Therapie. In der Interventionsgruppe zeigte sich über die Zeit ein deutlicher Trend zur Stimmungsverbesserung; in der Kontrollgruppe sank der Anteil der Personen mit normaler Stimmung, während der Anteil mit mittelschwerer bis schwerer Depression etwa gleich blieb. In der Interventionsgruppe waren die Depressionswerte vor der Therapie am höchsten und nach Abschluss des Workshop-Zyklus am niedrigsten, in der Kontrollgruppe stiegen die Depressionswerte über die drei Messzeitpunkte statistisch signifikant an.",
+   "praxis": "Die Autoren schlussfolgern, dass Kunsttherapie eine wertvolle ergänzende Methode neben anderen Behandlungen der Depression bei Patienten mit Morbus Parkinson ist und zu positiven Ergebnissen für die psychische Gesundheit führt.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43243623/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "The effectiveness of art therapy on depression in Parkinson's disease.",
+   "pruefung": 2,
+   "praxisLabel": "Fazit der Autoren (laut Abstract)",
+   "aenderung": "Die Arbeit stützt, dass Kunsttherapie als ergänzende Maßnahme zur Behandlung der Depression bei Morbus Parkinson in Betracht gezogen werden kann."
+  },
   {
    "id": "pm43155887",
    "typ": "studie",
@@ -3054,6 +3066,26 @@
    "ki": true,
    "quelleTyp": "pubmed",
    "originaltitel": "[Pathogenetic therapeutic action of intra-tissue electrical stimulation in gonartrosis in elderly patients].",
+   "pruefung": 2,
+   "kurzTyp": "fazit"
+  },
+  {
+   "id": "pm41797547",
+   "typ": "studie",
+   "status": "Meta-Analyse · J Appl Gerontol",
+   "datum": "2026-03",
+   "bereich": [
+    "geri",
+    "neuro"
+   ],
+   "titel": "Tai Chi und Qigong zur Verbesserung der kognitiven Funktion bei selbstständig lebenden älteren Erwachsenen: Evidenz aus einem systematischen Review und einer Meta-Analyse",
+   "quelle": "Li et al., J Appl Gerontol 2027 · PMID 41797547",
+   "kurz": "Fazit der Autoren: Die Autoren sehen die Ergebnisse als Unterstützung für TCQ als eine machbare nicht-medikamentöse Intervention zur kognitiven Verbesserung bei selbstständig lebenden älteren Erwachsenen.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/41797547/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Tai Chi and Qigong to Enhance Cognitive Function in Community-Dwelling Older Adults: Evidence from a Systematic Review and Meta-Analysis.",
    "pruefung": 2,
    "kurzTyp": "fazit"
   },
