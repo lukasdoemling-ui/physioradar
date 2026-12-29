@@ -1,28 +1,123 @@
 {
  "version": 1,
- "generated": "2026-12-28T11:25:10.497Z",
+ "generated": "2026-12-29T10:56:29.966Z",
  "lastAwmfCheck": null,
  "awmfStand": null,
  "awmfBackfill5": true,
  "diagnose": {
-  "lauf": "2026-12-28T11:24:41.941Z",
+  "lauf": "2026-12-29T10:55:36.907Z",
   "ki": "Claude",
-  "versucht": 4,
-  "kurzOk": 3,
-  "irrelevant": 1,
+  "versucht": 7,
+  "kurzOk": 5,
+  "irrelevant": 0,
   "nachgeholt": 0,
   "gruende": {
-   "Zahl nicht in der Quelle": 4,
-   "Gegenprüfung: nicht belegt": 7
+   "Gegenprüfung: nicht belegt": 33,
+   "zu lang": 2,
+   "nichts eindeutig belegt – nur Titel": 2,
+   "Zahl nicht in der Quelle": 2
   },
-  "beispiele": [],
-  "zweiterVersuch": 2,
-  "nurFazit": 2,
-  "aenderungOk": 2,
-  "protokolle": 1
+  "beispiele": [
+   {
+    "pmid": "43017772",
+    "nichtBelegt": [
+     "rTMS senkte die Spastik-Werte nach 1 und 3 Monaten in allen untersuchten Gelenken der oberen Extremität signifikant (P=0,001), verbesserte die Handkraft (P=0,01) und verhinderte Schmerzen (P=0,001).",
+     "Die Gruppe mit rTMS zeigte nach 1 Monat größere Verbesserungen im Stroke Impact Scale 3.0 und nach 3 Monaten eine bessere funktionelle Unabhängigkeit (mRS, P=0,006).",
+     "Niederfrequente rTMS über den kontraläsionalen primären motorischen Kortex verhinderte laut den Autoren Spastik signifikant, verbesserte die motorische Erholung, verringerte Schmerzen sowie funktionelle Ergebnisse und Lebensqualität im frühen subakuten Schlaganfall."
+    ]
+   },
+   {
+    "pmid": "43247782",
+    "nichtBelegt": [
+     "Es handelt sich um eine systematische Übersichtsarbeit mit Netzwerk-Metaanalyse, die randomisierte kontrollierte Studien einschloss; 38 Studien mit 1.904 Teilnehmenden wurden berücksichtigt. (Zahl nicht in der Quelle: 38)",
+     "Sehr niedrig gesicherte Evidenz deutete für multimodales Training (ME) gegenüber üblicher Versorgung (UC) und für Krafttraining (RE) gegenüber UC auf günstige durchschnittliche Effekte hin (SMD 1,187; 95 %-KI 0,683 bis 1,692 bzw.",
+     "SMD 0,861; 95 %-KI 0,398 bis 1,325)."
+    ]
+   }
+  ],
+  "aenderungOk": 5,
+  "zweiterVersuch": 4,
+  "nurFazit": 1
  },
  "hinweis": "KI-erstellte Zusammenfassungen (ki: true) sind nicht ärztlich geprüft. Maßgeblich ist die verlinkte Originalquelle. Publikationsdaten: PubMed®/NLM.",
  "items": [
+  {
+   "id": "pm43250227",
+   "typ": "studie",
+   "status": "RCT · Neurol Clin Pract",
+   "datum": "2026-12",
+   "bereich": [
+    "neuro"
+   ],
+   "titel": "Ökonomische Evaluation eines Screenings auf emotionale und kognitive Probleme nach Schlaganfall: Eine multizentrische, cluster-randomisierte kontrollierte Studie",
+   "quelle": "Slenders et al., Neurol Clin Pract 2027 · PMID 43250227",
+   "kurz": "Untersucht wurde die Kosteneffektivität der ECO-stroke-Intervention (Screening und Versorgung bei emotionalen und kognitiven Problemen nach Schlaganfall) aus niederländischer gesellschaftlicher Perspektive. Die multizentrische, cluster-randomisierte kontrollierte Studie randomisierte Krankenhäuser 1:1 zur Intervention oder zur Regelversorgung; eingeschlossen wurden Patienten mit ischämischem Schlaganfall ohne stationäre oder ambulante Rehabilitation. Zwischen August 2019 und Mai 2022 wurden 531 Patienten in 12 Krankenhäusern eingeschlossen. Die Nachbeobachtung erfolgte nach 6 Wochen, 3 Monaten und 1 Jahr.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43250227/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Economic Evaluation of Screening for Emotional and Cognitive Problems After Stroke: A Multicenter, Cluster-Randomized Controlled Trial.",
+   "pruefung": 2,
+   "aenderung": "Die Arbeit stützt, dass Screening und Versorgung emotionaler und kognitiver Probleme nach Schlaganfall als Standard vorgesehen werden könnten, wobei die Autoren Kosteneffektivität als möglich, nicht als gesichert beschreiben."
+  },
+  {
+   "id": "pm43249855",
+   "typ": "studie",
+   "status": "Meta-Analyse · Front Public Health",
+   "datum": "2026-12",
+   "bereich": [
+    "geri"
+   ],
+   "titel": "Vergleichende Wirksamkeit von Bewegungsformen auf die körperliche Funktion bei älteren Menschen mit Gebrechlichkeit oder Sarkopenie: ein systematischer Review und Netzwerk-Metaanalyse von 97 randomisierten kontrollierten Studien",
+   "quelle": "Tian et al., Front Public Health 2026 · PMID 43249855",
+   "kurz": "Fazit der Autoren: Krafttraining und multikomponentes Training können die Griffkraft und die zusammengesetzte körperliche Leistungsfähigkeit bei älteren Menschen mit Gebrechlichkeit oder Sarkopenie verbessern. Die Sicherheit der meisten Schätzungen ist jedoch niedrig oder sehr niedrig, und die Unterschiede zwischen den Bewegungsformen bleiben unsicher. Es werden Studien mit vollständiger Ergebnisberichterstattung benötigt.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43249855/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Comparative effectiveness of exercise modalities on physical function in older adults with frailty or sarcopenia: a systematic review and network meta-analysis of 97 randomised controlled trials.",
+   "pruefung": 2,
+   "aenderung": "Krafttraining und multikomponentes Training scheinen die Griffkraft und die körperliche Leistungsfähigkeit älterer Menschen mit Gebrechlichkeit oder Sarkopenie zu verbessern, wobei die Evidenz aufgrund der niedrigen Sicherheit der Schätzungen noch begrenzt ist.",
+   "kurzTyp": "fazit"
+  },
+  {
+   "id": "pm43248446",
+   "typ": "studie",
+   "status": "Meta-Analyse · PeerJ",
+   "datum": "2026-12",
+   "bereich": [
+    "geri"
+   ],
+   "titel": "Auswirkungen traditioneller chinesischer Medizin-Übungen auf Sarkopenie und Gebrechlichkeit bei älteren Erwachsenen: eine systematische Übersichtsarbeit und Metaanalyse mit explorativen Subgruppenanalysen",
+   "quelle": "He et al., PeerJ 2026 · PMID 43248446",
+   "kurz": "Die Studie untersucht, ob Übungen der traditionellen chinesischen Medizin (TCM) bei älteren Menschen mit Sarkopenie oder Gebrechlichkeit die körperliche Funktion und muskelbezogene Parameter verbessern. Eingeschlossen wurden randomisierte kontrollierte Studien; die Fallzahl umfasst 1.205 randomisierte Teilnehmende aus 12 Berichten. TCM-Übungen verbesserten das Aufstehen aus dem Sitzen (g = 1,09; 95%-KI [0,35-1,83]), die Gehleistung (g = 0,23; 95%-KI [0,06-0,41]), die Gehgeschwindigkeit (g = 0,20; 95%-KI [0,05-0,35]), die Griffkraft (g = 0,15; 95%-KI [0,02-0,28]) und die Skelettmuskelmasse (g = 0,35; 95%-KI [0,11-0,60]). Für das Aufstehen aus dem Sitzen zeigte sich eine erhebliche Heterogenität. Die Sicherheit der Evidenz war für die Griffkraft moderat und für die übrigen Parameter niedrig.",
+   "praxis": "Die Autoren schließen, dass TCM-Übungen die körperliche Funktion, Griffkraft und Skelettmuskelmasse bei älteren Menschen mit Sarkopenie oder Gebrechlichkeit verbessern können. Wegen der geringen Anzahl an Studien, der Heterogenität, unvollständiger Interventionsberichte und indirekter Subgruppenvergleiche lassen sich jedoch keine Aussagen zur optimalen Übungsform oder zu optimalen Dosierungsparametern treffen. Dafür sind direkte Vergleichsstudien mit standardisierten Endpunkten und vollständiger Interventionsbeschreibung nötig.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43248446/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Effects of traditional Chinese medicine exercises on sarcopenia and frailty in older adults: a systematic review and meta-analysis with exploratory subgroup analyses.",
+   "pruefung": 2,
+   "praxisLabel": "Fazit der Autoren (laut Abstract)",
+   "aenderung": "Die Arbeit bestätigt, dass TCM-Übungen bei älteren Menschen mit Sarkopenie oder Gebrechlichkeit einzelne Funktions- und Muskelparameter verbessern können, die optimale Auswahl und Dosierung bleibt jedoch offen."
+  },
+  {
+   "id": "pm43247782",
+   "typ": "studie",
+   "status": "Meta-Analyse · Front Public Health",
+   "datum": "2026-12",
+   "bereich": [
+    "geri"
+   ],
+   "titel": "Vergleichende Effekte verschiedener Bewegungsinterventionen auf die Muskelkraft älterer Erwachsener mit Sarkopenie: ein systematisches Review und eine Netzwerk-Metaanalyse",
+   "quelle": "Peng et al., Front Public Health 2026 · PMID 43247782",
+   "kurz": "",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43247782/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Comparative effects of different physical activity interventions on muscle strength in older adults with sarcopenia: a systematic review and network meta-analysis.",
+   "pruefung": 2
+  },
   {
    "id": "pm43244506",
    "typ": "studie",
@@ -855,6 +950,24 @@
    "kurzTyp": "fazit"
   },
   {
+   "id": "pm43017772",
+   "typ": "studie",
+   "status": "RCT · Stroke",
+   "datum": "2026-11",
+   "bereich": [
+    "neuro"
+   ],
+   "titel": "Wirksamkeit der repetitiven transkraniellen Magnetstimulation zur Vorbeugung von Spastik nach Schlaganfall: Eine scheinkontrollierte Studie",
+   "quelle": "Mupparaju et al., Stroke 2027 · PMID 43017772",
+   "kurz": "",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43017772/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Efficacy of Repetitive Transcranial Magnetic Stimulation in Preventing Poststroke Spasticity: A Sham-Controlled Trial.",
+   "pruefung": 2
+  },
+  {
    "id": "pm43092945",
    "typ": "studie",
    "status": "Meta-Analyse · Nutrients",
@@ -1602,6 +1715,27 @@
    "originaltitel": "Comparative efficacy of therapeutic exercise, percutaneous electrolysis, and magnetic neuromodulation in occupational lateral epicondylalgia: A randomized controlled trial.",
    "pruefung": 2,
    "kurzTyp": "fazit"
+  },
+  {
+   "id": "pm42789938",
+   "typ": "studie",
+   "status": "RCT · J Occup Environ Med",
+   "datum": "2026-09",
+   "bereich": [
+    "ws",
+    "schulter"
+   ],
+   "titel": "Neuromuskuläres Training als Ergänzung zu ergonomischem Training für professionelle Metzger: Eine randomisierte kontrollierte Studie zu arbeitsbedingten muskuloskelettalen Beschwerden",
+   "quelle": "Çal et al., J Occup Environ Med 2027 · PMID 42789938",
+   "kurz": "Es wurde untersucht, ob die Ergänzung eines 12-wöchigen neuromuskulären Übungsprogramms zu einem berufsspezifischen ergonomischen Training arbeitsbedingte muskuloskelettale Beschwerden bei professionellen Metzgern verbessert. Es handelte sich um eine einfach verblindete randomisierte kontrollierte Studie mit 50 symptomatischen männlichen Metzgern, die 1:1 zugeteilt wurden. Bei Schmerz (visuelle Analogskala), QuickDASH, Fatigue Severity Scale und Pittsburgh Sleep Quality Index zeigten sich Gruppe-mal-Zeit-Interaktionen zugunsten der kombinierten Intervention; alle P < 0,001, partielles η² = 0,31–0,58. Nackenbeschwerden (explorativ) sanken von 60 % auf 8 % gegenüber 56 % auf 56 % in der Vergleichsgruppe. Alle Teilnehmer schlossen die Nachbeobachtung ab.",
+   "praxis": "Die Autoren schließen, dass die Ergänzung des ergonomischen Trainings durch neuromuskuläres Training kurzfristig eine größere Verbesserung erbrachte als ergonomisches Training allein. Sie betonen, dass Ungleichgewichte zu Studienbeginn und die Selbstauskunft eine vorsichtige Interpretation erfordern.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42789938/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Adding Neuromuscular Exercise to Ergonomics Training for Professional Butchers: A Randomized Controlled Trial of Work-Related Musculoskeletal Symptoms.",
+   "pruefung": 2,
+   "praxisLabel": "Fazit der Autoren (laut Abstract)",
+   "aenderung": "Die Arbeit legt nahe, dass neuromuskuläres Training als Ergänzung zu ergonomischem Training bei symptomatischen Metzgern kurzfristig Vorteile bringen kann, wobei die Autoren aufgrund der genannten Einschränkungen zur Vorsicht mahnen."
   },
   {
    "id": "pm43161708",
@@ -2876,6 +3010,28 @@
    "originaltitel": "Effect of stretching and strengthening exercises alone or combined with myofascial reorganization for women with genito-pelvic/penetration pain disorder: A pilot randomized trial.",
    "pruefung": 2,
    "kurzTyp": "fazit"
+  },
+  {
+   "id": "pm42168830",
+   "typ": "studie",
+   "status": "RCT · J Occup Environ Med",
+   "datum": "2026-05",
+   "bereich": [
+    "ws",
+    "schmerz",
+    "sport"
+   ],
+   "titel": "Die Wirksamkeit von neuromuskulärem Training bei multiplen Schmerzlokalisationen bei derzeit berufstätigen Beschäftigten im Gesundheitswesen",
+   "quelle": "Virkkunen et al., J Occup Environ Med 2027 · PMID 42168830",
+   "kurz": "Ziel war es, die Wirksamkeit von neuromuskulärem Training bei Beschäftigten im Gesundheitswesen mit multiplen Schmerzlokalisationen (MSP) zu untersuchen. Es handelt sich um eine Sekundäranalyse einer randomisiert-kontrollierten Studie mit 110 Teilnehmenden in der Trainingsgruppe und 109 in der Kontrollgruppe (weibliche Beschäftigte im Gesundheitswesen, 30–55 Jahre, mit Kreuzschmerzen). Nach 6 Monaten nahm die MSP-Prävalenz in der Trainingsgruppe ab, in der Kontrollgruppe stieg sie an. In der Längsschnittanalyse über 24 Monate zeigte sich zwischen den Gruppen ein statistisch nicht signifikanter Unterschied (P = 0,053).",
+   "praxis": "Die 6-monatige neuromuskuläre Trainingsintervention reduzierte die MSP, der Effekt nahm jedoch nach Ende der Intervention ab.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42168830/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "The Effectiveness of Neuromuscular Exercise on Multisite Pain Among Currently Working Healthcare Workers.",
+   "pruefung": 2,
+   "praxisLabel": "Fazit der Autoren (laut Abstract)",
+   "aenderung": "Die Ergebnisse deuten darauf hin, dass ein 6-monatiges neuromuskuläres Training kurzfristig multiple Schmerzen reduzieren kann, wobei der Effekt nach Ende der Intervention nachlässt."
   },
   {
    "id": "pm42077180",
