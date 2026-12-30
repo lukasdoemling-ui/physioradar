@@ -1,46 +1,149 @@
 {
  "version": 1,
- "generated": "2026-12-29T10:56:29.966Z",
+ "generated": "2026-12-30T10:44:44.715Z",
  "lastAwmfCheck": null,
  "awmfStand": null,
  "awmfBackfill5": true,
  "diagnose": {
-  "lauf": "2026-12-29T10:55:36.907Z",
+  "lauf": "2026-12-30T10:43:04.071Z",
   "ki": "Claude",
-  "versucht": 7,
-  "kurzOk": 5,
-  "irrelevant": 0,
+  "versucht": 12,
+  "kurzOk": 7,
+  "irrelevant": 1,
   "nachgeholt": 0,
   "gruende": {
-   "Gegenprüfung: nicht belegt": 33,
-   "zu lang": 2,
-   "nichts eindeutig belegt – nur Titel": 2,
-   "Zahl nicht in der Quelle": 2
+   "Zahl nicht in der Quelle": 5,
+   "zu lang": 5,
+   "Gegenprüfung: nicht belegt": 45,
+   "Einordnung verworfen": 2,
+   "Gegenprüfung nicht möglich": 1,
+   "nichts eindeutig belegt – nur Titel": 3
   },
   "beispiele": [
    {
-    "pmid": "43017772",
+    "pmid": "43253137",
     "nichtBelegt": [
-     "rTMS senkte die Spastik-Werte nach 1 und 3 Monaten in allen untersuchten Gelenken der oberen Extremität signifikant (P=0,001), verbesserte die Handkraft (P=0,01) und verhinderte Schmerzen (P=0,001).",
-     "Die Gruppe mit rTMS zeigte nach 1 Monat größere Verbesserungen im Stroke Impact Scale 3.0 und nach 3 Monaten eine bessere funktionelle Unabhängigkeit (mRS, P=0,006).",
-     "Niederfrequente rTMS über den kontraläsionalen primären motorischen Kortex verhinderte laut den Autoren Spastik signifikant, verbesserte die motorische Erholung, verringerte Schmerzen sowie funktionelle Ergebnisse und Lebensqualität im frühen subakuten Schlaganfall."
+     "Eingeschlossen wurden 114 ältere Erwachsene mit Schmerzen, die in eine Interventionsgruppe (n = 57) und eine Kontrollgruppe (n = 57) randomisiert wurden. (Zahl nicht in der Quelle: 114)",
+     "Die randomisiert kontrollierte Studie untersuchte, ob Gleichgewichtstraining in Kombination mit Schmerzmanagement bei selbstständig lebenden älteren Erwachsenen mit Schmerzen Stürze reduziert sowie Schmerzen, körperliche Funktion, psychische Verfassung, Schlafqualität und körperliche Aktivität verbessert.",
+     "Gleichgewichtstraining in Kombination mit Schmerzmanagement reduzierte Stürze und verbesserte Schmerzen, körperliche Funktion und körperliche Aktivität bei selbstständig lebenden älteren Erwachsenen mit Schmerzen."
     ]
    },
    {
-    "pmid": "43247782",
+    "pmid": "42339598",
     "nichtBelegt": [
-     "Es handelt sich um eine systematische Übersichtsarbeit mit Netzwerk-Metaanalyse, die randomisierte kontrollierte Studien einschloss; 38 Studien mit 1.904 Teilnehmenden wurden berücksichtigt. (Zahl nicht in der Quelle: 38)",
-     "Sehr niedrig gesicherte Evidenz deutete für multimodales Training (ME) gegenüber üblicher Versorgung (UC) und für Krafttraining (RE) gegenüber UC auf günstige durchschnittliche Effekte hin (SMD 1,187; 95 %-KI 0,683 bis 1,692 bzw.",
-     "SMD 0,861; 95 %-KI 0,398 bis 1,325)."
+     "Untersucht werden die Wirkungen von Handlungsbeobachtungstherapie (AOT) und Spiegeltherapie (MT) auf Alltagsfähigkeiten, Zufriedenheit, zielorientierte Aktivitäten, beidhändige Fertigkeiten und die Funktion der oberen Extremität bei Kindern mit unilateraler Zerebralparese.",
+     "Beide Gruppen verbesserten sich nach der Behandlung signifikant in Alltagsleistung, Zufriedenheit, Zielerreichung, beidhändigen Fertigkeiten und Funktion der oberen Extremität (alle p < 0,001).",
+     "Auch zum Nachuntersuchungszeitpunkt nach einem Monat zeigten sich Verbesserungen (AOT: p = 0,02 bis 0,09; MT: p = 0,02 bis 0,05)."
+    ]
+   },
+   {
+    "pmid": "43252632",
+    "nichtBelegt": [
+     "Die Studie untersucht, ob sich das Rehabilitationspotenzial der oberen Extremität in der akuten und frühen Erholungsphase des ischämischen Schlaganfalls vorhersagen lässt, indem Skalen zur Funktionsbeurteilung der oberen Extremität mit DT-MRT-Befunden kombiniert werden.",
+     "Es handelt sich um eine RCT mit 128 Patienten, randomisiert in eine Hauptgruppe (n=64) mit medizinischer Rehabilitation plus technologisch gestützten Interventionen und eine Kontrollgruppe (n=64) mit medizinischer Rehabilitation; DT-MRT wurde bei 49 Patienten durchgeführt.",
+     "Die FA im betroffenen Trakt korrelierte mit Verbesserungen auf der FMA-UE-Skala und dem Ausgangs-mRS (p≤0,01); ein höherer Asymmetrieindex der FA war mit niedrigeren FMA-UE-Werten assoziiert (p=0,026)."
     ]
    }
   ],
-  "aenderungOk": 5,
-  "zweiterVersuch": 4,
-  "nurFazit": 1
+  "zweiterVersuch": 10,
+  "nurFazit": 6,
+  "aenderungOk": 3
  },
  "hinweis": "KI-erstellte Zusammenfassungen (ki: true) sind nicht ärztlich geprüft. Maßgeblich ist die verlinkte Originalquelle. Publikationsdaten: PubMed®/NLM.",
  "items": [
+  {
+   "id": "pm43252635",
+   "typ": "studie",
+   "status": "RCT · Zh Nevrol Psikhiatr Im S S Korsakova",
+   "datum": "2026-12",
+   "bereich": [
+    "neuro"
+   ],
+   "titel": "[Effectiveness of stabilometric biofeedback in early medical rehabilitation following stroke].",
+   "quelle": "Minina et al., Zh Nevrol Psikhiatr Im S S Korsakova 2026 · PMID 43252635",
+   "kurz": "",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43252635/",
+   "ki": false,
+   "quelleTyp": "pubmed"
+  },
+  {
+   "id": "pm43253137",
+   "typ": "studie",
+   "status": "RCT · Eur J Pain",
+   "datum": "2026-12",
+   "bereich": [
+    "geri",
+    "schmerz"
+   ],
+   "titel": "Kombination von Gleichgewichtstraining und Schmerzmanagement zur Beeinflussung der Schmerzwahrnehmung und Aktivitätsvermeidung zur Sturzprävention bei selbstständig lebenden älteren Erwachsenen mit Schmerzen: Eine randomisiert kontrollierte Studie",
+   "quelle": "Ishizaka et al., Eur J Pain 2027 · PMID 43253137",
+   "kurz": "",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43253137/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Combining Balance Training and Pain Management to Target Pain Perception and Activity Avoidance for Fall Prevention in Community-Dwelling Older Adults With Pain: A Randomized Controlled Trial.",
+   "pruefung": 2
+  },
+  {
+   "id": "pm43252634",
+   "typ": "studie",
+   "status": "RCT · Zh Nevrol Psikhiatr Im S S Korsakova",
+   "datum": "2026-12",
+   "bereich": [
+    "neuro"
+   ],
+   "titel": "Bewertung der Wirksamkeit des Brailleschrift-Lesens in der medizinischen Rehabilitation von Patienten mit kognitiven Beeinträchtigungen nach Schlaganfall",
+   "quelle": "Kozlov et al., Zh Nevrol Psikhiatr Im S S Korsakova 2026 · PMID 43252634",
+   "kurz": "Fazit der Autoren: Propriozeptive Stimulation durch Brailleschrift-Lesen verbessert in die umfassende Rehabilitation integriert den kognitiven Status bei Patienten mit kognitiven Beeinträchtigungen nach Schlaganfall und ist dem computergestützten kognitiven Training nicht unterlegen.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43252634/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "[Evaluating the effectiveness of Braille reading in the medical rehabilitation of patients with post-stroke cognitive impairment].",
+   "pruefung": 2,
+   "aenderung": "Brailleschrift-Lesen kann laut dieser Arbeit als Bestandteil der Rehabilitation bei kognitiven Beeinträchtigungen nach Schlaganfall erwogen werden, da es dem computergestützten Training nicht unterlegen war.",
+   "kurzTyp": "fazit"
+  },
+  {
+   "id": "pm43252632",
+   "typ": "studie",
+   "status": "RCT · Zh Nevrol Psikhiatr Im S S Korsakova",
+   "datum": "2026-12",
+   "bereich": [
+    "neuro"
+   ],
+   "titel": "Prädiktive Aussagekraft der Diffusions-Tensor-Magnetresonanztomographie für die funktionelle Erholung der oberen Extremität in der akuten und frühen Erholungsphase des ischämischen Schlaganfalls",
+   "quelle": "Pogonchenkova et al., Zh Nevrol Psikhiatr Im S S Korsakova 2026 · PMID 43252632",
+   "kurz": "",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43252632/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "[Predictive value of diffusion tensor magnetic resonance imaging for upper limb functional recovery in acute and early recovery phases of ischemic stroke].",
+   "pruefung": 2
+  },
+  {
+   "id": "pm43252608",
+   "typ": "studie",
+   "status": "RCT · J Integr Neurosci",
+   "datum": "2026-12",
+   "bereich": [
+    "neuro"
+   ],
+   "titel": "β-tACS zur Wiederherstellung von Bein-Motorik und Gleichgewicht nach subakutem Schlaganfall: Eine Sekundäranalyse einer randomisierten, doppelblinden, Sham-kontrollierten Studie",
+   "quelle": "Xu et al., J Integr Neurosci 2026 · PMID 43252608",
+   "kurz": "Fazit der Autoren: Die aktive 20-Hz-β-tACS in Kombination mit Rehabilitation war laut den Autoren mit größeren unmittelbaren Verbesserungen von Bein-Motorik und Gleichgewicht verbunden als Sham-Stimulation. Die HD-EEG-Befunde deuten auf eine lokalisierte β-Band-Modulation im ipsiläsionalen Beinmotorkortex und auf einen explorativen Unterschied in der δ-Band-Netzwerkintegration hin.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43252608/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "β-tACS for Lower-Limb Motor and Balance Recovery After Subacute Stroke: A Secondary Analysis of a Randomized Double-Blind Sham-Controlled Trial.",
+   "pruefung": 2,
+   "aenderung": "Die Arbeit stützt, dass β-tACS zusammen mit Rehabilitation kurzfristig die Bein-Motorik und das Gleichgewicht nach subakutem Schlaganfall stärker verbessern kann als Sham-Stimulation; ob dies für die Praxis relevant ist, bleibt angesichts der Sekundäranalyse und der kurzfristigen Messung offen.",
+   "kurzTyp": "fazit"
+  },
   {
    "id": "pm43250227",
    "typ": "studie",
@@ -950,6 +1053,25 @@
    "kurzTyp": "fazit"
   },
   {
+   "id": "pm43026041",
+   "typ": "leitlinie",
+   "status": "Leitlinie · J Orthop Sci",
+   "datum": "2026-11",
+   "bereich": [
+    "schulter"
+   ],
+   "titel": "Leitlinien der Japanischen Orthopädischen Gesellschaft (JOA) zum Management des lateralen Epicondylitis 2024 – Zweitveröffentlichung",
+   "quelle": "Amako et al., J Orthop Sci 2027 · PMID 43026041",
+   "kurz": "Fazit der Autoren: Die Autoren sehen die Leitlinien als evidenzbasierte Empfehlungen, die mit einer strengen und transparenten Methodik erstellt wurden. Sie sollen die klinische Entscheidungsfindung unterstützen, eine standardisierte, qualitativ hochwertige Versorgung fördern und Fachpersonal als Ressource dienen.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43026041/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Japanese Orthopaedic Association (JOA) clinical practice guidelines on the management of lateral epicondylitis 2024-secondary publication.",
+   "pruefung": 2,
+   "kurzTyp": "fazit"
+  },
+  {
    "id": "pm43017772",
    "typ": "studie",
    "status": "RCT · Stroke",
@@ -1519,6 +1641,27 @@
    "quelleTyp": "pubmed",
    "originaltitel": "Internet-Delivered Cognitive Behavioral Therapy for Pediatric Chronic Pain: A Systematic Review and Meta-Analysis.",
    "pruefung": 2
+  },
+  {
+   "id": "pm43252314",
+   "typ": "studie",
+   "status": "RCT · Turk J Med Sci",
+   "datum": "2026-10",
+   "bereich": [
+    "knie",
+    "geri"
+   ],
+   "titel": "Wirkung von isokinetischem Training der kontralateralen Extremität bei Patienten mit einseitiger schmerzhafter Kniearthrose: eine randomisierte kontrollierte Studie",
+   "quelle": "Metin Ipek et al., Turk J Med Sci 2026 · PMID 43252314",
+   "kurz": "Fazit der Autoren: Das kontralaterale isokinetische Training verbesserte das Endergebnis im Vergleich zum aktiven Vergleichsprogramm nicht. Die stärkere Verbesserung im Timed-Up-and-Go-Test sollte als hypothesengenerierend betrachtet werden und nicht direkt als Cross-Education-Effekt.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43252314/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Effect of isokinetic exercise of the contralateral limb in patients with unilateral painful knee osteoarthritis: a randomized controlled trial.",
+   "pruefung": 2,
+   "aenderung": "Laut dieser Studie ist das zusätzliche kontralaterale isokinetische Training nicht als Verbesserung des Endergebnisses bei Kniearthrose belegt; der Timed-Up-and-Go-Befund bedarf weiterer Untersuchung.",
+   "kurzTyp": "fazit"
   },
   {
    "id": "pm43167724",
@@ -2583,6 +2726,64 @@
    "praxisLabel": "Fazit der Autoren (laut Abstract)"
   },
   {
+   "id": "pm42486293",
+   "typ": "studie",
+   "status": "RCT · J Foot Ankle Surg",
+   "datum": "2026-07",
+   "bereich": [
+    "sport",
+    "schmerz"
+   ],
+   "titel": "Vergleichende Effekte von thrombozytenreichem Plasma, Bewegungstherapie und myofaszialer manueller Therapie der oberflächlichen Rückenlinie auf Gleichgewicht, Haltung und Funktion bei chronischer Sprunggelenkinstabilität: Eine randomisierte kontrollierte Studie mit drei Armen",
+   "quelle": "Çakıcı et al., J Foot Ankle Surg 2027 · PMID 42486293",
+   "kurz": "Verglichen wurden drei Behandlungsansätze bei chronischer Sprunggelenkinstabilität: PRP-Injektion, PRP kombiniert mit Bewegungsprogramm und manuelle Therapie der oberflächlichen Rückenlinie. Zielgrößen waren Schmerz, Propriozeption, Haltung, Gleichgewicht und Funktion. Alle Gruppen zeigten nach der Behandlung signifikante Verbesserungen (p < 0,05). Die PRP-Injektion führte zur stärksten Schmerzreduktion (VAS Δ=-6,94). Die Gruppen mit PRP plus Bewegungstherapie und mit manueller Therapie zeigten bessere Verbesserungen bei Haltung und Funktion; das dynamische Gleichgewicht verbesserte sich vor allem in der PRP-plus-Bewegungsgruppe.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42486293/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Comparative effects of platelet-rich plasma, exercise therapy, and myofascial superficial back line manual therapy on balance, posture,and function in chronic ankle instability: A three arm randomized controlled trial.",
+   "pruefung": 2
+  },
+  {
+   "id": "pm42384598",
+   "typ": "studie",
+   "status": "RCT · J Cardiopulm Rehabil Prev",
+   "datum": "2026-07",
+   "bereich": [
+    "kardio",
+    "geri"
+   ],
+   "titel": "Die Teilnahme an mobiler kardiologischer Rehabilitation variiert stark bei älteren Erwachsenen mit ischämischer Herzkrankheit",
+   "quelle": "Graves et al., J Cardiopulm Rehabil Prev 2027 · PMID 42384598",
+   "kurz": "Fazit der Autoren: Es ergaben sich drei unterschiedliche digitale Teilnahmemuster. Eine dauerhaft niedrige Teilnahme war unter nicht-weißen und gebrechlichen Teilnehmenden häufiger, was trotz Bemühungen zur Überwindung der digitalen Kluft fortbestehende Ungleichheiten zeigt.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42384598/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Engagement With Mobile Health Cardiac Rehabilitation Varies Widely Among Older Adults With Ischemic Heart Disease.",
+   "pruefung": 2,
+   "kurzTyp": "fazit"
+  },
+  {
+   "id": "pm42431631",
+   "typ": "studie",
+   "status": "RCT · J Sport Rehabil",
+   "datum": "2026-07",
+   "bereich": [
+    "schulter"
+   ],
+   "titel": "Optimierung der Auswahl von Schulterübungen: Armrotations- versus Abduktionsübungen zur Vergrößerung des akromiohumeralen Abstands bei sekundärem subakromialem Impingement – eine randomisierte kontrollierte Studie",
+   "quelle": "Taghizadeh Delkhoush et al., J Sport Rehabil 2027 · PMID 42431631",
+   "kurz": "Fazit der Autoren: Sechs Wochen progressive Widerstandsübungen mit Schwerpunkt Armrotation haben im Vergleich zu Armabduktionsübungen den akromiohumeralen Abstand bei 45° und 60° aktiver skapulärer Armabduktion vergrößert.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42431631/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Optimizing Shoulder Exercise Selection: Arm Rotation Versus Abduction Exercises for Increasing Acromiohumeral Distance in Secondary Subacromial Impingement-A Randomized Controlled Trial.",
+   "pruefung": 2,
+   "kurzTyp": "fazit"
+  },
+  {
    "id": "pm43167878",
    "typ": "studie",
    "status": "RCT · J Neuroeng Rehabil",
@@ -2776,6 +2977,25 @@
    "originaltitel": "Efficacy of dry needling for upper trapezius myofascial trigger points: A systematic review and meta-analysis of clinical and ultrasound outcomes.",
    "pruefung": 2,
    "kurzTyp": "fazit"
+  },
+  {
+   "id": "pm42339598",
+   "typ": "studie",
+   "status": "RCT · Phys Occup Ther Pediatr",
+   "datum": "2026-06",
+   "bereich": [
+    "neuro",
+    "kinder"
+   ],
+   "titel": "Effekte von Handlungsbeobachtungstherapie und Spiegeltherapie auf die Funktionen der oberen Extremität bei unilateraler Zerebralparese: Eine randomisierte kontrollierte Studie",
+   "quelle": "Gurlek et al., Phys Occup Ther Pediatr 2027 · PMID 42339598",
+   "kurz": "",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42339598/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Effects of Action Observation and Mirror Therapy on Upper Extremity Functions in Unilateral Cerebral Palsy: A Randomized Controlled Trial.",
+   "pruefung": 2
   },
   {
    "id": "pm42324636",
