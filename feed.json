@@ -1,56 +1,144 @@
 {
  "version": 1,
- "generated": "2026-12-30T10:44:44.715Z",
+ "generated": "2026-12-31T10:51:53.765Z",
  "lastAwmfCheck": null,
  "awmfStand": null,
  "awmfBackfill5": true,
  "diagnose": {
-  "lauf": "2026-12-30T10:43:04.071Z",
+  "lauf": "2026-12-31T10:50:09.267Z",
   "ki": "Claude",
-  "versucht": 12,
-  "kurzOk": 7,
-  "irrelevant": 1,
-  "nachgeholt": 0,
+  "versucht": 13,
+  "kurzOk": 11,
+  "irrelevant": 0,
+  "nachgeholt": 1,
   "gruende": {
    "Zahl nicht in der Quelle": 5,
+   "Gegenprüfung: nicht belegt": 50,
    "zu lang": 5,
-   "Gegenprüfung: nicht belegt": 45,
    "Einordnung verworfen": 2,
-   "Gegenprüfung nicht möglich": 1,
-   "nichts eindeutig belegt – nur Titel": 3
+   "nichts eindeutig belegt – nur Titel": 2
   },
   "beispiele": [
    {
-    "pmid": "43253137",
+    "pmid": "43256210",
     "nichtBelegt": [
-     "Eingeschlossen wurden 114 ältere Erwachsene mit Schmerzen, die in eine Interventionsgruppe (n = 57) und eine Kontrollgruppe (n = 57) randomisiert wurden. (Zahl nicht in der Quelle: 114)",
-     "Die randomisiert kontrollierte Studie untersuchte, ob Gleichgewichtstraining in Kombination mit Schmerzmanagement bei selbstständig lebenden älteren Erwachsenen mit Schmerzen Stürze reduziert sowie Schmerzen, körperliche Funktion, psychische Verfassung, Schlafqualität und körperliche Aktivität verbessert.",
-     "Gleichgewichtstraining in Kombination mit Schmerzmanagement reduzierte Stürze und verbesserte Schmerzen, körperliche Funktion und körperliche Aktivität bei selbstständig lebenden älteren Erwachsenen mit Schmerzen."
+     "Im Vergleich zu gesunden Kontrollen zeigten Schlaganfallpatienten eine übermäßige Aktivierung des oberen Trapezius, erhöhte Aktivierungsniveaus in Trapezius, Deltoideus und Trizeps sowie eine verzögerte Aktivierung des Latissimus dorsi (309,0 ms).",
+     "Bilaterales Training erbrachte keine statistisch signifikante Verbesserung.",
+     "Bilaterales Suspensionstraining führte zu einer deutlicheren Reduktion der Aktivierung von Trapezius und Deltoideus als die Einzelinterventionen, die Werte blieben nach der Intervention jedoch signifikant von denen gesunder Kontrollen verschieden."
     ]
    },
    {
-    "pmid": "42339598",
+    "pmid": "43055422",
     "nichtBelegt": [
-     "Untersucht werden die Wirkungen von Handlungsbeobachtungstherapie (AOT) und Spiegeltherapie (MT) auf Alltagsfähigkeiten, Zufriedenheit, zielorientierte Aktivitäten, beidhändige Fertigkeiten und die Funktion der oberen Extremität bei Kindern mit unilateraler Zerebralparese.",
-     "Beide Gruppen verbesserten sich nach der Behandlung signifikant in Alltagsleistung, Zufriedenheit, Zielerreichung, beidhändigen Fertigkeiten und Funktion der oberen Extremität (alle p < 0,001).",
-     "Auch zum Nachuntersuchungszeitpunkt nach einem Monat zeigten sich Verbesserungen (AOT: p = 0,02 bis 0,09; MT: p = 0,02 bis 0,05)."
-    ]
-   },
-   {
-    "pmid": "43252632",
-    "nichtBelegt": [
-     "Die Studie untersucht, ob sich das Rehabilitationspotenzial der oberen Extremität in der akuten und frühen Erholungsphase des ischämischen Schlaganfalls vorhersagen lässt, indem Skalen zur Funktionsbeurteilung der oberen Extremität mit DT-MRT-Befunden kombiniert werden.",
-     "Es handelt sich um eine RCT mit 128 Patienten, randomisiert in eine Hauptgruppe (n=64) mit medizinischer Rehabilitation plus technologisch gestützten Interventionen und eine Kontrollgruppe (n=64) mit medizinischer Rehabilitation; DT-MRT wurde bei 49 Patienten durchgeführt.",
-     "Die FA im betroffenen Trakt korrelierte mit Verbesserungen auf der FMA-UE-Skala und dem Ausgangs-mRS (p≤0,01); ein höherer Asymmetrieindex der FA war mit niedrigeren FMA-UE-Werten assoziiert (p=0,026)."
+     "Verglichen wurde ein Bewegungstraining in einer Einrichtung mit einem Training zu Hause bei Menschen mit Multipler Sklerose und Gehstörungen, außerdem wurde untersucht, welchen Einfluss die Wahl des Ortes auf die Gehfähigkeit hat.",
+     "Es handelte sich um eine randomisierte multizentrische Studie der Phase III zur Nichtunterlegenheit; die Teilnehmerzahl betrug 379.",
+     "Die randomisierten Gruppen verbesserten sich beim Timed 25-Foot Walk, wobei das Training zu Hause eine etwas größere bereinigte Verbesserung zeigte (mittlere Differenz der kleinsten Quadrate = -1,16 s, p = 0,03)."
     ]
    }
   ],
-  "zweiterVersuch": 10,
+  "zweiterVersuch": 9,
   "nurFazit": 6,
-  "aenderungOk": 3
+  "aenderungOk": 7
  },
  "hinweis": "KI-erstellte Zusammenfassungen (ki: true) sind nicht ärztlich geprüft. Maßgeblich ist die verlinkte Originalquelle. Publikationsdaten: PubMed®/NLM.",
  "items": [
+  {
+   "id": "pm43255281",
+   "typ": "studie",
+   "status": "RCT · Eur J Sport Sci",
+   "datum": "2026-12",
+   "bereich": [
+    "sport"
+   ],
+   "titel": "Die akuten Effekte von knie- versus hüftbasierten statischen Dehnübungen auf die Mechanik der distalen Hamstring-Sehnen",
+   "quelle": "Sahinis et al., Eur J Sport Sci 2027 · PMID 43255281",
+   "kurz": "Fazit der Autoren: Statisches Dehnen verändert die mechanischen Eigenschaften der distalen Hamstring-Sehnen. Das knieorientierte Dehnen wirkt vor allem auf die medialen Sehnen, das hüftorientierte vor allem auf die lateralen Sehnen. Die Autoren betonen, dass die Spezifität der akuten Anpassungen der Sehneneigenschaften durch Dehnübungen zu beachten ist.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43255281/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "The Acute Effects of Knee- Versus Hip-Based Static Stretching Maneuvers on Distal Hamstring Tendon Mechanics.",
+   "pruefung": 2,
+   "aenderung": "Die Arbeit legt nahe, dass die Wahl der Dehnposition (knie- oder hüftbasiert) die betroffenen Sehnenanteile unterschiedlich beeinflusst, was bei der Auswahl von Dehnübungen berücksichtigt werden kann.",
+   "kurzTyp": "fazit"
+  },
+  {
+   "id": "pm43257516",
+   "typ": "studie",
+   "status": "RCT · Zh Nevrol Psikhiatr Im S S Korsakova",
+   "datum": "2026-12",
+   "bereich": [
+    "neuro"
+   ],
+   "titel": "Wirksamkeit und Sicherheit von Cortexin in der akuten Phase des ischämischen Schlaganfalls (Ergebnisse einer multizentrischen, randomisierten, doppelblinden, placebokontrollierten Studie)",
+   "quelle": "Shchukin et al., Zh Nevrol Psikhiatr Im S S Korsakova 2026 · PMID 43257516",
+   "kurz": "Fazit der Autoren: Die Autoren schließen, dass Cortexin bei Patienten in der akuten und frühen Erholungsphase des ischämischen Schlaganfalls der Placebogabe überlegen war. Das Prüfpräparat zeigte ein günstiges und vorhersagbares Sicherheitsprofil. Bei Einbindung in eine umfassende Therapie erhöht Cortexin deutlich die Wahrscheinlichkeit eines günstigen funktionellen Ergebnisses.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43257516/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "[Efficacy and safety of Cortexin in the acute phase of ischemic stroke. (Results from a multicenter, randomized, double-blind, placebo-controlled study)].",
+   "pruefung": 2,
+   "aenderung": "Die Studie spricht laut Abstract dafür, dass Cortexin als Zusatz zur Standardtherapie in der Schlaganfall-Akutphase die Chance auf ein günstiges funktionelles Ergebnis erhöhen kann; ob dies auch für die Praxis außerhalb dieser Studie gilt, lässt das Abstract offen.",
+   "kurzTyp": "fazit"
+  },
+  {
+   "id": "pm43257286",
+   "typ": "studie",
+   "status": "RCT · J Vis Exp",
+   "datum": "2026-12",
+   "bereich": [
+    "sport"
+   ],
+   "titel": "Kältetherapie kombiniert mit Kurzwellendiathermie bei verzögertem Muskelkater (DOMS) bei männlichen Studenten: eine randomisierte kontrollierte Studie",
+   "quelle": "Xie et al., J Vis Exp 2026 · PMID 43257286",
+   "kurz": "Fazit der Autoren: Die Autoren schließen, dass die kombinierte Kryotherapie und Kurzwellendiathermie in dieser Studienpopulation mit größeren kurzfristigen Verbesserungen bei DOMS-bezogenen klinischen, funktionellen und biochemischen Outcomes verbunden war als jede Intervention allein oder keine Intervention.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43257286/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Cold Therapy Combined with Shortwave Diathermy for Delayed Onset Muscle Soreness in Male College Students: A Randomized Controlled Trial.",
+   "pruefung": 2,
+   "kurzTyp": "fazit"
+  },
+  {
+   "id": "pm43256210",
+   "typ": "studie",
+   "status": "RCT · Front Neurol",
+   "datum": "2026-12",
+   "bereich": [
+    "neuro",
+    "schulter"
+   ],
+   "titel": "Bilaterales Suspensionstraining verschiebt die Muskelaktivierung der oberen Extremität nach Schlaganfall in Richtung eines gesunden Musters: Eine explorative randomisierte Within-Subject-Studie mit unmittelbaren Befunden aus der Elektromyographie",
+   "quelle": "Lei et al., Front Neurol 2026 · PMID 43256210",
+   "kurz": "",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43256210/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Bilateral suspension training shifts upper limb muscle activation toward healthy pattern in stroke: An exploratory randomized within-subject study of immediate evidence from electromyography.",
+   "pruefung": 2
+  },
+  {
+   "id": "pm43255537",
+   "typ": "studie",
+   "status": "RCT · Front Neurol",
+   "datum": "2026-12",
+   "bereich": [
+    "neuro"
+   ],
+   "titel": "Differenzielle Muster der Gehirnreorganisation: Zwei Achsen der Konnektom-Neugewichtung erklären die motorische Erholung nach Schlaganfall",
+   "quelle": "Boddeda et al., Front Neurol 2026 · PMID 43255537",
+   "kurz": "Fazit der Autoren: Die Autoren schlagen zwei niedrigdimensionale Indizes vor, die die Neuverschaltung des Konnektoms in interpretierbarer Form zusammenfassen. Die Analysen sind explorativ und hypothesengenerierend, die Indizes wurden in einer einzelnen kleinen Kohorte definiert und geprüft. Vor einer klinischen Interpretation ist eine Validierung in einer unabhängigen Stichprobe erforderlich.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43255537/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Differential patterns of brain reorganization: two axes of connectome reweighting explain post-stroke motor recovery.",
+   "pruefung": 2,
+   "kurzTyp": "fazit"
+  },
   {
    "id": "pm43252635",
    "typ": "studie",
@@ -59,13 +147,17 @@
    "bereich": [
     "neuro"
    ],
-   "titel": "[Effectiveness of stabilometric biofeedback in early medical rehabilitation following stroke].",
+   "titel": "Wirksamkeit des stabilometrischen Biofeedbacks in der frühen medizinischen Rehabilitation nach Schlaganfall",
    "quelle": "Minina et al., Zh Nevrol Psikhiatr Im S S Korsakova 2026 · PMID 43252635",
-   "kurz": "",
-   "praxis": "",
+   "kurz": "Untersucht wird die klinische Wirksamkeit des stabilometrischen Biofeedbacks in der frühen Rehabilitation nach Schlaganfall, gemessen an posturaler Kontrolle, motorischer Funktion und funktioneller Selbstständigkeit. Es handelt sich um eine prospektive randomisierte Studie mit 88 Patienten mit ischämischem Schlaganfall (je 44 pro Gruppe). Nach 14 Tagen verbesserte sich die Hauptgruppe (Standardrehabilitation plus stabilometrisches Biofeedback, 10 Sitzungen à 20 Minuten) stärker als die Vergleichsgruppe (Standardrehabilitation). Signifikante Unterschiede zeigten sich bei Gleichgewicht (BBS: 39,5 vs. 37,5; p=0,002), neurologischem Status (NIHSS: 3,0 vs. 5,0; p<0,001), Mobilität (RMI: 10,5 vs. 8,0; p<0,001) und funktioneller Selbstständigkeit (FIM: 111,0 vs. 106,0; p=0,044).",
+   "praxis": "Die Autoren schließen, dass die Integration des stabilometrischen Biofeedbacks in die frühe Rehabilitation bei Patienten mit beeinträchtigter statisch-motorischer Funktion nach Schlaganfall die Erholung von posturaler Kontrolle, Gehen und Selbstversorgung bis zum 14. Tag signifikant beschleunigt. Die Methode sei sicher und wirke gezielt auf sensomotorische Funktionen, was ihre pathogenetische Begründung innerhalb der Behandlungsstandards nach Schlaganfall unterstütze.",
    "link": "https://pubmed.ncbi.nlm.nih.gov/43252635/",
-   "ki": false,
-   "quelleTyp": "pubmed"
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "[Effectiveness of stabilometric biofeedback in early medical rehabilitation following stroke].",
+   "pruefung": 2,
+   "praxisLabel": "Fazit der Autoren (laut Abstract)",
+   "aenderung": "Die Studie stützt den Einsatz des stabilometrischen Biofeedbacks als ergänzende Methode in der frühen Schlaganfall-Rehabilitation bei Patienten mit eingeschränkter statisch-motorischer Funktion, wobei die Autoren nur kurzfristige Effekte bis Tag 14 belegen."
   },
   {
    "id": "pm43253137",
@@ -1053,6 +1145,44 @@
    "kurzTyp": "fazit"
   },
   {
+   "id": "pm42982319",
+   "typ": "studie",
+   "status": "RCT · Arch Phys Med Rehabil",
+   "datum": "2026-11",
+   "bereich": [
+    "kardio",
+    "geri"
+   ],
+   "titel": "Effekte von funktionellem Inspirationsmuskeltraining bei Menschen mit Adipositas: Eine randomisierte kontrollierte Studie",
+   "quelle": "Yigit et al., Arch Phys Med Rehabil 2027 · PMID 42982319",
+   "kurz": "Fazit der Autoren: Beide Trainingsprogramme verbesserten die funktionelle Leistungsfähigkeit und die meisten sekundären Ergebnisse bei Adipositas ähnlich. FIMT bot zusätzliche Vorteile bei den Ventilationsantworten und der Inspirationsmuskelleistung. Die Autoren halten FIMT für einen machbaren Ansatz, der in Trainingsprogramme für Adipositas integriert werden könnte.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42982319/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Effects of Functional Inspiratory Muscle Training in Individuals With Obesity: A Randomized Controlled Trial.",
+   "pruefung": 2,
+   "kurzTyp": "fazit"
+  },
+  {
+   "id": "pm43055422",
+   "typ": "studie",
+   "status": "RCT · Mult Scler",
+   "datum": "2026-11",
+   "bereich": [
+    "neuro"
+   ],
+   "titel": "Ergebnisse des Studienprogramms zum überwachten versus telerehabilitativen Bewegungstraining bei Multipler Sklerose: Eine vergleichende Wirksamkeitsstudie",
+   "quelle": "Backus et al., Mult Scler 2027 · PMID 43055422",
+   "kurz": "",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43055422/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Primary results of the supervised versus telerehabilitation exercise program for multiple sclerosis trial: A comparative effectiveness trial.",
+   "pruefung": 2
+  },
+  {
    "id": "pm43026041",
    "typ": "leitlinie",
    "status": "Leitlinie · J Orthop Sci",
@@ -1643,6 +1773,66 @@
    "pruefung": 2
   },
   {
+   "id": "pm42854889",
+   "typ": "studie",
+   "status": "Meta-Analyse · Arch Phys Med Rehabil",
+   "datum": "2026-10",
+   "bereich": [
+    "sport",
+    "schmerz"
+   ],
+   "titel": "Optimale Dextrosekonzentration für die Prolotherapie bei Tendinopathie: Systematische Übersichtsarbeit und Netzwerk-Metaanalyse randomisierter kontrollierter Studien",
+   "quelle": "Sahlan et al., Arch Phys Med Rehabil 2027 · PMID 42854889",
+   "kurz": "Verglichen wird die Wirksamkeit verschiedener Dextrosekonzentrationen in der Prolotherapie zur Schmerzreduktion bei Patienten mit Tendinopathie. Es handelt sich um eine systematische Übersichtsarbeit und Netzwerk-Metaanalyse randomisierter kontrollierter Studien; eingeschlossen wurden 9 Studien mit 490 Teilnehmenden. Im Vergleich zu Kochsalz reduzierten 15% Dextrose (MD=-4,66; 95%-KI -5,36 bis -3,96) und 5% Dextrose (MD=-3,55; 95%-KI -4,24 bis -2,86) den Schmerz über die minimal klinisch wichtige Differenz von 1,4 Punkten hinaus. Beide Schätzungen stammen aus einer einzigen Studie mit drei Gruppen bei lateraler Epicondylitis; 20% Dextrose und 10,7% Dextrose-Morrhuat unterschieden sich nicht von Kochsalz. Die Sicherheit der Evidenz wurde als niedrig bis sehr niedrig eingestuft.",
+   "praxis": "Die Evidenz zur optimalen Dextrosekonzentration bei Tendinopathie ist begrenzt. Der scheinbare Vorteil von 5% und 15% Dextrose beruht auf einer einzigen Studie und könnte eher auf Unterschiede in Sehnenlokalisation, Injektionsschema und Nachbeobachtung als auf die Konzentration allein zurückzuführen sein. Vor Dosierungsempfehlungen werden ausreichend powerte Studien benötigt, die Konzentrationen direkt miteinander vergleichen.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42854889/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Optimal Dextrose Concentration for Prolotherapy in Tendinopathy: A Systematic Review and Network Meta-Analysis of Randomized Controlled Trials.",
+   "pruefung": 2,
+   "praxisLabel": "Fazit der Autoren (laut Abstract)",
+   "aenderung": "Aus dieser Arbeit lassen sich laut Autoren noch keine Dosierungsempfehlungen für die Praxis ableiten; die Ergebnisse sind nur eingeschränkt belastbar."
+  },
+  {
+   "id": "pm42913768",
+   "typ": "studie",
+   "status": "RCT · Arch Phys Med Rehabil",
+   "datum": "2026-10",
+   "bereich": [
+    "neuro"
+   ],
+   "titel": "Wirkung von bimodalem Signal-Biofeedback auf das supraglottische Schluckmanöver bei Menschen mit Dysphagie nach Schlaganfall: Eine randomisierte kontrollierte Studie",
+   "quelle": "Wang et al., Arch Phys Med Rehabil 2027 · PMID 42913768",
+   "kurz": "Untersucht wird, ob bimodales Biofeedback, das einen Beschleunigungssensor und einen nasalen Luftstromsensor kombiniert, das supraglottische Schluckmanöver bei Patienten mit Schluckstörung nach Schlaganfall verbessert. Es handelt sich um eine prospektive randomisierte kontrollierte Studie mit insgesamt 30 Patienten (je 15 in Versuchs- und Kontrollgruppe). Nach der Intervention und im Ein-Monats-Follow-up hatten Patienten der Versuchsgruppe signifikant höhere Werte auf der Functional Oral Intake Scale als die Kontrollgruppe (P<,001). Nach der Intervention war der Anteil der Werte ≥6 auf der Penetration-Aspiration Scale in der Versuchsgruppe signifikant niedriger als in der Kontrollgruppe (P=,026).",
+   "praxis": "Die Autoren schließen, dass supraglottisches Schlucken mit bimodalem Biofeedback zu signifikanten Verbesserungen der Schluckfunktion bei Patienten mit Dysphagie nach Schlaganfall führen kann.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42913768/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Effect of Bimodal Signal Biofeedback on the Supraglottic Swallowing Maneuver in Individuals With Poststroke Dysphagia: A Randomized Controlled Trial.",
+   "pruefung": 2,
+   "praxisLabel": "Fazit der Autoren (laut Abstract)"
+  },
+  {
+   "id": "pm42830125",
+   "typ": "studie",
+   "status": "RCT · Arch Phys Med Rehabil",
+   "datum": "2026-10",
+   "bereich": [
+    "neuro"
+   ],
+   "titel": "Auswirkungen von Training mit Blutflussrestriktion auf die motorische Funktion der unteren Extremität und das Gleichgewicht bei Menschen nach einem Schlaganfall: Eine randomisierte kontrollierte Studie",
+   "quelle": "Ma et al., Arch Phys Med Rehabil 2027 · PMID 42830125",
+   "kurz": "Untersucht wurde, ob Training mit Blutflussrestriktion (BFR), entweder als BFR-Gehen oder als Krafttraining mit geringer Last und BFR (LL-BFR), die motorische Funktion der unteren Extremität und das Gleichgewicht bei Schlaganfallpatienten verbessert. Es handelte sich um eine einfach verblindete randomisierte kontrollierte Studie mit 96 Patienten auf einer stationären Reha-Station. Beide BFR-Gruppen verbesserten sich bei der FMA-LE stärker als die Kontrollgruppe (BFR-Gehen: 1,66 Punkte; LL-BFR: 2,25 Punkte), ohne Unterschied zwischen den beiden BFR-Varianten. Auch bei BBS, TUG und 30sSTS schnitten beide BFR-Gruppen besser ab als die Kontrollgruppe. 34,4 % der LL-BFR-Teilnehmer erreichten die MCID für die FMA-LE gegenüber 15,6 % in der Kontrollgruppe. Es traten keine schwerwiegenden Nebenwirkungen auf.",
+   "praxis": "Ein 3-wöchiges Programm mit BFR-Gehen oder LL-BFR verbesserte Gleichgewicht und Mobilität über das konventionelle Training hinaus. Die durchschnittliche Verbesserung ist zwar gering, aber deutlich mehr Patienten können eine klinisch bedeutsame Verbesserung erreichen. Vor einem routinemäßigen klinischen Einsatz sind größere und längerfristige Studien erforderlich.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42830125/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Effects of Blood Flow Restriction Training on Lower Limb Motor Function and Balance in Individuals With Stroke: A Randomized Controlled Trial.",
+   "pruefung": 2,
+   "praxisLabel": "Fazit der Autoren (laut Abstract)",
+   "aenderung": "Die Arbeit stützt, dass BFR-Training als Ergänzung zur Standardrehabilitation bei Schlaganfallpatienten eine klinisch relevante Verbesserung bewirken kann, wobei die Autoren den routinemäßigen Einsatz erst nach größeren, längerfristigen Studien für angebracht halten."
+  },
+  {
    "id": "pm43252314",
    "typ": "studie",
    "status": "RCT · Turk J Med Sci",
@@ -1857,6 +2047,28 @@
    "quelleTyp": "pubmed",
    "originaltitel": "Comparative efficacy of therapeutic exercise, percutaneous electrolysis, and magnetic neuromodulation in occupational lateral epicondylalgia: A randomized controlled trial.",
    "pruefung": 2,
+   "kurzTyp": "fazit"
+  },
+  {
+   "id": "pm42772542",
+   "typ": "studie",
+   "status": "RCT · Arch Phys Med Rehabil",
+   "datum": "2026-09",
+   "bereich": [
+    "neuro",
+    "schulter",
+    "schmerz"
+   ],
+   "titel": "Effekte der transkutanen elektrischen Nervenstimulation (TENS), der neuromuskulären Elektrostimulation (NMES) und einer Kombinationstherapie auf Schulterschmerz und Funktion bei hemiplegischer Schulter nach Schlaganfall",
+   "quelle": "Külekçioğlu et al., Arch Phys Med Rehabil 2027 · PMID 42772542",
+   "kurz": "Fazit der Autoren: Im Vergleich zu TENS oder NMES allein verbesserte die Kombinationsintervention Schmerzen, schulterbezogene Einschränkungen und die Schulterbeweglichkeit, nicht aber die Motorik der oberen Extremität, die Spastik oder die Alltagsaktivitäten (ADL). Kombinierte Elektrostimulation könnte eine nützliche Ergänzung zur Behandlung von Schmerz und Schulterfunktion in der frühen Schlaganfallrehabilitation sein, wobei größere Studien zur Bestätigung dieser Befunde nötig sind.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42772542/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Effects of Transcutaneous Electrical Nerve Stimulation, Neuromuscular Electrical Stimulation, and Combination Therapy on Hemiplegic Shoulder Pain and Function After Stroke.",
+   "pruefung": 2,
+   "aenderung": "Die kombinierte Elektrostimulation (TENS+NMES) könnte laut dieser Arbeit als ergänzende Maßnahme bei Schmerz und Schulterfunktion in der frühen Schlaganfallrehabilitation in Betracht kommen, wobei die Autoren größere Studien zur Bestätigung für nötig halten.",
    "kurzTyp": "fazit"
   },
   {
@@ -2977,6 +3189,27 @@
    "originaltitel": "Efficacy of dry needling for upper trapezius myofascial trigger points: A systematic review and meta-analysis of clinical and ultrasound outcomes.",
    "pruefung": 2,
    "kurzTyp": "fazit"
+  },
+  {
+   "id": "pm42227342",
+   "typ": "studie",
+   "status": "RCT · Disabil Rehabil",
+   "datum": "2026-06",
+   "bereich": [
+    "neuro",
+    "geri"
+   ],
+   "titel": "Machbarkeit und vorläufige Effekte von axialem Rollen auf Gleichgewicht und funktionelle Mobilität bei Menschen mit Parkinson-Krankheit: eine einfach verblindete randomisierte kontrollierte Pilotstudie",
+   "quelle": "Elsherif et al., Disabil Rehabil 2027 · PMID 42227342",
+   "kurz": "Untersucht wurde die Machbarkeit von axialem Rollen anhand vorab festgelegter Kriterien sowie Veränderungen von Gleichgewicht und Mobilität. Es handelte sich um eine einfach verblindete randomisierte kontrollierte Pilotstudie mit 32 Personen mit Parkinson-Krankheit. Axiales Rollen war machbar, sicher und gut akzeptiert; die Ziele für Eignung, Rekrutierung, Verbleib und Adhärenz wurden übertroffen. Im Gruppenvergleich zeigten sich zugunsten von SMNR-AR Vorteile bei Gleichgewicht und Mobilität (p < 0,001 bis 0,027), nicht jedoch bei der Sturzangst, die sich nur unter SMNR verbesserte.",
+   "praxis": "Axiales Rollen scheint bei Menschen mit Parkinson-Krankheit sicher und machbar zu sein und kann Gleichgewicht und Mobilität verbessern, nicht jedoch die Sturzangst im Vergleich zur standardmäßigen multidisziplinären neurologischen Rehabilitation.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42227342/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Feasibility and preliminary effects of axial rolling on balance and functional mobility in people with Parkinson's disease: a single-blind randomised controlled pilot study.",
+   "pruefung": 2,
+   "praxisLabel": "Fazit der Autoren (laut Abstract)",
+   "aenderung": "Die Ergebnisse deuten darauf hin, dass axiales Rollen als Ergänzung zur multidisziplinären Rehabilitation bei Parkinson Gleichgewicht und Mobilität verbessern kann, wobei die Autoren keine Wirkung auf die Sturzangst nennen."
   },
   {
    "id": "pm42339598",
