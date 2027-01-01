@@ -1,47 +1,111 @@
 {
  "version": 1,
- "generated": "2026-12-31T10:51:53.765Z",
+ "generated": "2027-01-01T11:01:49.001Z",
  "lastAwmfCheck": null,
  "awmfStand": null,
  "awmfBackfill5": true,
  "diagnose": {
-  "lauf": "2026-12-31T10:50:09.267Z",
+  "lauf": "2027-01-01T11:00:50.083Z",
   "ki": "Claude",
-  "versucht": 13,
-  "kurzOk": 11,
-  "irrelevant": 0,
-  "nachgeholt": 1,
+  "versucht": 6,
+  "kurzOk": 5,
+  "irrelevant": 1,
+  "nachgeholt": 0,
   "gruende": {
-   "Zahl nicht in der Quelle": 5,
-   "Gegenprüfung: nicht belegt": 50,
-   "zu lang": 5,
-   "Einordnung verworfen": 2,
-   "nichts eindeutig belegt – nur Titel": 2
+   "Gegenprüfung: nicht belegt": 12,
+   "zu lang": 2,
+   "Einordnung verworfen": 2
   },
-  "beispiele": [
-   {
-    "pmid": "43256210",
-    "nichtBelegt": [
-     "Im Vergleich zu gesunden Kontrollen zeigten Schlaganfallpatienten eine übermäßige Aktivierung des oberen Trapezius, erhöhte Aktivierungsniveaus in Trapezius, Deltoideus und Trizeps sowie eine verzögerte Aktivierung des Latissimus dorsi (309,0 ms).",
-     "Bilaterales Training erbrachte keine statistisch signifikante Verbesserung.",
-     "Bilaterales Suspensionstraining führte zu einer deutlicheren Reduktion der Aktivierung von Trapezius und Deltoideus als die Einzelinterventionen, die Werte blieben nach der Intervention jedoch signifikant von denen gesunder Kontrollen verschieden."
-    ]
-   },
-   {
-    "pmid": "43055422",
-    "nichtBelegt": [
-     "Verglichen wurde ein Bewegungstraining in einer Einrichtung mit einem Training zu Hause bei Menschen mit Multipler Sklerose und Gehstörungen, außerdem wurde untersucht, welchen Einfluss die Wahl des Ortes auf die Gehfähigkeit hat.",
-     "Es handelte sich um eine randomisierte multizentrische Studie der Phase III zur Nichtunterlegenheit; die Teilnehmerzahl betrug 379.",
-     "Die randomisierten Gruppen verbesserten sich beim Timed 25-Foot Walk, wobei das Training zu Hause eine etwas größere bereinigte Verbesserung zeigte (mittlere Differenz der kleinsten Quadrate = -1,16 s, p = 0,03)."
-    ]
-   }
-  ],
-  "zweiterVersuch": 9,
-  "nurFazit": 6,
-  "aenderungOk": 7
+  "beispiele": [],
+  "zweiterVersuch": 4,
+  "nurFazit": 2,
+  "aenderungOk": 3
  },
  "hinweis": "KI-erstellte Zusammenfassungen (ki: true) sind nicht ärztlich geprüft. Maßgeblich ist die verlinkte Originalquelle. Publikationsdaten: PubMed®/NLM.",
  "items": [
+  {
+   "id": "pm43263954",
+   "typ": "studie",
+   "status": "Meta-Analyse · J Orthop Sports Phys Ther",
+   "datum": "2027-01",
+   "bereich": [
+    "ws",
+    "schmerz"
+   ],
+   "titel": "Wie wirksam ist Krafttraining als Behandlung von Kreuzschmerzen? Eine systematische Übersichtsarbeit mit Metaanalyse randomisierter kontrollierter Studien",
+   "quelle": "da Silva Alves et al., J Orthop Sports Phys Ther 2027 · PMID 43263954",
+   "kurz": "Fazit der Autoren: Die Autoren schließen, dass Krafttraining die Intensität von Kreuzschmerzen und die Behinderung im Vergleich zu keiner Intervention bzw. üblicher Versorgung nach 3 Monaten senken kann. Die Aussagekraft ist durch sehr niedrige Evidenzsicherheit eingeschränkt, und die klinische Umsetzbarkeit ist durch unzureichende Berichterstattung zentraler Interventionsbestandteile begrenzt.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43263954/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "How Effective Is Resistance Training as a Treatment for Low Back Pain? A Systematic Review With Meta-Analysis of Randomized Controlled Trials.",
+   "pruefung": 2,
+   "aenderung": "Laut dieser Arbeit kann Krafttraining bei Kreuzschmerzen möglicherweise Schmerz und Behinderung verringern, wobei die Evidenz nach Einschätzung der Autoren sehr unsicher ist.",
+   "kurzTyp": "fazit"
+  },
+  {
+   "id": "pm43263951",
+   "typ": "studie",
+   "status": "RCT · J Orthop Sports Phys Ther",
+   "datum": "2027-01",
+   "bereich": [
+    "knie",
+    "sport"
+   ],
+   "titel": "Wirksamkeit von hochintensiver neuromuskulärer Elektrostimulation und exzentrischem Training auf die Quadrizepskraft nach Kreuzbandrekonstruktion: Ergebnisse der MiACLR-Studie",
+   "quelle": "Tayfur et al., J Orthop Sports Phys Ther 2027 · PMID 43263951",
+   "kurz": "Verglichen wurde, ob eine hochintensive versus niedrigintensive Kombination aus neuromuskulärer Elektrostimulation (NMES) und exzentrischem Training die Kraftsymmetrie des Quadrizeps nach vorderer Kreuzbandrekonstruktion (ACLR) verbessert. Es handelt sich um eine randomisierte, doppelblinde klinische Studie mit 113 Patienten im Alter von 14 bis 45 Jahren, die zusätzlich zur Standardrehabilitation behandelt wurden. Zwischen den Gruppen zeigte sich nach 4 und 9 Monaten kein Unterschied bei der isokinetischen Quadrizepskraftsymmetrie. Die Ergebnisse waren in den Sensitivitätsanalysen konsistent. Bei den sekundären Outcomes gab es zu beiden Zeitpunkten keine signifikanten Unterschiede.",
+   "praxis": "Die hochintensive NMES mit anschließendem exzentrischen Training brachte keinen zusätzlichen Nutzen gegenüber der niedrigintensiven NMES mit exzentrischem Training für die Erholung der Quadrizepskraft oder damit zusammenhängender neuromuskulärer Outcomes nach ACLR.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43263951/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Effectiveness of High-Intensity Neuromuscular Electrical Stimulation and Eccentric Exercise on Quadriceps Strength Following Anterior Cruciate Ligament Reconstruction: Results From the MiACLR Trial.",
+   "pruefung": 2,
+   "praxisLabel": "Fazit der Autoren (laut Abstract)"
+  },
+  {
+   "id": "pm43263928",
+   "typ": "studie",
+   "status": "RCT · Am J Sports Med",
+   "datum": "2027-01",
+   "bereich": [
+    "knie",
+    "sport"
+   ],
+   "titel": "Blutflussrestriktionstherapie verbessert die Quadrizepskraft nach vorderer Kreuzbandplastik mit Quadrizepssehnen-Autotransplantat nicht: Eine randomisierte kontrollierte Studie",
+   "quelle": "Cognetti et al., Am J Sports Med 2027 · PMID 43263928",
+   "kurz": "Untersucht wurde, ob die Ergänzung der Rehabilitation durch Blutflussrestriktion (BFR) die Quadrizepskraft, das Quadrizepsmuskelvolumen und patientenberichtete Ergebnisse nach vorderer Kreuzbandplastik mit Quadrizepssehnen-Autotransplantat bei 16 und 56 Wochen postoperativ verbessert. Es handelt sich um eine randomisierte kontrollierte Studie mit 60 randomisierten Patienten (je 30 pro Gruppe). Zwischen den Gruppen zeigten sich keine signifikanten Gruppe-Zeit-Interaktionen für Quadrizepskraft, Quadrizepsmuskelvolumen oder patientenberichtete Ergebnisse bis 56 Wochen postoperativ. Nach 56 Wochen bestanden in beiden Gruppen weiterhin Defizite der Quadrizepsfunktion, die unter den üblicherweise genutzten Schwellenwerten für die Rückkehr zum Sport lagen. Schwerwiegende unerwünschte Ereignisse im Zusammenhang mit BFR wurden nicht beobachtet.",
+   "praxis": "Bei Patienten mit vorderer Kreuzbandplastik mit Quadrizepssehnen-Autotransplantat verbesserte die Ergänzung eines auf progressive Kräftigung ausgerichteten Rehabilitationsprogramms durch BFR die Quadrizepskraft nicht signifikant. BFR schien auch das Quadrizepsmuskelvolumen und die patientenberichteten Ergebnisse nicht zu verbessern. Die Autoren schließen daraus, dass BFR möglicherweise keinen zusätzlichen Nutzen als routinemäßige Ergänzung nach vorderer Kreuzbandplastik mit Quadrizepssehnen-Autotransplantat bietet.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43263928/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Blood Flow Restriction Therapy Does Not Improve Quadriceps Strength After Anterior Cruciate Ligament Reconstruction With a Quadriceps Tendon Autograft: A Randomized Controlled Trial.",
+   "pruefung": 2,
+   "praxisLabel": "Fazit der Autoren (laut Abstract)",
+   "aenderung": "Die Studie legt nahe, dass BFR als routinemäßige Zusatzmaßnahme nach vorderer Kreuzbandplastik mit Quadrizepssehnen-Autotransplantat keinen zusätzlichen Nutzen bringt."
+  },
+  {
+   "id": "pm43263792",
+   "typ": "studie",
+   "status": "RCT · Pain Res Manag",
+   "datum": "2027-01",
+   "bereich": [
+    "knie",
+    "schmerz"
+   ],
+   "titel": "Wirksamkeit einer hüft-knie-sprunggelenkgerichteten Tuina-Behandlung bei Kniearthrose: Eine randomisierte kontrollierte Studie",
+   "quelle": "Wen et al., Pain Res Manag 2026 · PMID 43263792",
+   "kurz": "Fazit der Autoren: Die Autoren schließen, dass die Ergänzung der Tuina-Behandlung zur konventionellen Rehabilitation selektive, zusätzliche Vorteile bei Schmerzlinderung, körperlicher Funktion und Bewegungsleistung bringt. Der Nutzen war nach 4 Wochen signifikant und blieb bis zur Woche 16 erhalten. Die Autoren betonen, dass der Zusatznutzen bereichsspezifisch und nicht breit über alle Ergebnisbereiche hinweg ist.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43263792/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Efficacy of Hip-Knee-Ankle-Targeted Tuina for Knee Osteoarthritis: A Randomized Controlled Trial.",
+   "pruefung": 2,
+   "aenderung": "Laut dieser Arbeit kann eine hüft-knie-sprunggelenkgerichtete Tuina-Behandlung als Zusatz zur konventionellen Rehabilitation bei Kniearthrose Schmerz und Funktion verbessern, wobei sich der Nutzen auf diese Bereiche beschränkt.",
+   "kurzTyp": "fazit"
+  },
   {
    "id": "pm43255281",
    "typ": "studie",
@@ -1143,6 +1207,26 @@
    "originaltitel": "Kinesiology Taping Combined With Conventional Swallowing Therapy for Silent Aspiration in Patients With Post-Stroke Dysphagia: A Randomized, Assessor-Blinded Controlled Study.",
    "pruefung": 2,
    "kurzTyp": "fazit"
+  },
+  {
+   "id": "pm43067151",
+   "typ": "studie",
+   "status": "Meta-Analyse · Geriatr Nurs",
+   "datum": "2026-11",
+   "bereich": [
+    "neuro",
+    "geri"
+   ],
+   "titel": "Effekte von Interventionen zu grundlegenden Aktivitäten des täglichen Lebens bei Patienten mit Hemiplegie nach Schlaganfall: Systematische Übersichtsarbeit und Metaanalyse",
+   "quelle": "Wang et al., Geriatr Nurs 2027 · PMID 43067151",
+   "kurz": "Es wird untersucht, ob Interventionen zu grundlegenden Aktivitäten des täglichen Lebens (BADL) bei Patienten mit schlaganfallbedingter Hemiplegie wirksam sind. Die Übersichtsarbeit schloss randomisierte kontrollierte Studien ein, insgesamt 9 Studien mit 521 Patienten. Im Vergleich zur konventionellen Intervention verbesserte die BADL-Intervention die Selbstpflegefähigkeit signifikant (SMD = 1,10; 95 %-KI 0,64 bis 1,57; P < 0,00001). Auch die Funktion der oberen Extremität verbesserte sich signifikant (SMD = 0,61; 95 %-KI 0,33 bis 0,89; P < 0,00001).",
+   "praxis": "Interventionen zu grundlegenden Aktivitäten des täglichen Lebens können die Selbstpflegefähigkeit und die Motorik der oberen Extremität bei Patienten mit Hemiplegie nach Schlaganfall verbessern. Angesichts der begrenzten Zahl eingeschlossener Studien, methodischer Limitationen und der Heterogenität der Studien sollten diese Befunde jedoch vorsichtig interpretiert werden. Weitere qualitativ hochwertige, großangelegte randomisierte kontrollierte Studien mit standardisierten Outcome-Maßen und längeren Nachbeobachtungszeiten sind nötig, um die Befunde zu bestätigen.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43067151/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Effects of basic activities of daily living interventions in patients with post-stroke hemiplegia: A systematic review and meta-analysis.",
+   "pruefung": 2,
+   "praxisLabel": "Fazit der Autoren (laut Abstract)"
   },
   {
    "id": "pm42982319",
