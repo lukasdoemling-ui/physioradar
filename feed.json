@@ -1,25 +1,23 @@
 {
  "version": 1,
- "generated": "2027-01-01T11:01:49.001Z",
+ "generated": "2027-01-02T10:18:54.283Z",
  "lastAwmfCheck": null,
  "awmfStand": null,
  "awmfBackfill5": true,
  "diagnose": {
-  "lauf": "2027-01-01T11:00:50.083Z",
+  "lauf": "2027-01-02T10:18:43.852Z",
   "ki": "Claude",
-  "versucht": 6,
-  "kurzOk": 5,
-  "irrelevant": 1,
+  "versucht": 1,
+  "kurzOk": 1,
+  "irrelevant": 0,
   "nachgeholt": 0,
   "gruende": {
-   "Gegenprüfung: nicht belegt": 12,
-   "zu lang": 2,
-   "Einordnung verworfen": 2
+   "zu lang": 1,
+   "Gegenprüfung: nicht belegt": 2
   },
   "beispiele": [],
-  "zweiterVersuch": 4,
-  "nurFazit": 2,
-  "aenderungOk": 3
+  "zweiterVersuch": 1,
+  "aenderungOk": 1
  },
  "hinweis": "KI-erstellte Zusammenfassungen (ki: true) sind nicht ärztlich geprüft. Maßgeblich ist die verlinkte Originalquelle. Publikationsdaten: PubMed®/NLM.",
  "items": [
@@ -105,6 +103,26 @@
    "pruefung": 2,
    "aenderung": "Laut dieser Arbeit kann eine hüft-knie-sprunggelenkgerichtete Tuina-Behandlung als Zusatz zur konventionellen Rehabilitation bei Kniearthrose Schmerz und Funktion verbessern, wobei sich der Nutzen auf diese Bereiche beschränkt.",
    "kurzTyp": "fazit"
+  },
+  {
+   "id": "pm43264031",
+   "typ": "studie",
+   "status": "Meta-Analyse · Front Neurol",
+   "datum": "2026-12",
+   "bereich": [
+    "neuro"
+   ],
+   "titel": "Traditionelle chinesische Medizin (TCM)-Rezepturen als Zusatz zur konventionellen Behandlung von Extremitätenfunktionsstörungen während der Erholung nach ischämischem Schlaganfall: eine systematische Übersichtsarbeit und Bayes-Netzwerk-Metaanalyse",
+   "quelle": "Zheng et al., Front Neurol 2026 · PMID 43264031",
+   "kurz": "Die Arbeit untersucht, ob orale TCM-Rezepturen zusätzlich zur konventionellen Behandlung die motorische Funktion und die Aktivitäten des täglichen Lebens nach ischämischem Schlaganfall verbessern. Eingeschlossen wurden 20 Studien mit 1.833 Teilnehmenden; in die Netzwerk-Metaanalyse flossen 11 Studien mit 1.001 verschiedenen Teilnehmenden ein. Die Studien verglichen jeweils eine Zusatzrezeptur mit der eigenen konventionellen Behandlung; keine verglich zwei Rezepturen direkt. Alle 22 Ergebnisse hatten ein hohes Gesamtrisiko für Verzerrung, und alle 28 Netzwerkvergleiche hatten eine sehr geringe Aussagesicherheit. Spastik wurde in drei Studien berichtet, eine Zusammenfassung war jedoch wegen unterschiedlicher Kodierung nicht möglich.",
+   "praxis": "Die verfügbaren Studien belegen nicht, ob das Hinzufügen einer oralen TCM-Rezeptur zur konventionellen Behandlung die motorische Funktion oder die Aktivitäten des täglichen Lebens verbessert, oder ob eine Rezeptur einer anderen vorzuziehen ist. Unterschiede in der Grundversorgung und das Fehlen direkter Vergleiche zwischen Rezepturen schränken die Interpretation der indirekten Schätzungen ein.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43264031/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Traditional Chinese medicine formulas added to conventional treatment for limb dysfunction during recovery from ischemic stroke: a systematic review and Bayesian network meta-analysis.",
+   "pruefung": 2,
+   "praxisLabel": "Fazit der Autoren (laut Abstract)",
+   "aenderung": "Laut dieser Arbeit lässt sich aufgrund der bisherigen Studien nicht bestätigen, dass orale TCM-Rezepturen zusätzlich zur konventionellen Behandlung die motorische Funktion verbessern."
   },
   {
    "id": "pm43255281",
